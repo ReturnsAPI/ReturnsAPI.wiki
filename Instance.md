@@ -112,16 +112,14 @@ None
 
 <a name="exists-instance"></a>
 ```lua
-instance:exists(instance) -> bool
+instance:exists() -> bool
 ```
 
 Returns `true` if the instance exists, and `false` otherwise.  
 Also exists as a [`static method`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#exists-static).  
 
 **Parameters**  
-Parameter | Type | Description
-| - | - | -
-`instance` | Instance | The instance to check.
+None
 
 <br><br>
 
