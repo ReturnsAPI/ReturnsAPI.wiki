@@ -2,15 +2,15 @@ WIP
 generated from `docs.py`
 
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#static-methods)
+  * [`Instance.exists`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#exists)
   * [`Instance.find`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#find)
   * [`Instance.find_all`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#find_all)
   * [`Instance.count`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#count)
   * [`Instance.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#wrap)
   * [`Instance.wrap_invalid`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#wrap_invalid)
-  * [`Instance.exists-instance`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#exists-instance)
 
 * [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#instance-methods)
-  * [`Instance.exists-static`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#Instance.exists-static)
+  * [`exists`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#exists)
   * [`destroy`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#destroy)
   * [`same`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#same)
   * [`is_colliding`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#is_colliding)
@@ -20,6 +20,21 @@ generated from `docs.py`
 ---
 
 ## Static Methods
+
+<a name="exists"></a>
+```lua
+Instance.exists(instance) -> bool
+```
+
+Returns `true` if the instance exists, and `false` otherwise.  
+Also exists as an [`instance method`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#exists-instance).  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`instance` | Instance | The instance to check.
+
+<br><br>
 
 <a name="find"></a>
 ```lua
@@ -91,30 +106,17 @@ None
 
 <br><br>
 
-<a name="exists-instance"></a>
-```lua
-Instance.exists-instance(instance) -> bool
-```
-
-Returns `true` if the instance exists, and `false` otherwise.  
-
-**Parameters**  
-Parameter | Type | Description
-| - | - | -
-`instance` | Instance | The instance to check.
-
-<br><br>
-
 ---
 
 ## Instance Methods
 
-<a name="Instance.exists-static"></a>
+<a name="exists-instance"></a>
 ```lua
-instance:Instance.exists-static(instance) -> bool
+instance:exists(instance) -> bool
 ```
 
 Returns `true` if the instance exists, and `false` otherwise.  
+Also exists as a [`static method`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#exists).  
 
 **Parameters**  
 Parameter | Type | Description
