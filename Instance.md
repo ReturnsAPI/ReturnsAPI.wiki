@@ -2,7 +2,7 @@ WIP
 generated from `docs.py`
 
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#static-methods)
-  * [`Instance.exists`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#exists)
+  * [`Instance.exists`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#exists-static)
   * [`Instance.find`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#find)
   * [`Instance.find_all`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#find_all)
   * [`Instance.count`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#count)
@@ -10,7 +10,7 @@ generated from `docs.py`
   * [`Instance.wrap_invalid`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#wrap_invalid)
 
 * [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#instance-methods)
-  * [`instance:exists`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#exists)
+  * [`instance:exists`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#exists-instance)
   * [`instance:destroy`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#destroy)
   * [`instance:same`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#same)
   * [`instance:is_colliding`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#is_colliding)
@@ -21,7 +21,7 @@ generated from `docs.py`
 
 ## Static Methods
 
-<a name="exists"></a>
+<a name="exists-static"></a>
 ```lua
 Instance.exists(instance) -> bool
 ```
