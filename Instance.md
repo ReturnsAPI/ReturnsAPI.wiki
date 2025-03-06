@@ -1,8 +1,3 @@
-WIP  
-generated from `docs.py`
-
-* [**Enums**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#enums)
-
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#static-methods)
   * [`Instance.exists`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#exists)
   * [`Instance.find`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#find)
@@ -10,14 +5,6 @@ generated from `docs.py`
   * [`Instance.count`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#count)
   * [`Instance.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#wrap)
   * [`Instance.wrap_invalid`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#wrap_invalid)
-
-* [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#instance-methods)
-
-<br><br>
-
----
-
-## Enums
 
 <br><br>
 
@@ -104,13 +91,5 @@ Instance.wrap_invalid() -> Instance
 
 Returns an Instance wrapper containing a non-existent instance (specifically, the value `-4`).  
 
-**Parameters**
-Parameter | Type | Description
-| - | - | -
-
 <br><br>
-
----
-
-## Instance Methods
 
