@@ -91,5 +91,8 @@ Instance.wrap_invalid() -> Instance
 
 Returns an Instance wrapper containing a non-existent instance (specifically, the value `-4`).  
 
+**Parameters**
+None
+
 <br><br>
 
