@@ -10,10 +10,10 @@ generated from `docs.py`
   * [`Instance.wrap_invalid`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#wrap_invalid)
 
 * [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#instance-methods)
-  * [`exists`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#exists)
-  * [`destroy`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#destroy)
-  * [`same`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#same)
-  * [`is_colliding`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#is_colliding)
+  * [`instance:exists`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#exists)
+  * [`instance:destroy`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#destroy)
+  * [`instance:same`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#same)
+  * [`instance:is_colliding`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#is_colliding)
 
 <br><br>
 
@@ -27,7 +27,7 @@ Instance.exists(instance) -> bool
 ```
 
 Returns `true` if the instance exists, and `false` otherwise.  
-Also exists as an [`instance method`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#exists-instance).  
+Also exists as an [`instance method`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#exists-instance).  
 
 **Parameters**  
 Parameter | Type | Description
@@ -116,7 +116,7 @@ instance:exists(instance) -> bool
 ```
 
 Returns `true` if the instance exists, and `false` otherwise.  
-Also exists as a [`static method`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#exists).  
+Also exists as a [`static method`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#exists).  
 
 **Parameters**  
 Parameter | Type | Description
