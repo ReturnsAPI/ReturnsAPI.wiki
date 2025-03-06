@@ -9,6 +9,6 @@
     <details open>
     <summary><i>Instances<i></summary>
 
-    - [Instances](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance)
+    - [Instance](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance)
 
     </details>
