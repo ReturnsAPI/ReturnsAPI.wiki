@@ -116,7 +116,7 @@ instance:exists(instance) -> bool
 ```
 
 Returns `true` if the instance exists, and `false` otherwise.  
-Also exists as a [`static method`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#exists).  
+Also exists as a [`static method`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#exists-static).  
 
 **Parameters**  
 Parameter | Type | Description
