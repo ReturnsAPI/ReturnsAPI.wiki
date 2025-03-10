@@ -118,6 +118,7 @@ Parameter | Type | Description
 `[priority]` | number | *Optional.* The priority of the function. <br>Higher values run before lower ones; can be negative. <br>`0` by default.
   
 **Callbacks**  
+Parameters are listed in order for each callback.  
 Callback                            | Parameters  
 | --------------------------------- | ----------  
 `ON_LOAD`                           | None  
