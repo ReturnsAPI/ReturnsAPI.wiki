@@ -8,6 +8,8 @@ WIP
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#static-methods)
   * [`Callback.get_type_name`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#get_type_name)
   * [`Callback.add`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#add)
+  * [`Callback.remove`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#remove)
+  * [`Callback.remove_all`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#remove_all)
 
 <br><br>
 
@@ -111,11 +113,38 @@ If you need to be more specific than that, try to keep a distance of at least `1
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`callback` | number | The callback type to register under.
+`callback` | number | The [callback type](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#constants) to register under.
 `fn` | function | The function to register. <br>The parameters for it depend on the callback type (see below).
 `[priority]` | number | *Optional.* The priority of the function. <br>Higher values run before lower ones; can be negative. <br>`0` by default.
   
 TODO add table  
+
+<br><br>
+
+<a name="remove"></a>
+```lua
+Callback.remove(id) -> nil
+```
+
+Removes a registered callback function.  
+The ID is the one from [`Callback.add`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#add).  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`id` | number | The unique ID of the registered callback to remove.
+
+<br><br>
+
+<a name="remove_all"></a>
+```lua
+Callback.remove_all() -> nil
+```
+
+Removes all registered callbacks functions from your namespace.  
+
+**Parameters**  
+None
 
 <br><br>
 
