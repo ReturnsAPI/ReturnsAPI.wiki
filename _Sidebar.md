@@ -4,6 +4,7 @@
     <summary><i>General<i></summary>
 
     - [Callback](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback)
+    - [Color](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Color)
 
     </details>
     <details open>
