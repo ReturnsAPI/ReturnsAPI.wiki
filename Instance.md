@@ -1,20 +1,72 @@
-WIP  
-generated from `docs.py`
+WIP
 
-* [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#static-methods)
-  * [`Instance.exists`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#exists-static)
-  * [`Instance.find`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#find)
-  * [`Instance.find_all`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#find_all)
-  * [`Instance.count`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#count)
-  * [`Instance.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#wrap)
-  * [`Instance.wrap_invalid`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#wrap_invalid)
-  * [`Instance.get_data`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#get_data)
+* [**Enums**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#enums)
+  * [`Item.Property`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#Property)
+  * [`Item.LootTag`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#LootTag)
+  * [`Item.StackKind`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#StackKind)
 
-* [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#instance-methods)
-  * [`instance:exists`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#exists-instance)
-  * [`instance:destroy`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#destroy)
-  * [`instance:same`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#same)
-  * [`instance:is_colliding`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#is_colliding)
+* [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#static-methods)
+  * [`Item.new`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#new)
+  * [`Item.find`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#find)
+  * [`Item.find_all`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#find_all)
+  * [`Item.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#wrap)
+
+* [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#instance-methods)
+  * [`item:create`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#create)
+
+<br><br>
+
+---
+
+## Enums
+
+<a name="Property"></a>
+```lua
+Item.Property = {
+    NAMESPACE          = 0
+    IDENTIFIER         = 1
+    TOKEN_NAME         = 2
+    TOKEN_TEXT         = 3
+    ON_ACQUIRED        = 4
+    ON_REMOVED         = 5
+    TIER               = 6
+    SPRITE_ID          = 7
+    OBJECT_ID          = 8
+    ITEM_LOG_ID        = 9
+    ACHIEVEMENT_ID     = 10
+    IS_HIDDEN          = 11
+    EFFECT_DISPLAY     = 12
+    ACTOR_COMPONENT    = 13
+    LOOT_TAGS          = 14
+    IS_NEW_ITEM        = 15
+}
+```
+
+<a name="LootTag"></a>
+```lua
+Item.LootTag = {
+    CATEGORY_DAMAGE                 = 1,
+    CATEGORY_HEALING                = 2,
+    CATEGORY_UTILITY                = 4,
+    EQUIPMENT_BLACKLIST_ENIGMA      = 8,
+    EQUIPMENT_BLACKLIST_CHAOS       = 16,
+    EQUIPMENT_BLACKLIST_ACTIVATOR   = 32,
+    ITEM_BLACKLIST_ENGI_TURRETS     = 64,
+    ITEM_BLACKLIST_VENDOR           = 128,
+    ITEM_BLACKLIST_INFUSER          = 256
+}
+```
+
+<a name="StackKind"></a>
+```lua
+Item.StackKind = {
+    NORMAL          = 0,
+    TEMPORARY_BLUE  = 1,
+    TEMPORARY_RED   = 2,
+    ANY             = 3,
+    TEMPORARY_ANY   = 4
+}
+```
 
 <br><br>
 
@@ -22,108 +74,64 @@ generated from `docs.py`
 
 ## Static Methods
 
-<a name="exists-static"></a>
+<a name="new"></a>
 ```lua
-Instance.exists(instance) -> bool
+Item.new(identifier) -> Item
 ```
 
-Returns `true` if the instance exists, and `false` otherwise.  
-Also exists as an [`instance method`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#exists-instance).  
+Creates a new item with the given identifier if it does not already exist,  
+or returns the existing one if it does.  
 
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`instance` | Instance | The instance to check.
+`identifier` | string | The identifier for the item.
 
 <br><br>
 
 <a name="find"></a>
 ```lua
-Instance.find(instance) -> Instance
+Item.find(identifier, [namespace]) -> Item
 ```
 
-Returns the first instance of the specified object,  
-or an invalid instance (value of -4).  
+Searches for the specified item and returns it.  
+If no namespace is provided, searches in your mod's namespace first, and "ror" second.  
 
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`instance` | Instance | The instance to check.
+`identifier` | string | The identifier to search for.
+`[namespace]` | string | *Optional.* The namespace to search in.
 
 <br><br>
 
 <a name="find_all"></a>
 ```lua
-Instance.find_all(...) -> table, bool
+Item.find_all(filter, [property]) -> table, bool
 ```
 
-Returns a table of all instances of the specified object,  
-and a boolean that is `true` if the table is *not* empty.  
+Returns a table of items matching the specified filter and property,  
+and a boolean that is true if the table is *not* empty.  
 
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`...` |  | A variable amount of objects to check. <br>Alternatively, a table containing them can be provided.
-
-<br><br>
-
-<a name="count"></a>
-```lua
-Instance.count(object) -> number
-```
-
-Returns the instance count of the specified object.  
-
-**Parameters**  
-Parameter | Type | Description
-| - | - | -
-`object` | Object | The object to check.
+`filter` |  | The filter to search by.
+`[property]` | number | *Optional.* The property to check. <br>[`Item.Property.NAMESPACE`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#Property) by default.
 
 <br><br>
 
 <a name="wrap"></a>
 ```lua
-Instance.wrap(instance) -> Instance
+Item.wrap(item_id) -> Item
 ```
 
-Returns an Instance wrapper containing the provided instance.  
+Returns an Item wrapper containing the provided item ID.  
 
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`instance` | CInstance | The instance to wrap.
-
-<br><br>
-
-<a name="wrap_invalid"></a>
-```lua
-Instance.wrap_invalid() -> Instance
-```
-
-Returns an Instance wrapper containing a non-existent instance (specifically, the value `-4`).  
-
-**Parameters**  
-None
-
-<br><br>
-
-<a name="get_data"></a>
-```lua
-Instance.get_data(instance, [subtable], [namespace]) -> table
-```
-
-Returns a table unique to each instance (will be initially empty) and unique to each mod calling this.  
-(e.g., Given the same instance and two mods A and B, A calling `get_data` will return a different table to B calling `get_data`).  
-  
-This table is useful for storing lua data (such as tables) in instances, which cannot be done with normal instance variables.  
-It is automatically deleted upon the instance's destruction.  
-
-**Parameters**  
-Parameter | Type | Description
-| - | - | -
-`instance` | Instance | The instance to get the table from.
-`[subtable]` | string | *Optional.* If specified, returns a different table under the ID `subtable`. <br>Useful for organization and preventing variable name conflicts within a mod itself. <br>This string can be whatever you want.
-`[namespace]` | string | *Optional.* If specified, returns another mod's table for the instance.
+`item_id` | number | The item ID to wrap.
 
 <br><br>
 
@@ -131,58 +139,19 @@ Parameter | Type | Description
 
 ## Instance Methods
 
-<a name="exists-instance"></a>
+<a name="create"></a>
 ```lua
-instance:exists() -> bool
+item:create(x, y, [target]) -> Instance
 ```
 
-Returns `true` if the instance exists, and `false` otherwise.  
-Also exists as a [`static method`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#exists-static).  
-
-**Parameters**  
-None
-
-<br><br>
-
-<a name="destroy"></a>
-```lua
-instance:destroy() -> nil
-```
-
-Destroys the instance.  
-
-**Parameters**  
-None
-
-<br><br>
-
-<a name="same"></a>
-```lua
-instance:same(other) -> bool
-```
-
-Returns `true` if this instance is the same one as `other`.  
+Spawns and returns an item drop.  
 
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`other` | Instance | The other instance to check.
-
-<br><br>
-
-<a name="is_colliding"></a>
-```lua
-instance:is_colliding(object, [x], [y]) -> bool
-```
-
-Returns `true` if this instance is colliding with *any* instance of the specified object.  
-
-**Parameters**  
-Parameter | Type | Description
-| - | - | -
-`object` | Object | The object to check.
-`[x]` | number | *Optional.* The x position to check at. <br>Uses this instance's current position by default.
-`[y]` | number | *Optional.* The y position to check at. <br>Uses this instance's current position by default.
+`x` | number | The x spawn coordinate.
+`y` | number | The y spawn coordinate.
+`[target]` | Instance | *Optional.* If provided, the drop will move towards the target instance's position. <br>The position is determined on spawn, and does not follow the instance if they move. <br>If `nil`, will drop in a random direction around the spawn location.
 
 <br><br>
 
