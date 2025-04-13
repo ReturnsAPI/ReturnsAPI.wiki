@@ -1,5 +1,7 @@
 - ### [Home](https://github.com/ReturnsAPI/ReturnsAPI/wiki)
 
+    - [RValue](https://github.com/ReturnsAPI/ReturnsAPI/wiki/RValue)
+
     <details open>
     <summary><i>General<i></summary>
 
@@ -16,6 +18,7 @@
     - [Net](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Net)
     - [Packet](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Packet)
     - [Particle](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Particle)
+    - [RecalculateStats](https://github.com/ReturnsAPI/ReturnsAPI/wiki/RecalculateStats)
 
     </details>
     <details open>
