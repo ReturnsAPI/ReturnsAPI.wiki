@@ -7,10 +7,14 @@
     <summary><i>General<i></summary>
 
     - [AttackInfo](https://github.com/ReturnsAPI/ReturnsAPI/wiki/AttackInfo)
+    - [Buffer](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Buffer)
     - [Callback](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback)
+    - [Class](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Class)
     - [Color](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Color)
     - [Draw](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Draw)
     - [EffectDisplay](https://github.com/ReturnsAPI/ReturnsAPI/wiki/EffectDisplay)
+    - [Global](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Global)
+    - [GM](https://github.com/ReturnsAPI/ReturnsAPI/wiki/GM)
     - [HitInfo](https://github.com/ReturnsAPI/ReturnsAPI/wiki/HitInfo)
     - [Hook](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Hook)
     - [ItemTier](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ItemTier)
@@ -19,6 +23,7 @@
     - [Net](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Net)
     - [Packet](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Packet)
     - [Particle](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Particle)
+    - [ReadOnly](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ReadOnly)
     - [RecalculateStats](https://github.com/ReturnsAPI/ReturnsAPI/wiki/RecalculateStats)
     - [Script](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Script)
     - [Sound](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Sound)
