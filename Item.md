@@ -224,7 +224,7 @@ loot pool (will remove from all previous loot pools).
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`tier` | number | The [tier](https://github.com/ReturnsAPI/ReturnsAPI/wiki/<insert link>) to set.
+`tier` | number | The [tier](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ItemTier#constants) to set.
 
 <br><br>
 
