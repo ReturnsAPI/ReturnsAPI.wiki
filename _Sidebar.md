@@ -10,7 +10,9 @@
     <details open>
     <summary><i>Class Arrays<i></summary>
 
+    - [Buff](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Buff)
     - [Item](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item)
+    - [ItemLog](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ItemLog)
 
     </details>
     <details open>
