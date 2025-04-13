@@ -1,6 +1,7 @@
 - ### [Home](https://github.com/ReturnsAPI/ReturnsAPI/wiki)
 
-    - [RValue](https://github.com/ReturnsAPI/ReturnsAPI/wiki/RValue)  
+    - [RValue](https://github.com/ReturnsAPI/ReturnsAPI/wiki/RValue)
+    <br>
 
     <details open>
     <summary><i>General<i></summary>
