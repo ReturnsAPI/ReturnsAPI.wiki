@@ -19,5 +19,8 @@
     <summary><i>Instances<i></summary>
 
     - [Instance](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance)
+    - [Actor](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor)
+    - [Player](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Player)
+    - [Object](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Object)
 
     </details>
