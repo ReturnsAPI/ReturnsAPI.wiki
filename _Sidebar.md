@@ -5,6 +5,9 @@
 
     - [Callback](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback)
     - [Color](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Color)
+    - [Language](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Language)
+    - [Net](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Net)
+    - [Particle](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Particle)
 
     </details>
     <details open>
