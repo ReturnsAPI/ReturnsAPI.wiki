@@ -1,5 +1,3 @@
-WIP  
-
 * [**Enums**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#enums)
   * [`Item.Property`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#Property)
   * [`Item.LootTag`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#LootTag)
@@ -14,7 +12,11 @@ WIP
   * [`Item.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#wrap)
 
 * [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#instance-methods)
+  * [`item:show_properties`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#show_properties)
   * [`item:create`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#create)
+  * [`item:set_sprite`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#set_sprite)
+  * [`item:set_tier`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#set_tier)
+  * [`item:set_loot_tags`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#set_loot_tags)
 
 <br><br>
 
@@ -80,20 +82,20 @@ Property | Type | Description
 | - | - | -
 `namespace` | string | The namespace the item is in.
 `identifier` | string | The identifier for the item within the namespace.
-`token_name` | string | 
-`token_text` | string | 
+`token_name` | string | The localization token for the item's name.
+`token_text` | string | The localization token for the item's pickup text.
 `on_acquired` | number | The ID of the callback that runs when the item is acquired.
 `on_removed` | number | The ID of the callback that runs when the item is removed.
 `tier` | number | The tier of the item.
-`sprite_id` | number | The sprite ID of the item.
-`object_id` | number | The object ID of the item.
+`sprite_id` | sprite | The sprite ID of the item.
+`object_id` | object | The object ID of the item.
 `item_log_id` | number | The item log ID of the item.
 `achievement_id` | number | The achievement ID of the item. <br>If *not* `-1`, the item will be locked until the achievement is unlocked.
 `is_hidden` | bool | 
 `effect_display` |  | 
 `actor_component` |  | 
 `loot_tags` | number | The sum of all loot tags applied to the item.
-`is_new_item` | bool | `true` for new vanilla items added in *Returns*, and for new modded items.
+`is_new_item` | bool | `true` for new vanilla items added in *Returns*.
 
 <br><br>
 
@@ -118,7 +120,7 @@ Parameter | Type | Description
 
 <a name="find"></a>
 ```lua
-Item.find(identifier, [namespace]) -> Item
+Item.find(identifier, [namespace]) -> Item or nil
 ```
 
 Searches for the specified item and returns it.  
@@ -139,6 +141,9 @@ Item.find_all(filter, [property]) -> table, bool
 
 Returns a table of items matching the specified filter and property,  
 and a boolean that is `true` if the table is *not* empty.  
+  
+**NOTE:** Filtering by a non-namespace property is *very slow*!  
+Try not to do that too much.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -166,6 +171,18 @@ Parameter | Type | Description
 
 ## Instance Methods
 
+<a name="show_properties"></a>
+```lua
+item:show_properties() -> nil
+```
+
+Prints the item's properties.  
+
+**Parameters**  
+None
+
+<br><br>
+
 <a name="create"></a>
 ```lua
 item:create(x, y, [target]) -> Instance
@@ -179,6 +196,49 @@ Parameter | Type | Description
 `x` | number | The x spawn coordinate.
 `y` | number | The y spawn coordinate.
 `[target]` | Instance | *Optional.* If provided, the drop will move towards the target instance's position. <br>The position is determined on spawn, and does not follow the instance if they move. <br>If `nil`, will drop in a random direction around the spawn location.
+
+<br><br>
+
+<a name="set_sprite"></a>
+```lua
+item:set_sprite(sprite) -> nil
+```
+
+Sets the sprite of the item.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`sprite` | Sprite | The sprite to set.
+
+<br><br>
+
+<a name="set_tier"></a>
+```lua
+item:set_tier(tier) -> nil
+```
+
+Sets the tier of the item, and assigns it to the appropriate  
+loot pool (will remove from all previous loot pools).  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`tier` | number | The [tier](https://github.com/ReturnsAPI/ReturnsAPI/wiki/<insert link>) to set.
+
+<br><br>
+
+<a name="set_loot_tags"></a>
+```lua
+item:set_loot_tags(...) -> nil
+```
+
+Sets the loot tags of the item.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`...` | number(s) | A variable number of [loot tags](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#LootTag) to add.
 
 <br><br>
 
