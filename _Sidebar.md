@@ -20,6 +20,11 @@
     - [Packet](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Packet)
     - [Particle](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Particle)
     - [RecalculateStats](https://github.com/ReturnsAPI/ReturnsAPI/wiki/RecalculateStats)
+    - [Script](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Script)
+    - [Sound](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Sound)
+    - [Sprite](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Sprite)
+    - [Util](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util)
+    - [Wrap](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Wrap)
 
     </details>
     <details open>
