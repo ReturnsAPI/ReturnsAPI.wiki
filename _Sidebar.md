@@ -12,7 +12,9 @@
     - [Hook](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Hook)
     - [ItemTier](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ItemTier)
     - [Language](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Language)
+    - [LootPool](https://github.com/ReturnsAPI/ReturnsAPI/wiki/LootPool)
     - [Net](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Net)
+    - [Packet](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Packet)
     - [Particle](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Particle)
 
     </details>
