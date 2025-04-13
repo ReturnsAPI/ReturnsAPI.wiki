@@ -25,7 +25,7 @@ Parameter | Type | Description
   
 | Parameter | Type  | Description  
 | --------- | ----- | -----------  
-| table     | table | A numerically-indexed Lua table to convert into an array.  
+| `table`   | table | A numerically-indexed Lua table to convert into an array.  
 
 <br><br>
 
