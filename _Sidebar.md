@@ -11,6 +11,15 @@
 
     </details>
     <details open>
+    <summary><i>Data Structures<i></summary>
+
+    - [Array](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Array)
+    - [List](https://github.com/ReturnsAPI/ReturnsAPI/wiki/List)
+    - [Map](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Map)
+    - [Struct](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Struct)
+
+    </details>
+    <details open>
     <summary><i>Class Arrays<i></summary>
 
     - [Buff](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Buff)
