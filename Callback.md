@@ -1,5 +1,3 @@
-WIP
-
 * [**Constants**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#constants)
 
 * [**Enums**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#enums)
@@ -72,6 +70,7 @@ Callback.CONSOLE_ON_COMMAND                   = 42
 <a name="Priority"></a>
 ```lua
 Callback.Priority = {
+    NORMAL  = 0,
     BEFORE  = 1000,
     AFTER   = -1000
 }
@@ -103,9 +102,9 @@ Callback.add(callback, fn, [priority]) -> number
 ```
 
 Registers a function under a callback type.  
-Returns the unique ID of the registered callback.  
+Returns the unique ID of the registered function.  
   
-**Convention**  
+**Priority Convention**  
 To allow for a decent amount of space between priorities,  
 use the enum values in [`Callback.Priority`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#Priority).  
 If you need to be more specific than that, try to keep a distance of at least `100`.  
@@ -115,7 +114,7 @@ Parameter | Type | Description
 | - | - | -
 `callback` | number | The [callback type](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#constants) to register under.
 `fn` | function | The function to register. <br>The parameters for it depend on the callback type (see below).
-`[priority]` | number | *Optional.* The priority of the function. <br>Higher values run before lower ones; can be negative. <br>`0` by default.
+`[priority]` | number | *Optional.* The priority of the function. <br>Higher values run before lower ones; can be negative. <br>`Callback.Priority.NORMAL` (`0`) by default.
   
 **Callbacks**  
 Parameters are listed in order for each callback.  
@@ -178,7 +177,7 @@ The ID is the one from [`Callback.add`](https://github.com/ReturnsAPI/ReturnsAPI
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`id` | number | The unique ID of the registered callback to remove.
+`id` | number | The unique ID of the registered function to remove.
 
 <br><br>
 
@@ -188,6 +187,8 @@ Callback.remove_all() -> nil
 ```
 
 Removes all registered callbacks functions from your namespace.  
+  
+Automatically called when you hotload your mod.  
 
 **Parameters**  
 None
