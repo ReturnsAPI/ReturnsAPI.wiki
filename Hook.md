@@ -1,21 +1,8 @@
-* [**Constants**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Hook#constants)  
-
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Hook#static-methods)  
   * [`Hook.pre`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Hook#pre)  
   * [`Hook.post`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Hook#post)  
   * [`Hook.remove`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Hook#remove)  
   * [`Hook.remove_all`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Hook#remove_all)  
-
-<br><br>
-
----
-
-## Constants  
-
-```lua
-Hook.PRE     = 0  
-Hook.POST    = 1  
-```
 
 <br><br>
 
@@ -73,7 +60,7 @@ Hook.remove(id) -> nil
 ```
 
 Removes a registered hook function.  
-The ID is the one from [`Hook.add`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Hook#add).  
+The ID is the one from [`Hook.pre`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Hook#pre) /@link {`Hook.post`  
 
 **Parameters**  
 Parameter | Type | Description
