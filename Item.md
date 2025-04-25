@@ -178,6 +178,7 @@ item:print_properties() -> nil
 Prints the item's properties.  
 
 **Parameters**  
+None
 
 <br><br>
 

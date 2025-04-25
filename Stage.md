@@ -133,6 +133,7 @@ Stage.print_tiers() -> nil
 Prints the stage progression order.  
 
 **Parameters**  
+None
 
 <br><br>
 

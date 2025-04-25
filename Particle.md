@@ -165,3 +165,4 @@ particle:get_identifier() -> string
 Returns the identifier of the particle.  
 
 **Parameters**  
+None

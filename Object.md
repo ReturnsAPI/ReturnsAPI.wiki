@@ -226,3 +226,4 @@ object:get_tags() -> table
 Returns a table of this object's tags.  
 
 **Parameters**  
+None

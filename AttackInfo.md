@@ -84,6 +84,7 @@ instead of having been multiplied as a damage coefficient.
 *Technical:* Divides `damage` by `parent.damage`.  
 
 **Parameters**  
+None
 
 <br><br>
 
@@ -95,6 +96,7 @@ attackInfo:get_damage_nocrit() -> number
 Returns the attack's damage *before* critical calculation.  
 
 **Parameters**  
+None
 
 <br><br>
 

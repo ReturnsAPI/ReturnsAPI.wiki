@@ -97,3 +97,4 @@ buff:print_properties() -> nil
 Prints the buff's properties.  
 
 **Parameters**  
+None

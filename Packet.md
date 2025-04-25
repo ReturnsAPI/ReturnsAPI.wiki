@@ -23,6 +23,7 @@ Packet.new() -> Packet
 Creates a new Packet and returns it.  
 
 **Parameters**  
+None
 
 <br><br>
 

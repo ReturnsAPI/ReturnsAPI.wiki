@@ -32,3 +32,4 @@ Removes all registered stat recalculation functions from your namespace.
 Automatically called when you hotload your mod.  
 
 **Parameters**  
+None

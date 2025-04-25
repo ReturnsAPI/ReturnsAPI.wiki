@@ -20,6 +20,7 @@ Returns the Player instance of this game client,
 or an invalid Instance if they do not exist.  
 
 **Parameters**  
+None
 
 <br><br>
 
@@ -36,6 +37,7 @@ Returns the player's current equipment.
 Always `nil` for non-player actors.  
 
 **Parameters**  
+None
 
 <br><br>
 

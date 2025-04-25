@@ -187,6 +187,7 @@ Returns `true` if the instance exists, and `false` otherwise.
 Also exists as a [static method](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#exists-static).  
 
 **Parameters**  
+None
 
 <br><br>
 
@@ -200,6 +201,7 @@ Destroys the instance.
 Also exists as a [static method](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#destroy-static).  
 
 **Parameters**  
+None
 
 <br><br>
 
@@ -211,6 +213,7 @@ instance:get_object() -> Object
 Returns the object that the instance is a type of.  
 
 **Parameters**  
+None
 
 <br><br>
 
@@ -222,6 +225,7 @@ instance:get_object_index() -> number
 Returns the instance's correct object index, accounting for custom objects.  
 
 **Parameters**  
+None
 
 <br><br>
 
@@ -319,3 +323,4 @@ instance:print_variables() -> nil
 Prints the instances's variables.  
 
 **Parameters**  
+None

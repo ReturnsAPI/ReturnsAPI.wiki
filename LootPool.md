@@ -109,6 +109,7 @@ lootPool:print_properties() -> nil
 Prints the loot pool's properties.  
 
 **Parameters**  
+None
 
 <br><br>
 

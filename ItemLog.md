@@ -139,6 +139,7 @@ itemLog:print_properties() -> nil
 Prints the item log's properties.  
 
 **Parameters**  
+None
 
 <br><br>
 

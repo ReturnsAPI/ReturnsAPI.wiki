@@ -18,6 +18,7 @@ Adds a new function to run during ReturnsAPI's initialization loop.
 This happens after all vanilla content has loaded.  
 
 **Parameters**  
+None
 
 <br><br>
 
@@ -30,6 +31,7 @@ Returns `true` if ReturnsAPI's initialization loop has started.
 This happens after all vanilla content has loaded.  
 
 **Parameters**  
+None
 
 <br><br>
 
@@ -41,3 +43,4 @@ Initialize.is_done() -> bool
 Returns `true` if ReturnsAPI's initialization loop has finished.  
 
 **Parameters**  
+None

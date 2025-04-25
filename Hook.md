@@ -79,3 +79,4 @@ Removes all registered hook functions from your namespace.
 Automatically called when you hotload your mod.  
 
 **Parameters**  
+None

@@ -28,6 +28,7 @@ Returns `true` if the actor is on the
 ground and is *not* climbing on a rope.  
 
 **Parameters**  
+None
 
 <br><br>
 
@@ -39,6 +40,7 @@ actor:is_climbing() -> bool
 Returns `true` if the actor is climbing on a rope.  
 
 **Parameters**  
+None
 
 <br><br>
 
@@ -243,3 +245,4 @@ Returns the player's current equipment.
 Always `nil` for non-player actors.  
 
 **Parameters**  
+None

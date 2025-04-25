@@ -88,3 +88,4 @@ itemTier:print_properties() -> nil
 Prints the item tier's properties.  
 
 **Parameters**  
+None

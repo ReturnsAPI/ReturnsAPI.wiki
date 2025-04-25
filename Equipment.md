@@ -140,6 +140,7 @@ equipment:print_properties() -> nil
 Prints the equipment's properties.  
 
 **Parameters**  
+None
 
 <br><br>
 
@@ -210,6 +211,7 @@ equipment:is_passive() -> bool
 Returns `true` if this equipment is marked as passive.  
 
 **Parameters**  
+None
 
 <br><br>
 

@@ -38,3 +38,4 @@ Removes all registered damage calculation functions from your namespace.
 Automatically called when you hotload your mod.  
 
 **Parameters**  
+None

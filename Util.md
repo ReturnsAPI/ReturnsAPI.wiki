@@ -95,6 +95,7 @@ Prints the results of `GM.debug_get_callstack()`.
 The value at the top was the most recent previous call.  
 
 **Parameters**  
+None
 
 <br><br>
 

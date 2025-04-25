@@ -191,3 +191,4 @@ Removes all registered callbacks functions from your namespace.
 Automatically called when you hotload your mod.  
 
 **Parameters**  
+None
