@@ -4,13 +4,15 @@
     <br>
 
     <details open>
-    <summary><i>General<i></summary>
+    <summary><i>General (need to sort)<i></summary>
 
+    - [Alarm](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Alarm)
     - [AttackInfo](https://github.com/ReturnsAPI/ReturnsAPI/wiki/AttackInfo)
     - [Buffer](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Buffer)
     - [Callback](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback)
     - [Class](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Class)
     - [Color](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Color)
+    - [DamageCalculate](https://github.com/ReturnsAPI/ReturnsAPI/wiki/DamageCalculate)
     - [Draw](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Draw)
     - [EffectDisplay](https://github.com/ReturnsAPI/ReturnsAPI/wiki/EffectDisplay)
     - [Global](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Global)
@@ -46,8 +48,10 @@
     <summary><i>Class Arrays<i></summary>
 
     - [Buff](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Buff)
+    - [Equipment](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Equipment)
     - [Item](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item)
     - [ItemLog](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ItemLog)
+    - [Stage](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Stage)
 
     </details>
     <details open>
