@@ -110,7 +110,7 @@ Try not to do that too much.
 Parameter | Type | Description
 | - | - | -
 `filter` |  | The filter to search by.
-`[property]` | number | The property to check. <br>[`Equipment.Property.NAMESPACE`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Equipment#Property)by default.
+`[property]` | number | The property to check. <br>[`Equipment.Property.NAMESPACE`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Equipment#Property) by default.
 
 <br><br>
 
@@ -184,7 +184,7 @@ loot pool (will remove from all previous loot pools).
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`tier` | number | The [tier](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ItemTier#constants)to set.
+`tier` | number | The [tier](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ItemTier#constants) to set.
 
 <br><br>
 
@@ -198,7 +198,7 @@ Sets the loot tags of the equipment.
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`...` | number(s) | A variable number of [loot tags](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#LootTag)to add.
+`...` | number(s) | A variable number of [loot tags](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#LootTag) to add.
 
 <br><br>
 

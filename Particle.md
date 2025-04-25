@@ -135,7 +135,7 @@ Parameter | Type | Description
 `x` | number | The x coordinate to spawn at.
 `y` | number | The y coordinate to spawn at.
 `[count]` | number | The number of particles to spawn. <br>`1` by default.
-`[system]` | number | The [particle system](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Particle#System)to use. <br>`Particle.System.ABOVE` by default.
+`[system]` | number | The [particle system](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Particle#System) to use. <br>`Particle.System.ABOVE` by default.
 
 <br><br>
 
@@ -153,7 +153,7 @@ Parameter | Type | Description
 `y` | number | The y coordinate to spawn at.
 `[color]` | color | The color to blend. <br>`Color.WHITE` by default.
 `[count]` | number | The number of particles to spawn. <br>`1` by default.
-`[system]` | number | The [particle system](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Particle#System)to use. <br>`Particle.System.ABOVE` by default.
+`[system]` | number | The [particle system](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Particle#System) to use. <br>`Particle.System.ABOVE` by default.
 
 <br><br>
 

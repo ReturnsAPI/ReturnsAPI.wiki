@@ -102,7 +102,7 @@ Parameter | Type | Description
 `particle_type` | Particle | The particle type.
 `rate` | number | 
 `amount` | number | 
-`[system]` | number | The [particle system](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Particle#System)to use. <br>`Particle.System.ABOVE` by default.
+`[system]` | number | The [particle system](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Particle#System) to use. <br>`Particle.System.ABOVE` by default.
 `[xrand]` | number | 
 `[yrand]` | number | 
 `[color]` | color | The color to blend with. <br>`Color.WHITE` by default.
