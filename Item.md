@@ -7,12 +7,12 @@
 
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#static-methods)  
   * [`Item.new`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#new)  
-  * [`Item.find`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#)  
-  * [`Item.find_all`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#)  
-  * [`Item.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#)  
+  * [`Item.find`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#find)  
+  * [`Item.find_all`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#find_all)  
+  * [`Item.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#wrap)  
 
 * [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#instance-methods)  
-  * [`item:print_properties`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#)  
+  * [`item:print_properties`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#print_properties)  
   * [`item:create`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#create)  
   * [`item:set_sprite`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#set_sprite)  
   * [`item:set_tier`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#set_tier)  
@@ -118,7 +118,7 @@ Parameter | Type | Description
 
 <br><br>
 
-<a name=""></a>
+<a name="find"></a>
 ```lua
 Item.find(identifier, [namespace]) -> Item or nil  
 ```
@@ -134,7 +134,7 @@ Parameter | Type | Description
 
 <br><br>
 
-<a name=""></a>
+<a name="find_all"></a>
 ```lua
 Item.find_all(filter, [property]) -> table  
 ```
@@ -152,7 +152,7 @@ Parameter | Type | Description
 
 <br><br>
 
-<a name=""></a>
+<a name="wrap"></a>
 ```lua
 Item.wrap(item_id) -> Item  
 ```
@@ -170,7 +170,7 @@ Parameter | Type | Description
 
 ## Instance Methods  
 
-<a name=""></a>
+<a name="print_properties"></a>
 ```lua
 item:print_properties() -> nil  
 ```

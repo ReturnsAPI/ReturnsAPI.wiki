@@ -10,7 +10,7 @@
   * [`ItemLog.new_from_equipment`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ItemLog#new_from_equipment)  
 
 * [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ItemLog#instance-methods)  
-  * [`itemLog:print_properties`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ItemLog#)  
+  * [`itemLog:print_properties`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ItemLog#print_properties)  
   * [`itemLog:set_group`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ItemLog#set_group)  
 
 <br><br>
@@ -131,7 +131,7 @@ Parameter | Type | Description
 
 ## Instance Methods  
 
-<a name=""></a>
+<a name="print_properties"></a>
 ```lua
 itemLog:print_properties() -> nil  
 ```

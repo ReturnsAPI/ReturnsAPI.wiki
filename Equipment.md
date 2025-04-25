@@ -3,12 +3,12 @@
 
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Equipment#static-methods)  
   * [`Equipment.new`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Equipment#new)  
-  * [`Equipment.find`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Equipment#)  
-  * [`Equipment.find_all`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Equipment#)  
-  * [`Equipment.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Equipment#)  
+  * [`Equipment.find`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Equipment#find)  
+  * [`Equipment.find_all`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Equipment#find_all)  
+  * [`Equipment.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Equipment#wrap)  
 
 * [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Equipment#instance-methods)  
-  * [`equipment:print_properties`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Equipment#)  
+  * [`equipment:print_properties`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Equipment#print_properties)  
   * [`equipment:create`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Equipment#create)  
   * [`equipment:set_sprite`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Equipment#set_sprite)  
   * [`equipment:set_tier`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Equipment#set_tier)  
@@ -80,7 +80,7 @@ Parameter | Type | Description
 
 <br><br>
 
-<a name=""></a>
+<a name="find"></a>
 ```lua
 Equipment.find(identifier, [namespace]) -> Equipment or nil  
 ```
@@ -96,7 +96,7 @@ Parameter | Type | Description
 
 <br><br>
 
-<a name=""></a>
+<a name="find_all"></a>
 ```lua
 Equipment.find_all(filter, [property]) -> table  
 ```
@@ -114,7 +114,7 @@ Parameter | Type | Description
 
 <br><br>
 
-<a name=""></a>
+<a name="wrap"></a>
 ```lua
 Equipment.wrap(equip_id) -> Equipment  
 ```
@@ -132,7 +132,7 @@ Parameter | Type | Description
 
 ## Instance Methods  
 
-<a name=""></a>
+<a name="print_properties"></a>
 ```lua
 equipment:print_properties() -> nil  
 ```

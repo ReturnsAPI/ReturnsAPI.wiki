@@ -5,10 +5,10 @@
 
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Stage#static-methods)  
   * [`Stage.new`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Stage#new)  
-  * [`Stage.find`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Stage#)  
-  * [`Stage.find_all`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Stage#)  
+  * [`Stage.find`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Stage#find)  
+  * [`Stage.find_all`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Stage#find_all)  
   * [`Stage.print_tiers`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Stage#print_tiers)  
-  * [`Stage.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Stage#)  
+  * [`Stage.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Stage#wrap)  
 
 * [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Stage#instance-methods)  
   * [`stage:set_tier`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Stage#set_tier)  
@@ -91,7 +91,7 @@ Parameter | Type | Description
 
 <br><br>
 
-<a name=""></a>
+<a name="find"></a>
 ```lua
 Stage.find(identifier, [namespace]) -> Stage or nil  
 ```
@@ -107,7 +107,7 @@ Parameter | Type | Description
 
 <br><br>
 
-<a name=""></a>
+<a name="find_all"></a>
 ```lua
 Stage.find_all(filter, [property]) -> table  
 ```
@@ -136,7 +136,7 @@ Prints the stage progression order.
 
 <br><br>
 
-<a name=""></a>
+<a name="wrap"></a>
 ```lua
 Stage.wrap(stage_id) -> Stage  
 ```
