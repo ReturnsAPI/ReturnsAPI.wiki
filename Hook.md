@@ -60,7 +60,7 @@ Hook.remove(id) -> nil
 ```
 
 Removes a registered hook function.  
-The ID is the one from [`Hook.pre`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Hook#pre) /  
+The ID is the one from [`Hook.pre`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Hook#pre) / [`Hook.post`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Hook#post).  
 
 **Parameters**  
 Parameter | Type | Description
