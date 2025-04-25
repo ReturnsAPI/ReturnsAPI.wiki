@@ -1,37 +1,37 @@
-* [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Struct#static-methods)
-  * [`Struct.new`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Struct#new)
-  * [`Struct.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Struct#wrap)
-  * [`Struct.wrap_yyobjectbase`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Struct#wrap_yyobjectbase)
-  * [`Struct.is`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Struct#is)
+* [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Struct#static-methods)  
+  * [`Struct.new`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Struct#new)  
+  * [`Struct.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Struct#wrap)  
+  * [`Struct.wrap_yyobjectbase`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Struct#wrap_yyobjectbase)  
+  * [`Struct.is`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Struct#is)  
 
 <br><br>
 
 ---
 
-## Static Methods
+## Static Methods  
 
 <a name="new"></a>
 ```lua
-Struct.new([constructor], [...]) -> Struct
+Struct.new([constructor], [...]) -> Struct  
 ```
 
-Returns a newly created GameMaker struct.  
-Can also create one from a constructor.  
+Returns a newly created GameMaker struct.
+Can also create one from a constructor.
 
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`[constructor]` | number | *Optional.* The constructor to use.
-`[...]` |  | *Optional.* Arguments to pass to the constructor.
+`[constructor]` | number | The constructor to use.
+`[...]` |  | Arguments to pass to the constructor.
 
 <br><br>
 
 <a name="wrap"></a>
 ```lua
-Struct.wrap(struct) -> Struct
+Struct.wrap(struct) -> Struct  
 ```
 
-Returns a Struct wrapper containing the provided struct.  
+Returns a Struct wrapper containing the provided struct.
 
 **Parameters**  
 Parameter | Type | Description
@@ -42,29 +42,26 @@ Parameter | Type | Description
 
 <a name="wrap_yyobjectbase"></a>
 ```lua
-Struct.wrap_yyobjectbase(struct) -> Struct
+Struct.wrap_yyobjectbase(struct_yy) -> Struct  
 ```
 
-Returns a Struct wrapper containing the provided struct.  
+Returns a Struct wrapper containing the provided struct.
 
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`struct` |  | `struct YYObjectBase*` pointing to a struct.
+`struct_yy` |  | `struct YYObjectBase*` pointing to a struct.
 
 <br><br>
 
 <a name="is"></a>
 ```lua
-Struct.is(value) -> bool
+Struct.is(value) -> bool  
 ```
 
-Returns `true` if `value` is a struct, and `false` otherwise.  
+Returns `true` if `value` is a struct, and `false` otherwise.
 
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
 `value` | RValue or Array wrapper | The value to check.
-
-<br><br>
-

@@ -411,7 +411,7 @@ Util.jit_off(fn) -> strings
 ```
 
 Returns back the function (or table of functions) with JIT compilation disabled.
-Use in tandem with memory hooks.
+Use in tandem with ImGui callbacks.
 
 **Parameters**  
 Parameter | Type | Description
