@@ -1,6 +1,6 @@
 This class allows for manipulation of GameMaker arrays.  
   
-<br>* [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Array#static-methods)  
+* [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Array#static-methods)  
   * [`Array.new`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Array#new)  
   * [`Array.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Array#wrap)  
   * [`Array.wrap_i64`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Array#wrap_i64)  
