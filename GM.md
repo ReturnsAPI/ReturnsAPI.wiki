@@ -13,4 +13,7 @@ E.g.,
 -- The first two arguments are `self, other`  
 GM.SO.recalculate_stats(actor, actor)  
 ```  
- 
+  
+<br><br>
+
+---

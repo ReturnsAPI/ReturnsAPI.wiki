@@ -20,6 +20,10 @@ E.g.,
 self_struct.skill_start_cooldown()  
 ```  
   
+<br><br>
+
+---
+
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Script#static-methods)  
   * [`Script.bind`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Script#bind)  
   * [`Script.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Script#wrap)  

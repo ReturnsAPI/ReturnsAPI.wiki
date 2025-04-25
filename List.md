@@ -3,6 +3,10 @@ This class allows for easier manipulation of GameMaker DS Lists.
 DS resources should always be destroyed once  
 they are no longer in use to free up memory.  
   
+<br><br>
+
+---
+
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/List#static-methods)  
   * [`List.new`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/List#new)  
   * [`List.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/List#wrap)  

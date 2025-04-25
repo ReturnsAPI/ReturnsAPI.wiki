@@ -2,6 +2,10 @@ This class provides get/set functionality for GameMaker instances,
 as well as allowing GM function calls with the  
 instance passed in as `self`/`other` using `:` syntax.  
   
+<br><br>
+
+---
+
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#static-methods)  
   * [`Instance.create`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#create)  
   * [`Instance.exists`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#exists-static)  

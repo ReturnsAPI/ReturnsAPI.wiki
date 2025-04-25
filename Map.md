@@ -3,6 +3,10 @@ This class allows for easier manipulation of GameMaker DS Maps.
 DS resources should always be destroyed once  
 they are no longer in use to free up memory.  
   
+<br><br>
+
+---
+
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Map#static-methods)  
   * [`Map.new`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Map#new)  
   * [`Map.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Map#wrap)  

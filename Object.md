@@ -1,5 +1,9 @@
 This class provides some functionality for manipulating GameMaker objects.  
   
+<br><br>
+
+---
+
 * [**Enums**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Object#enums)  
   * [`Object.Property`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Object#Property)  
   * [`Object.Parent`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Object#Parent)  
