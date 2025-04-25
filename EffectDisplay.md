@@ -52,7 +52,7 @@ Returns a EffectDisplaySprite struct.
 Parameter | Type | Description
 | - | - | -
 `sprite` | sprite | The sprite ID.
-`[priority]` | number | The [draw priority](https://github.com/ReturnsAPI/ReturnsAPI/wiki/EffectDisplay#DrawPriority) . <br>`EffectDisplay.DrawPriority.ABOVE` by default.
+`[priority]` | number | The [draw priority](https://github.com/ReturnsAPI/ReturnsAPI/wiki/EffectDisplay#DrawPriority). <br>`EffectDisplay.DrawPriority.ABOVE` by default.
 `[anim_speed]` | number | The animation speed. <br>`0` by default.
 `[x_origin]` | number | The x coordinate of the origin (offset). <br>`0` by default.
 `[y_origin]` | number | The y coordinate of the origin (offset). <br>`0` by default.
@@ -70,7 +70,7 @@ Returns a EffectDisplayFunction struct.
 Parameter | Type | Description
 | - | - | -
 `func` | function | The function to bind.
-`[priority]` | number | The [draw priority](https://github.com/ReturnsAPI/ReturnsAPI/wiki/EffectDisplay#DrawPriority) . <br>`EffectDisplay.DrawPriority.BODY` by default.
+`[priority]` | number | The [draw priority](https://github.com/ReturnsAPI/ReturnsAPI/wiki/EffectDisplay#DrawPriority). <br>`EffectDisplay.DrawPriority.BODY` by default.
 
 <br><br>
 
@@ -102,7 +102,7 @@ Parameter | Type | Description
 `particle_type` | Particle | The particle type.
 `rate` | number | 
 `amount` | number | 
-`[system]` | number | The [particle system](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Particle#System) to use. <br>`Particle.System.ABOVE` by default.
+`[system]` | number | The [particle system](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Particle#System)to use. <br>`Particle.System.ABOVE` by default.
 `[xrand]` | number | 
 `[yrand]` | number | 
 `[color]` | color | The color to blend with. <br>`Color.WHITE` by default.

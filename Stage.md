@@ -121,7 +121,7 @@ Try not to do that too much.
 Parameter | Type | Description
 | - | - | -
 `filter` |  | The filter to search by.
-`[property]` | number | The property to check. <br>[`Stage.Property.NAMESPACE`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Stage#Property) by default.
+`[property]` | number | The property to check. <br>[`Stage.Property.NAMESPACE`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Stage#Property)by default.
 
 <br><br>
 

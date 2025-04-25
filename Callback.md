@@ -106,13 +106,13 @@ Returns the unique ID of the registered function.
   
 **Priority Convention**  
 To allow for a decent amount of space between priorities,  
-use the enum values in [`Callback.Priority`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#Priority) .  
+use the enum values in [`Callback.Priority`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#Priority).  
 If you need to be more specific than that, try to keep a distance of at least `100`.  
   
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`callback` | number | The [callback type](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#constants) to register under.
+`callback` | number | The [callback type](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#constants)to register under.
 `fn` | function | The function to register. <br>The parameters for it depend on the callback type (see below).
 `[priority]` | number | The priority of the function. <br>Higher values run before lower ones; can be negative. <br>`Callback.Priority.NORMAL` (`0`) by default.  
   
@@ -172,7 +172,7 @@ Callback.remove(id) -> nil
 ```
 
 Removes a registered callback function.  
-The ID is the one from [`Callback.add`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#add) .  
+The ID is the one from [`Callback.add`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#add).  
 
 **Parameters**  
 Parameter | Type | Description

@@ -310,7 +310,7 @@ Parameter | Type | Description
 Util.string_to_table(string) -> table  
 ```
 
-Returns the table from a [string encoding](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#table_to_string) .  
+Returns the table from a [string encoding](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#table_to_string).  
 
 **Parameters**  
 Parameter | Type | Description

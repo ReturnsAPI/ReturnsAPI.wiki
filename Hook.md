@@ -33,7 +33,7 @@ Returns the unique ID of the registered function.
   
 **Priority Convention**  
 To allow for a decent amount of space between priorities,  
-use the enum values in [`Callback.Priority`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#Priority) .  
+use the enum values in [`Callback.Priority`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#Priority).  
 If you need to be more specific than that, try to keep a distance of at least `100`.  
 
 **Parameters**  
@@ -55,7 +55,7 @@ Returns the unique ID of the registered function.
   
 **Priority Convention**  
 To allow for a decent amount of space between priorities,  
-use the enum values in [`Callback.Priority`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#Priority) .  
+use the enum values in [`Callback.Priority`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#Priority).  
 If you need to be more specific than that, try to keep a distance of at least `100`.  
 
 **Parameters**  
@@ -73,7 +73,7 @@ Hook.remove(id) -> nil
 ```
 
 Removes a registered hook function.  
-The ID is the one from [`Hook.add`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Hook#add) .  
+The ID is the one from [`Hook.add`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Hook#add).  
 
 **Parameters**  
 Parameter | Type | Description

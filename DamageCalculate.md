@@ -17,7 +17,7 @@ Registers a function for modifying damage calculation.
   
 **Priority Convention**  
 To allow for a decent amount of space between priorities,  
-use the enum values in [`Callback.Priority`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#Priority) .  
+use the enum values in [`Callback.Priority`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#Priority).  
 If you need to be more specific than that, try to keep a distance of at least `100`.  
 
 **Parameters**  

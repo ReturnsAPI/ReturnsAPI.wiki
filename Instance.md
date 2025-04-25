@@ -34,7 +34,7 @@ Instance.create(object, x, y) -> Instance
 
 Creates and returns an instance of the specified object.  
   
-Also exists as a [method of Object](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Object#create) .  
+Also exists as a [method of Object](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Object#create).  
 
 **Parameters**  
 Parameter | Type | Description
@@ -52,7 +52,7 @@ Instance.exists(inst) -> bool
 
 Returns `true` if the instance exists, and `false` otherwise.  
   
-Also exists as an [instance method](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#exists-instance) .  
+Also exists as an [instance method](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#exists-instance).  
 
 **Parameters**  
 Parameter | Type | Description
@@ -68,7 +68,7 @@ Instance.destroy(inst) -> nil
 
 Destroys the instance.  
   
-Also exists as an [instance method](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#destroy-instance) .  
+Also exists as an [instance method](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#destroy-instance).  
 
 **Parameters**  
 Parameter | Type | Description
@@ -184,7 +184,7 @@ instance:exists() -> bool
 
 Returns `true` if the instance exists, and `false` otherwise.  
   
-Also exists as a [static method](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#exists-static) .  
+Also exists as a [static method](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#exists-static).  
 
 **Parameters**  
 
@@ -197,7 +197,7 @@ instance:destroy() -> nil
 
 Destroys the instance.  
   
-Also exists as a [static method](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#destroy-static) .  
+Also exists as a [static method](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#destroy-static).  
 
 **Parameters**  
 

@@ -136,7 +136,7 @@ object:create(x, y) -> Instance
 
 Creates and returns an instance of the specified object.  
   
-Also exists as a [method of Instance](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#create) .  
+Also exists as a [method of Instance](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#create).  
 
 **Parameters**  
 Parameter | Type | Description
@@ -181,7 +181,7 @@ object:add_tag(tag) -> nil
 
 Adds a tag to this object.  
 The purpose of this is to allow for easier lookup  
-for groups of objects (see [`Object.find_by_tag`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Object#find_by_tag) ).  
+for groups of objects (see [`Object.find_by_tag`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Object#find_by_tag)).  
 
 **Parameters**  
 Parameter | Type | Description

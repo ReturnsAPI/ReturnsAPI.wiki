@@ -63,7 +63,7 @@ Parameter | Type | Description
 `damage` | number | The damage coefficient of the attack, <br>scaled off of the `actor`'s base damage. <br>`1` is 100% damage.
 `[pierce_multiplier]` | number | Remaining damage is multiplied by this value per pierce. <br>If `nil` or `0`, no piercing happens.
 `[hit_sprite]` | sprite | The sprite to draw on collision with an actor or wall. <br>`nil` by default (no sprite).
-`[tracer]` | number | The bullet tracer to use. <br>[`AttackInfo.Tracer.NONE`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/AttackInfo#Tracer) by default.
+`[tracer]` | number | The bullet tracer to use. <br>[`AttackInfo.Tracer.NONE`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/AttackInfo#Tracer)by default.
 `[can_proc]` | bool | If `false` the attack will not proc. <br>`true` by default.
 
 <br><br>
@@ -154,7 +154,7 @@ Parameter | Type | Description
 | - | - | -
 `item` | Item | The item to give.
 `[count]` | number | The amount of stacks to give. <br>`1` by default.
-`[kind]` | number | The [kind](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#StackKind) of item. <br>`Item.StackKind.NORMAL` by default.
+`[kind]` | number | The [kind](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#StackKind)of item. <br>`Item.StackKind.NORMAL` by default.
 
 <br><br>
 
@@ -170,7 +170,7 @@ Parameter | Type | Description
 | - | - | -
 `item` | Item | The item to take.
 `[count]` | number | The amount of stacks to take. <br>`1` by default.
-`[kind]` | number | The [kind](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#StackKind) of item. <br>`Item.StackKind.NORMAL` by default.
+`[kind]` | number | The [kind](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#StackKind)of item. <br>`Item.StackKind.NORMAL` by default.
 
 <br><br>
 
@@ -185,7 +185,7 @@ Returns the number of stacks of the specified item the actor has.
 Parameter | Type | Description
 | - | - | -
 `item` | Item | The item to check.
-`[kind]` | number | The [kind](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#StackKind) of item. <br>`Item.StackKind.NORMAL` by default.
+`[kind]` | number | The [kind](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#StackKind)of item. <br>`Item.StackKind.NORMAL` by default.
 
 <br><br>
 
