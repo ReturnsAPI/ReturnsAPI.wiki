@@ -6,6 +6,14 @@
   * [`LootPool.find`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/LootPool#find)  
   * [`LootPool.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/LootPool#wrap)  
 
+* [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/LootPool#instance-methods)  
+  * [`lootPool:print_properties`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/LootPool#print_properties)  
+  * [`lootPool:add_item`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/LootPool#add_item)  
+  * [`lootPool:remove_item`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/LootPool#remove_item)  
+  * [`lootPool:add_equipment`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/LootPool#add_equipment)  
+  * [`lootPool:remove_equipment`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/LootPool#remove_equipment)  
+  * [`lootPool:roll`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/LootPool#roll)  
+
 <br><br>
 
 ---
@@ -86,3 +94,90 @@ Returns an LootPool wrapper containing the provided loot pool.
 Parameter | Type | Description
 | - | - | -
 `pool` | number | The loot pool to wrap.
+
+<br><br>
+
+---
+
+## Instance Methods  
+
+<a name="print_properties"></a>
+```lua
+lootPool:print_properties() -> nil  
+```
+
+Prints the loot pool's properties.  
+
+**Parameters**  
+
+<br><br>
+
+<a name="add_item"></a>
+```lua
+lootPool:add_item(item) -> nil  
+```
+
+Adds an item to the loot pool.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`item` | Item | The item to add.
+
+<br><br>
+
+<a name="remove_item"></a>
+```lua
+lootPool:remove_item(item) -> nil  
+```
+
+Removes an item from the loot pool.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`item` | Item | The item to remove.
+
+<br><br>
+
+<a name="add_equipment"></a>
+```lua
+lootPool:add_equipment(equip) -> nil  
+```
+
+Adds an equipment to the loot pool.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`equip` | Equipment | The equipment to add.
+
+<br><br>
+
+<a name="remove_equipment"></a>
+```lua
+lootPool:remove_equipment(equip) -> nil  
+```
+
+Removes an equipment from the loot pool.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`equip` | Equipment | The equipment to remove.
+
+<br><br>
+
+<a name="roll"></a>
+```lua
+lootPool:roll([required_loot_tags], [disallowed_loot_tags]) -> nil  
+```
+
+Rolls for a random item from the loot pool, taking  
+into account allowed and disallowed loot tags.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`[required_loot_tags]` | number or table | A bit sum of flags; the chosen item must have at least one. <br>Alternatively, table containing multiple flags can be provided. <br>`0` by default.
+`[disallowed_loot_tags]` | number or table | A bit sum of flags; the chosen item must not have any of these. <br>Alternatively, table containing multiple flags can be provided. <br>`0` by default.

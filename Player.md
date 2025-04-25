@@ -1,6 +1,10 @@
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Player#static-methods)  
   * [`Player.get_local`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Player#get_local)  
 
+* [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Player#instance-methods)  
+  * [`player:equipment_get`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Player#equipment_get)  
+  * [`player:equipment_set`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Player#equipment_set)  
+
 <br><br>
 
 ---
@@ -16,3 +20,33 @@ Returns the Player instance of this game client,
 or an invalid Instance if they do not exist.  
 
 **Parameters**  
+
+<br><br>
+
+---
+
+## Instance Methods  
+
+<a name="equipment_get"></a>
+```lua
+player:equipment_get() -> Equipment or nil  
+```
+
+Returns the player's current equipment.  
+Always `nil` for non-player actors.  
+
+**Parameters**  
+
+<br><br>
+
+<a name="equipment_set"></a>
+```lua
+player:equipment_set(equip) -> nil  
+```
+
+Sets the player's equipment.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`equip` | Equipment | The equipment to set. <br>If `-1`, removes equipment.

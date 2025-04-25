@@ -10,6 +10,9 @@
   * [`Stage.print_tiers`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Stage#print_tiers)  
   * [`Stage.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Stage#)  
 
+* [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Stage#instance-methods)  
+  * [`stage:set_tier`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Stage#set_tier)  
+
 <br><br>
 
 ---
@@ -144,3 +147,26 @@ Returns a Stage wrapper containing the provided stage ID.
 Parameter | Type | Description
 | - | - | -
 `stage_id` | number | The stage ID to wrap.
+
+<br><br>
+
+---
+
+## Instance Methods  
+
+<a name="set_tier"></a>
+```lua
+stage:set_tier([...]) -> nil  
+```
+
+Adds the stage to the specified tiers after removing it from its previous ones.  
+If no arguments are provided, removes the stage from progression.  
+  
+A new tier may be created by providing a tier 1 higher than the current count.  
+(E.g., By default, there are 5 tiers of progression, excluding the final stage;  
+assigning the stage to tier 6 will add another one.)  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`[...]` |  | A variable number of tiers. <br>Alternatively, a table may be provided.

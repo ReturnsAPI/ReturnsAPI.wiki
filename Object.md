@@ -8,6 +8,15 @@
   * [`Object.find_by_tag`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Object#find_by_tag)  
   * [`Object.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Object#wrap)  
 
+* [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Object#instance-methods)  
+  * [`object:create`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Object#create)  
+  * [`object:set_sprite`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Object#set_sprite)  
+  * [`object:set_depth`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Object#set_depth)  
+  * [`object:add_tag`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Object#add_tag)  
+  * [`object:remove_tag`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Object#remove_tag)  
+  * [`object:has_tag`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Object#has_tag)  
+  * [`object:get_tags`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Object#get_tags)  
+
 <br><br>
 
 ---
@@ -113,3 +122,107 @@ Returns an Object wrapper containing the provided object index.
 Parameter | Type | Description
 | - | - | -
 `object` | number | The object index to wrap.
+
+<br><br>
+
+---
+
+## Instance Methods  
+
+<a name="create"></a>
+```lua
+object:create(x, y) -> Instance  
+```
+
+Creates and returns an instance of the specified object.  
+  
+Also exists as a [method of Instance](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#create) .  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`x` | number | The x spawn coordinate. <br>`0` by default.
+`y` | number | The y spawn coordinate. <br>`0` by default.
+
+<br><br>
+
+<a name="set_sprite"></a>
+```lua
+object:set_sprite(sprite) -> nil  
+```
+
+Sets the sprite of the object.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`sprite` | sprite | The sprite to set.
+
+<br><br>
+
+<a name="set_depth"></a>
+```lua
+object:set_depth(depth) -> nil  
+```
+
+Sets the depth of the object.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`depth` | number | The depth to set.
+
+<br><br>
+
+<a name="add_tag"></a>
+```lua
+object:add_tag(tag) -> nil  
+```
+
+Adds a tag to this object.  
+The purpose of this is to allow for easier lookup  
+for groups of objects (see [`Object.find_by_tag`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Object#find_by_tag) ).  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`tag` | string | The tag to add.
+
+<br><br>
+
+<a name="remove_tag"></a>
+```lua
+object:remove_tag(tag) -> nil  
+```
+
+Removes a tag from this object.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`tag` | string | The tag to remove.
+
+<br><br>
+
+<a name="has_tag"></a>
+```lua
+object:has_tag(tag) -> bool  
+```
+
+Returns `true` if this object has the specified tag.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`tag` | string | The tag to check.
+
+<br><br>
+
+<a name="get_tags"></a>
+```lua
+object:get_tags() -> table  
+```
+
+Returns a table of this object's tags.  
+
+**Parameters**  

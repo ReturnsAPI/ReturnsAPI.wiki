@@ -4,6 +4,11 @@
   * [`Sprite.find_all`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Sprite#find_all)  
   * [`Sprite.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Sprite#wrap)  
 
+* [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Sprite#instance-methods)  
+  * [`sprite:set_origin`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Sprite#set_origin)  
+  * [`sprite:set_speed`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Sprite#set_speed)  
+  * [`sprite:set_collision_mask`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Sprite#set_collision_mask)  
+
 <br><br>
 
 ---
@@ -71,3 +76,58 @@ Returns a Sprite wrapper containing the provided sprite ID.
 Parameter | Type | Description
 | - | - | -
 `sprite` | number | The sprite ID to wrap.
+
+<br><br>
+
+---
+
+## Instance Methods  
+
+<a name="set_origin"></a>
+```lua
+sprite:set_origin([x_origin], [y_origin]) -> nil  
+```
+
+Sets the origin of the sprite.  
+Resets unspecified coordinates to `0`.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`[x_origin]` | number | The x coordinate of the origin (offset). <br>`0` by default.
+`[y_origin]` | number | The y coordinate of the origin (offset). <br>`0` by default.
+
+<br><br>
+
+<a name="set_speed"></a>
+```lua
+sprite:set_speed(speed) -> nil  
+```
+
+Sets the animation speed of the sprite.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`speed` | number | The animation speed, in "sprite frames per game frame".
+
+<br><br>
+
+<a name="set_collision_mask"></a>
+```lua
+sprite:set_collision_mask(bbox_left, bbox_top, bbox_right, bbox_bottom) -> nil  
+```
+
+Sets the collision mask of the sprite, relative to the origin.  
+  
+E.g.,  
+- A negative `bbox_left` value means to the left of the origin.  
+- `bbox_left = -5` and `bbox_right = 5` would give a total width of `10` pixels, centered on the origin.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`bbox_left` | number | The left side, relative to the origin.
+`bbox_top` | number | The top side, relative to the origin.
+`bbox_right` | number | The right side, relative to the origin.
+`bbox_bottom` | number | The bottom side, relative to the origin.

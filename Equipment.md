@@ -7,6 +7,15 @@
   * [`Equipment.find_all`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Equipment#)  
   * [`Equipment.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Equipment#)  
 
+* [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Equipment#instance-methods)  
+  * [`equipment:print_properties`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Equipment#)  
+  * [`equipment:create`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Equipment#create)  
+  * [`equipment:set_sprite`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Equipment#set_sprite)  
+  * [`equipment:set_tier`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Equipment#set_tier)  
+  * [`equipment:set_loot_tags`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Equipment#set_loot_tags)  
+  * [`equipment:is_passive`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Equipment#is_passive)  
+  * [`equipment:set_passive`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Equipment#set_passive)  
+
 <br><br>
 
 ---
@@ -116,3 +125,102 @@ Returns an Equipment wrapper containing the provided equipment ID.
 Parameter | Type | Description
 | - | - | -
 `equip_id` | number | The equipment ID to wrap.
+
+<br><br>
+
+---
+
+## Instance Methods  
+
+<a name=""></a>
+```lua
+equipment:print_properties() -> nil  
+```
+
+Prints the equipment's properties.  
+
+**Parameters**  
+
+<br><br>
+
+<a name="create"></a>
+```lua
+equipment:create(x, y, [target]) -> Instance  
+```
+
+Spawns and returns an equipment drop.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`x` | number | The x spawn coordinate.
+`y` | number | The y spawn coordinate.
+`[target]` | Instance | If provided, the drop will move towards the target instance's position. <br>The position is determined on spawn, and does not follow the instance if they move. <br>If `nil`, will drop in a random direction around the spawn location.
+
+<br><br>
+
+<a name="set_sprite"></a>
+```lua
+equipment:set_sprite(sprite) -> nil  
+```
+
+Sets the sprite of the equipment.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`sprite` | Sprite | The sprite to set.
+
+<br><br>
+
+<a name="set_tier"></a>
+```lua
+equipment:set_tier(tier) -> nil  
+```
+
+Sets the tier of the equipment, and assigns it to the appropriate  
+loot pool (will remove from all previous loot pools).  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`tier` | number | The [tier](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ItemTier#constants) to set.
+
+<br><br>
+
+<a name="set_loot_tags"></a>
+```lua
+equipment:set_loot_tags(...) -> nil  
+```
+
+Sets the loot tags of the equipment.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`...` | number(s) | A variable number of [loot tags](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#LootTag) to add.
+
+<br><br>
+
+<a name="is_passive"></a>
+```lua
+equipment:is_passive() -> bool  
+```
+
+Returns `true` if this equipment is marked as passive.  
+
+**Parameters**  
+
+<br><br>
+
+<a name="set_passive"></a>
+```lua
+equipment:set_passive(bool) -> nil  
+```
+
+Sets whether or not the equipment is passive (i.e., cannot be activated).  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`bool` | bool | `true` (passive) or `false` (active)

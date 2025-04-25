@@ -9,6 +9,18 @@
   * [`Instance.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#wrap)  
   * [`Instance.is`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#is)  
 
+* [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#instance-methods)  
+  * [`instance:exists`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#exists-instance)  
+  * [`instance:destroy`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#destroy-instance)  
+  * [`instance:get_object`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#get_object)  
+  * [`instance:get_object_index`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#get_object_index)  
+  * [`instance:is_colliding`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#is_colliding)  
+  * [`instance:get_collisions`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#get_collisions)  
+  * [`instance:distance_to`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#distance_to)  
+  * [`instance:direction_to`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#direction_to)  
+  * [`instance:has_tag`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#has_tag)  
+  * [`instance:print_variables`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#print_variables)  
+
 <br><br>
 
 ---
@@ -158,3 +170,152 @@ Returns `true` if `value` is an instance, and `false` otherwise.
 Parameter | Type | Description
 | - | - | -
 `value` | RValue or Instance wrapper | The value to check.
+
+<br><br>
+
+---
+
+## Instance Methods  
+
+<a name="exists-instance"></a>
+```lua
+instance:exists() -> bool  
+```
+
+Returns `true` if the instance exists, and `false` otherwise.  
+  
+Also exists as a [static method](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#exists-static) .  
+
+**Parameters**  
+
+<br><br>
+
+<a name="destroy-instance"></a>
+```lua
+instance:destroy() -> nil  
+```
+
+Destroys the instance.  
+  
+Also exists as a [static method](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#destroy-static) .  
+
+**Parameters**  
+
+<br><br>
+
+<a name="get_object"></a>
+```lua
+instance:get_object() -> Object  
+```
+
+Returns the object that the instance is a type of.  
+
+**Parameters**  
+
+<br><br>
+
+<a name="get_object_index"></a>
+```lua
+instance:get_object_index() -> number  
+```
+
+Returns the instance's correct object index, accounting for custom objects.  
+
+**Parameters**  
+
+<br><br>
+
+<a name="is_colliding"></a>
+```lua
+instance:is_colliding(object, [x], [y]) -> bool  
+```
+
+Returns `true` if this instance is colliding with *any* instance of the specified object.  
+  
+**NOTE:** Checking for custom object collision  
+is *much* slower than a vanilla object.  
+Be mindful of this.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`object` | Object | The object to check.
+`[x]` | number | The x position to check at. <br>Uses this instance's current position by default.
+`[y]` | number | The y position to check at. <br>Uses this instance's current position by default.
+
+<br><br>
+
+<a name="get_collisions"></a>
+```lua
+instance:get_collisions(object, [x], [y]) -> table  
+```
+
+Returns a table of all instances of the specified object that this instance is colliding with.  
+  
+**NOTE:** The execution time scales with the number of  
+instances found, and can be somewhat expensive at high numbers.  
+Be mindful of this.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`object` | Object | The object to check.
+`[x]` | number | The x position to check at. <br>Uses this instance's current position by default.
+`[y]` | number | The y position to check at. <br>Uses this instance's current position by default.
+
+<br><br>
+
+<a name="distance_to"></a>
+```lua
+instance:distance_to(x, y) -> number or nil  
+```
+
+Returns the distance between this instance's position and a point.  
+Returns `nil` if this instance does not exist.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`x` | number | The target x position.
+`y` | number | The target y position.
+
+<br><br>
+
+<a name="direction_to"></a>
+```lua
+instance:direction_to(x, y) -> number or nil  
+```
+
+Returns the angle to face a point from this instance's position.  
+Returns `nil` if this instance does not exist.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`x` | number | The target x position.
+`y` | number | The target y position.
+
+<br><br>
+
+<a name="has_tag"></a>
+```lua
+instance:has_tag(tag) -> bool  
+```
+
+Returns `true` if this instance is of an object with the specified tag.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`tag` | string | The tag to check.
+
+<br><br>
+
+<a name="print_variables"></a>
+```lua
+instance:print_variables() -> nil  
+```
+
+Prints the instances's variables.  
+
+**Parameters**  

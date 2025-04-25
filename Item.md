@@ -11,6 +11,13 @@
   * [`Item.find_all`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#)  
   * [`Item.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#)  
 
+* [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#instance-methods)  
+  * [`item:print_properties`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#)  
+  * [`item:create`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#create)  
+  * [`item:set_sprite`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#set_sprite)  
+  * [`item:set_tier`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#set_tier)  
+  * [`item:set_loot_tags`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#set_loot_tags)  
+
 <br><br>
 
 ---
@@ -156,3 +163,77 @@ Returns an Item wrapper containing the provided item ID.
 Parameter | Type | Description
 | - | - | -
 `item_id` | number | The item ID to wrap.
+
+<br><br>
+
+---
+
+## Instance Methods  
+
+<a name=""></a>
+```lua
+item:print_properties() -> nil  
+```
+
+Prints the item's properties.  
+
+**Parameters**  
+
+<br><br>
+
+<a name="create"></a>
+```lua
+item:create(x, y, [target]) -> Instance  
+```
+
+Spawns and returns an item drop.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`x` | number | The x spawn coordinate.
+`y` | number | The y spawn coordinate.
+`[target]` | Instance | If provided, the drop will move towards the target instance's position. <br>The position is determined on spawn, and does not follow the instance if they move. <br>If `nil`, will drop in a random direction around the spawn location.
+
+<br><br>
+
+<a name="set_sprite"></a>
+```lua
+item:set_sprite(sprite) -> nil  
+```
+
+Sets the sprite of the item.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`sprite` | Sprite | The sprite to set.
+
+<br><br>
+
+<a name="set_tier"></a>
+```lua
+item:set_tier(tier) -> nil  
+```
+
+Sets the tier of the item, and assigns it to the appropriate  
+loot pool (will remove from all previous loot pools).  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`tier` | number | The [tier](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ItemTier#constants) to set.
+
+<br><br>
+
+<a name="set_loot_tags"></a>
+```lua
+item:set_loot_tags(...) -> nil  
+```
+
+Sets the loot tags of the item.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`...` | number(s) | A variable number of [loot tags](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#LootTag) to add.

@@ -5,6 +5,9 @@
   * [`ItemTier.find`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ItemTier#find)  
   * [`ItemTier.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ItemTier#wrap)  
 
+* [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ItemTier#instance-methods)  
+  * [`itemTier:print_properties`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ItemTier#print_properties)  
+
 <br><br>
 
 ---
@@ -70,3 +73,18 @@ Returns an ItemTier wrapper containing the provided item tier.
 Parameter | Type | Description
 | - | - | -
 `tier` | number | The item tier to wrap.
+
+<br><br>
+
+---
+
+## Instance Methods  
+
+<a name="print_properties"></a>
+```lua
+itemTier:print_properties() -> nil  
+```
+
+Prints the item tier's properties.  
+
+**Parameters**  

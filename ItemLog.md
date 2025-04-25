@@ -9,6 +9,10 @@
   * [`ItemLog.new_from_item`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ItemLog#new_from_item)  
   * [`ItemLog.new_from_equipment`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ItemLog#new_from_equipment)  
 
+* [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ItemLog#instance-methods)  
+  * [`itemLog:print_properties`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ItemLog#)  
+  * [`itemLog:set_group`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ItemLog#set_group)  
+
 <br><br>
 
 ---
@@ -120,3 +124,32 @@ setting the equipment's `item_log_id` property.
 Parameter | Type | Description
 | - | - | -
 `equip` | Equipment | The equipment to use as a base.
+
+<br><br>
+
+---
+
+## Instance Methods  
+
+<a name=""></a>
+```lua
+itemLog:print_properties() -> nil  
+```
+
+Prints the item log's properties.  
+
+**Parameters**  
+
+<br><br>
+
+<a name="set_group"></a>
+```lua
+itemLog:set_group(group) -> nil  
+```
+
+Sets the group of the item log.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`group` | number | The group to set.

@@ -8,6 +8,11 @@
   * [`Particle.find_all`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Particle#find_all)  
   * [`Particle.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Particle#wrap)  
 
+* [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Particle#instance-methods)  
+  * [`particle:create`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Particle#create)  
+  * [`particle:create_color`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Particle#create_color)  
+  * [`particle:get_identifier`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Particle#get_identifier)  
+
 <br><br>
 
 ---
@@ -110,3 +115,53 @@ Returns a Particle wrapper containing the provided particle type.
 Parameter | Type | Description
 | - | - | -
 `particle` | number | The particle type to wrap.
+
+<br><br>
+
+---
+
+## Instance Methods  
+
+<a name="create"></a>
+```lua
+particle:create(x, y, [count], [system]) -> nil  
+```
+
+Spawns particles at the specified location.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`x` | number | The x coordinate to spawn at.
+`y` | number | The y coordinate to spawn at.
+`[count]` | number | The number of particles to spawn. <br>`1` by default.
+`[system]` | number | The [particle system](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Particle#System) to use. <br>`Particle.System.ABOVE` by default.
+
+<br><br>
+
+<a name="create_color"></a>
+```lua
+particle:create_color(x, y, [color], [count], [system]) -> nil  
+```
+
+Spawns colored particles at the specified location.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`x` | number | The x coordinate to spawn at.
+`y` | number | The y coordinate to spawn at.
+`[color]` | color | The color to blend. <br>`Color.WHITE` by default.
+`[count]` | number | The number of particles to spawn. <br>`1` by default.
+`[system]` | number | The [particle system](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Particle#System) to use. <br>`Particle.System.ABOVE` by default.
+
+<br><br>
+
+<a name="get_identifier"></a>
+```lua
+particle:get_identifier() -> string  
+```
+
+Returns the identifier of the particle.  
+
+**Parameters**  
