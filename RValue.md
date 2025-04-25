@@ -8,7 +8,7 @@
   * [`RValue.new_holder_scr`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/RValue#new_holder_scr)  
   * [`RValue.peek`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/RValue#peek)  
 
-* [**Static Methods (Conversions)**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/RValue#static-methods-(conversions)  
+* [**Static Methods (Conversions)**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/RValue#static-methods-conversions)  
   * [`RValue.to_wrapper`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/RValue#to_wrapper)  
   * [`RValue.from_wrapper`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/RValue#from_wrapper)  
 
