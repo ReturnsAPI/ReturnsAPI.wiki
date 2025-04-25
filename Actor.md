@@ -1,3 +1,5 @@
+Actor wrappers are "children" of [`Instance`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance) , and can use their instance methods.  
+  
 * [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#instance-methods)  
   * [`actor:is_grounded`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#is_grounded)  
   * [`actor:is_climbing`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#is_climbing)  

@@ -1,3 +1,5 @@
+Player wrappers are "children" of both [`Instance`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance) and [`Actor`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor) , and can use their instance methods.  
+  
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Player#static-methods)  
   * [`Player.get_local`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Player#get_local)  
 
