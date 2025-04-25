@@ -33,7 +33,7 @@ Returns a newly created GameMaker map.
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`[table]` | table | *Optional.* A string-indexed Lua table to convert into a list.
+`[table]` | table | *Optional.* A key-value pair table to convert into a map.
 
 <br><br>
 
