@@ -4,7 +4,7 @@
     <br>
 
     <details open>
-    <summary><i>General (need to sort)<i></summary>
+    <summary>General (need to sort)</summary>
 
     - [Alarm](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Alarm)
     - [AttackInfo](https://github.com/ReturnsAPI/ReturnsAPI/wiki/AttackInfo)
@@ -36,7 +36,7 @@
 
     </details>
     <details open>
-    <summary><i>Data Structures<i></summary>
+    <summary>Data Structures</summary>
 
     - [Array](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Array)
     - [List](https://github.com/ReturnsAPI/ReturnsAPI/wiki/List)
@@ -45,7 +45,7 @@
 
     </details>
     <details open>
-    <summary><i>Class Arrays<i></summary>
+    <summary>Class Arrays</summary>
 
     - [Buff](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Buff)
     - [Equipment](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Equipment)
@@ -55,7 +55,7 @@
 
     </details>
     <details open>
-    <summary><i>Instances<i></summary>
+    <summary>Instances</summary>
 
     - [Instance](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance)
     - [Actor](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor)
