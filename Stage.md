@@ -157,7 +157,7 @@ Parameter | Type | Description
 
 <a name="set_tier"></a>
 ```lua
-stage:set_tier([...]) -> nil  
+stage:set_tier(...) -> nil  
 ```
 
 Adds the stage to the specified tiers after removing it from its previous ones.  
@@ -170,4 +170,4 @@ assigning the stage to tier 6 will add another one.)
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`[...]` |  | *Optional.* A variable number of tiers. <br>Alternatively, a table may be provided.
+`...` |  | A variable number of tiers. <br>Alternatively, a table may be provided.
