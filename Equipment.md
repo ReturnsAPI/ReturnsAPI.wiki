@@ -92,7 +92,7 @@ If no namespace is provided, searches in your mod's namespace first, and "ror" s
 Parameter | Type | Description
 | - | - | -
 `identifier` | string | The identifier to search for.
-`[namespace]` | string | The namespace to search in.
+`[namespace]` | string | *Optional.* The namespace to search in.
 
 <br><br>
 
@@ -110,7 +110,7 @@ Try not to do that too much.
 Parameter | Type | Description
 | - | - | -
 `filter` |  | The filter to search by.
-`[property]` | number | The property to check. <br>[`Equipment.Property.NAMESPACE`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Equipment#Property) by default.
+`[property]` | number | *Optional.* The property to check. <br>[`Equipment.Property.NAMESPACE`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Equipment#Property) by default.
 
 <br><br>
 
@@ -156,7 +156,7 @@ Parameter | Type | Description
 | - | - | -
 `x` | number | The x spawn coordinate.
 `y` | number | The y spawn coordinate.
-`[target]` | Instance | If provided, the drop will move towards the target instance's position. <br>The position is determined on spawn, and does not follow the instance if they move. <br>If `nil`, will drop in a random direction around the spawn location.
+`[target]` | Instance | *Optional.* If provided, the drop will move towards the target instance's position. <br>The position is determined on spawn, and does not follow the instance if they move. <br>If `nil`, will drop in a random direction around the spawn location.
 
 <br><br>
 

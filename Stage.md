@@ -103,7 +103,7 @@ If no namespace is provided, searches in your mod's namespace first, and "ror" s
 Parameter | Type | Description
 | - | - | -
 `identifier` | string | The identifier to search for.
-`[namespace]` | string | The namespace to search in.
+`[namespace]` | string | *Optional.* The namespace to search in.
 
 <br><br>
 
@@ -121,7 +121,7 @@ Try not to do that too much.
 Parameter | Type | Description
 | - | - | -
 `filter` |  | The filter to search by.
-`[property]` | number | The property to check. <br>[`Stage.Property.NAMESPACE`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Stage#Property) by default.
+`[property]` | number | *Optional.* The property to check. <br>[`Stage.Property.NAMESPACE`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Stage#Property) by default.
 
 <br><br>
 
@@ -170,4 +170,4 @@ assigning the stage to tier 6 will add another one.)
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`[...]` |  | A variable number of tiers. <br>Alternatively, a table may be provided.
+`[...]` |  | *Optional.* A variable number of tiers. <br>Alternatively, a table may be provided.

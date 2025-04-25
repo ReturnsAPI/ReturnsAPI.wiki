@@ -58,7 +58,7 @@ If no namespace is provided, searches in your mod's namespace first, and vanilla
 Parameter | Type | Description
 | - | - | -
 `identifier` | string | The identifier to search for.
-`[namespace]` | string | The namespace to search in.
+`[namespace]` | string | *Optional.* The namespace to search in.
 
 <br><br>
 

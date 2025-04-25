@@ -79,7 +79,7 @@ If no namespace is provided, searches in your mod's namespace first, and vanilla
 Parameter | Type | Description
 | - | - | -
 `identifier` | string | The identifier to search for.
-`[namespace]` | string | The namespace to search in.
+`[namespace]` | string | *Optional.* The namespace to search in.
 
 <br><br>
 
@@ -180,5 +180,5 @@ into account allowed and disallowed loot tags.
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`[required_loot_tags]` | number or table | A bit sum of flags; the chosen item must have at least one. <br>Alternatively, table containing multiple flags can be provided. <br>`0` by default.
-`[disallowed_loot_tags]` | number or table | A bit sum of flags; the chosen item must not have any of these. <br>Alternatively, table containing multiple flags can be provided. <br>`0` by default.
+`[required_loot_tags]` | number or table | *Optional.* A bit sum of flags; the chosen item must have at least one. <br>Alternatively, table containing multiple flags can be provided. <br>`0` by default.
+`[disallowed_loot_tags]` | number or table | *Optional.* A bit sum of flags; the chosen item must not have any of these. <br>Alternatively, table containing multiple flags can be provided. <br>`0` by default.

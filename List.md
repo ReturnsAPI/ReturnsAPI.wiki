@@ -18,7 +18,7 @@ Returns a newly created GameMaker list.
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`[table]` | table | A numerically-indexed Lua table to convert into a list.
+`[table]` | table | *Optional.* A numerically-indexed Lua table to convert into a list.
 
 <br><br>
 

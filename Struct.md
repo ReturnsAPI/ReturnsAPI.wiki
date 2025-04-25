@@ -21,8 +21,8 @@ Can also create one from a constructor.
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`[constructor]` | number | The constructor to use.
-`[...]` |  | Arguments to pass to the constructor.
+`[constructor]` | number | *Optional.* The constructor to use.
+`[...]` |  | *Optional.* Arguments to pass to the constructor.
 
 <br><br>
 

@@ -38,7 +38,7 @@ If no namespace is provided, searches in your mod's namespace first, and "ror" s
 Parameter | Type | Description
 | - | - | -
 `identifier` | string | The identifier to search for.
-`[namespace]` | string | The namespace to search in.
+`[namespace]` | string | *Optional.* The namespace to search in.
 
 <br><br>
 
@@ -53,7 +53,7 @@ If no namespace is provided, retrieves from both your mod's namespace and "ror".
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`[namespace]` | string | The namespace to check.
+`[namespace]` | string | *Optional.* The namespace to check.
 
 <br><br>
 

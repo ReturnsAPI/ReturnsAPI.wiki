@@ -21,4 +21,4 @@ Parameter | Type | Description
 | - | - | -
 `time` | number | The number of frames before the function is called.
 `fn` | function | The function to call.
-`[...]` |  | A variable number of arguments to pass to the function.
+`[...]` |  | *Optional.* A variable number of arguments to pass to the function.

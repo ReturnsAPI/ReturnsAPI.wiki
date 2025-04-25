@@ -63,10 +63,10 @@ Parameter | Type | Description
 `range` | number | The range of the bullet (in pixels).
 `direction` | number | The angle to fire the bullet (in degrees).
 `damage` | number | The damage coefficient of the attack, <br>scaled off of the `actor`'s base damage. <br>`1` is 100% damage.
-`[pierce_multiplier]` | number | Remaining damage is multiplied by this value per pierce. <br>If `nil` or `0`, no piercing happens.
-`[hit_sprite]` | sprite | The sprite to draw on collision with an actor or wall. <br>`nil` by default (no sprite).
-`[tracer]` | number | The bullet tracer to use. <br>[`AttackInfo.Tracer.NONE`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/AttackInfo#Tracer) by default.
-`[can_proc]` | bool | If `false` the attack will not proc. <br>`true` by default.
+`[pierce_multiplier]` | number | *Optional.* Remaining damage is multiplied by this value per pierce. <br>If `nil` or `0`, no piercing happens.
+`[hit_sprite]` | sprite | *Optional.* The sprite to draw on collision with an actor or wall. <br>`nil` by default (no sprite).
+`[tracer]` | number | *Optional.* The bullet tracer to use. <br>[`AttackInfo.Tracer.NONE`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/AttackInfo#Tracer) by default.
+`[can_proc]` | bool | *Optional.* If `false` the attack will not proc. <br>`true` by default.
 
 <br><br>
 
@@ -89,9 +89,9 @@ Parameter | Type | Description
 `width` | number | The width of the explosion, centered at `x` (in pixels).
 `height` | number | The height of the explosion, centered at `y` (in pixels).
 `damage` | number | The damage coefficient of the attack, <br>scaled off of the `actor`'s base damage. <br>`1` is 100% damage.
-`[explosion_sprite]` | sprite | The sprite to use for the explosion. <br>`nil` by default (no sprite).
-`[sparks_sprite]` | sprite | The sprite to draw on hit actors. <br>`nil` by default (no sprite).
-`[can_proc]` | bool | If `false` the attack will not proc. <br>`true` by default.
+`[explosion_sprite]` | sprite | *Optional.* The sprite to use for the explosion. <br>`nil` by default (no sprite).
+`[sparks_sprite]` | sprite | *Optional.* The sprite to draw on hit actors. <br>`nil` by default (no sprite).
+`[can_proc]` | bool | *Optional.* If `false` the attack will not proc. <br>`true` by default.
 
 <br><br>
 
@@ -114,9 +114,9 @@ Parameter | Type | Description
 `width` | number | The width of the explosion, centered at `x` (in pixels).
 `height` | number | The height of the explosion, centered at `y` (in pixels).
 `damage` | number | The damage coefficient of the attack, <br>scaled off of the `actor`'s base damage. <br>`1` is 100% damage.
-`[explosion_sprite]` | sprite | The sprite to use for the explosion. <br>`nil` by default (no sprite).
-`[sparks_sprite]` | sprite | The sprite to draw on hit actors. <br>`nil` by default (no sprite).
-`[can_proc]` | bool | If `false` the attack will not proc. <br>`true` by default.
+`[explosion_sprite]` | sprite | *Optional.* The sprite to use for the explosion. <br>`nil` by default (no sprite).
+`[sparks_sprite]` | sprite | *Optional.* The sprite to draw on hit actors. <br>`nil` by default (no sprite).
+`[can_proc]` | bool | *Optional.* If `false` the attack will not proc. <br>`true` by default.
 
 <br><br>
 
@@ -136,11 +136,11 @@ Parameter | Type | Description
 | - | - | -
 `target` | Instance | The target instance of the attack.
 `damage` | number | The damage coefficient of the attack, <br>scaled off of the `actor`'s base damage. <br>`1` is 100% damage.
-`[direction]` | number | The angle of the attack (in degrees). <br>`0` by default.
-`[x]` | number | The x coordinate. <br>`target.x` by default.
-`[y]` | number | The y coordinate. <br>`target.y` by default.
-`[hit_sprite]` | sprite | The sprite to draw on collision with an actor or wall. <br>`nil` by default (no sprite).
-`[can_proc]` | bool | If `false` the attack will not proc. <br>`true` by default.
+`[direction]` | number | *Optional.* The angle of the attack (in degrees). <br>`0` by default.
+`[x]` | number | *Optional.* The x coordinate. <br>`target.x` by default.
+`[y]` | number | *Optional.* The y coordinate. <br>`target.y` by default.
+`[hit_sprite]` | sprite | *Optional.* The sprite to draw on collision with an actor or wall. <br>`nil` by default (no sprite).
+`[can_proc]` | bool | *Optional.* If `false` the attack will not proc. <br>`true` by default.
 
 <br><br>
 
@@ -155,8 +155,8 @@ Gives stacks of the specified item to the actor.
 Parameter | Type | Description
 | - | - | -
 `item` | Item | The item to give.
-`[count]` | number | The amount of stacks to give. <br>`1` by default.
-`[kind]` | number | The [kind](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#StackKind) of item. <br>`Item.StackKind.NORMAL` by default.
+`[count]` | number | *Optional.* The amount of stacks to give. <br>`1` by default.
+`[kind]` | number | *Optional.* The [kind](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#StackKind) of item. <br>`Item.StackKind.NORMAL` by default.
 
 <br><br>
 
@@ -171,8 +171,8 @@ Takes (removes) stacks of the specified item from the actor.
 Parameter | Type | Description
 | - | - | -
 `item` | Item | The item to take.
-`[count]` | number | The amount of stacks to take. <br>`1` by default.
-`[kind]` | number | The [kind](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#StackKind) of item. <br>`Item.StackKind.NORMAL` by default.
+`[count]` | number | *Optional.* The amount of stacks to take. <br>`1` by default.
+`[kind]` | number | *Optional.* The [kind](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#StackKind) of item. <br>`Item.StackKind.NORMAL` by default.
 
 <br><br>
 
@@ -187,7 +187,7 @@ Returns the number of stacks of the specified item the actor has.
 Parameter | Type | Description
 | - | - | -
 `item` | Item | The item to check.
-`[kind]` | number | The [kind](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#StackKind) of item. <br>`Item.StackKind.NORMAL` by default.
+`[kind]` | number | *Optional.* The [kind](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#StackKind) of item. <br>`Item.StackKind.NORMAL` by default.
 
 <br><br>
 
@@ -203,7 +203,7 @@ Parameter | Type | Description
 | - | - | -
 `buff` | Buff | The buff to apply.
 `duration` | number | The duration of the buff (in frames).
-`[count]` | number | The amount of stacks to apply. <br>`1` by default.
+`[count]` | number | *Optional.* The amount of stacks to apply. <br>`1` by default.
 
 <br><br>
 
@@ -218,7 +218,7 @@ Removes stacks of the specified buff from the actor.
 Parameter | Type | Description
 | - | - | -
 `buff` | Buff | The buff to remove.
-`[count]` | number | The amount of stacks to remove. <br>`1` by default.
+`[count]` | number | *Optional.* The amount of stacks to remove. <br>`1` by default.
 
 <br><br>
 

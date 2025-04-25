@@ -18,7 +18,7 @@ Returns a newly created GameMaker map.
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`[table]` | table | A string-indexed Lua table to convert into a list.
+`[table]` | table | *Optional.* A string-indexed Lua table to convert into a list.
 
 <br><br>
 

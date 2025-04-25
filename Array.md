@@ -21,8 +21,8 @@ Returns a newly created GameMaker array.
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`[size]` | number | The size of the array. <br>`0` by default.
-`[value]` |  | The value to populate the array with. <br>`0` by default.
+`[size]` | number | *Optional.* The size of the array. <br>`0` by default.
+`[value]` |  | *Optional.* The value to populate the array with. <br>`0` by default.
 
 Parameter | Type | Description
 | - | - | -

@@ -28,8 +28,8 @@ Parameter | Type | Description
 `y1` | number | The top coordinate.
 `x2` | number | The right coordinate.
 `y2` | number | The bottom coordinate.
-`[outline]` | bool | If `true`, the shape is drawn as an outline. <br>`false` by default.
-`[color]` | color | The color of the shape. <br>Uses the current draw color by default.
+`[outline]` | bool | *Optional.* If `true`, the shape is drawn as an outline. <br>`false` by default.
+`[color]` | color | *Optional.* The color of the shape. <br>Uses the current draw color by default.
 
 <br><br>
 
@@ -46,8 +46,8 @@ Parameter | Type | Description
 `x` | number | The x coordinate of the center.
 `y` | number | The y coordinate of the center.
 `r` | number | The radius of the circle.
-`[outline]` | bool | If `true`, the shape is drawn as an outline. <br>`false` by default.
-`[color]` | color | The color of the shape. <br>Uses the current draw color by default.
+`[outline]` | bool | *Optional.* If `true`, the shape is drawn as an outline. <br>`false` by default.
+`[color]` | color | *Optional.* The color of the shape. <br>Uses the current draw color by default.
 
 <br><br>
 
@@ -65,8 +65,8 @@ Parameter | Type | Description
 `y1` | number | The top coordinate.
 `x2` | number | The right coordinate.
 `y2` | number | The bottom coordinate.
-`[outline]` | bool | If `true`, the shape is drawn as an outline. <br>`false` by default.
-`[color]` | color | The color of the shape. <br>Uses the current draw color by default.
+`[outline]` | bool | *Optional.* If `true`, the shape is drawn as an outline. <br>`false` by default.
+`[color]` | color | *Optional.* The color of the shape. <br>Uses the current draw color by default.
 
 <br><br>
 
@@ -86,8 +86,8 @@ Parameter | Type | Description
 `y2` | number | The y coordinate of corner 2.
 `x3` | number | The x coordinate of corner 3.
 `y3` | number | The y coordinate of corner 3.
-`[outline]` | bool | If `true`, the shape is drawn as an outline. <br>`false` by default.
-`[color]` | color | The color of the shape. <br>Uses the current draw color by default.
+`[outline]` | bool | *Optional.* If `true`, the shape is drawn as an outline. <br>`false` by default.
+`[color]` | color | *Optional.* The color of the shape. <br>Uses the current draw color by default.
 
 <br><br>
 
@@ -105,8 +105,8 @@ Parameter | Type | Description
 `y1` | number | The y coordinate of end 1.
 `x2` | number | The x coordinate of end 2.
 `y2` | number | The y coordinate of end 2.
-`[outline]` | bool | If `true`, the shape is drawn as an outline. <br>`false` by default.
-`[color]` | color | The color of the shape. <br>Uses the current draw color by default.
+`[outline]` | bool | *Optional.* If `true`, the shape is drawn as an outline. <br>`false` by default.
+`[color]` | color | *Optional.* The color of the shape. <br>Uses the current draw color by default.
 
 <br><br>
 
@@ -122,7 +122,7 @@ Parameter | Type | Description
 | - | - | -
 `x` | number | The x coordinate.
 `y` | number | The y coordinate.
-`[color]` | color | The color of the shape. <br>Uses the current draw color by default.
+`[color]` | color | *Optional.* The color of the shape. <br>Uses the current draw color by default.
 
 <br><br>
 
@@ -136,7 +136,7 @@ Returns the current draw color, or sets a new one.
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`[color]` | color | The new draw color to set.
+`[color]` | color | *Optional.* The new draw color to set.
 
 <br><br>
 
@@ -150,4 +150,4 @@ Returns the current draw alpha, or sets a new one.
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`[alpha]` | number | The new draw alpha to set.
+`[alpha]` | number | *Optional.* The new draw alpha to set.

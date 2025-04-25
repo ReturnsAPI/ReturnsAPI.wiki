@@ -63,7 +63,7 @@ the original is saved as `lua_type()`.
 Parameter | Type | Description
 | - | - | -
 `value` |  | The value to check.
-`[is_RAPI?]` | bool | If `true`, will return a bool as a second argument. <br>It will be `true` if the type is a RAPI wrapper, and `false` otherwise.
+`[is_RAPI?]` | bool | *Optional.* If `true`, will return a bool as a second argument. <br>It will be `true` if the type is a RAPI wrapper, and `false` otherwise.
 
 <br><br>
 
@@ -162,7 +162,7 @@ Returns an ease-in value for a given value `x` between `0` and `1`.
 Parameter | Type | Description
 | - | - | -
 `x` | number | The value to ease, between `0` and `1`.
-`[n]` | number | The easing power. <br>`2` (quadratic) by default.
+`[n]` | number | *Optional.* The easing power. <br>`2` (quadratic) by default.
 
 <br><br>
 
@@ -177,7 +177,7 @@ Returns an ease-out value for a given value `x` between `0` and `1`.
 Parameter | Type | Description
 | - | - | -
 `x` | number | The value to ease, between `0` and `1`.
-`[n]` | number | The easing power. <br>`2` (quadratic) by default.
+`[n]` | number | *Optional.* The easing power. <br>`2` (quadratic) by default.
 
 <br><br>
 
@@ -348,7 +348,7 @@ Parameter | Type | Description
 | - | - | -
 `stack_count` | number | The stack count.
 `chance` | number | The proc chance/scaling/etc. *per stack*, between `0` and `1`.
-`[base_chance]` | number | A base value (between `0` and `1`), should the additional <br>stack value be different from the first stack.
+`[base_chance]` | number | *Optional.* A base value (between `0` and `1`), should the additional <br>stack value be different from the first stack.
 
 <br><br>
 
@@ -368,7 +368,7 @@ Parameter | Type | Description
 | - | - | -
 `n` | number | The number of calls to make.
 `fn` | function | The function to call.
-`[...]` |  | A variable number of arguments to pass.
+`[...]` |  | *Optional.* A variable number of arguments to pass.
 
 <br><br>
 
@@ -385,7 +385,7 @@ Parameter | Type | Description
 | - | - | -
 `str` | string | The string to pad.
 `length` | number | The desired string length.
-`[char]` | string | The character to use. <br>`" "` (space) by default.
+`[char]` | string | *Optional.* The character to use. <br>`" "` (space) by default.
 
 <br><br>
 
@@ -402,7 +402,7 @@ Parameter | Type | Description
 | - | - | -
 `str` | string | The string to pad.
 `length` | number | The desired string length.
-`[char]` | string | The character to use. <br>`" "` (space) by default.
+`[char]` | string | *Optional.* The character to use. <br>`" "` (space) by default.
 
 <br><br>
 

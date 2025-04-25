@@ -28,7 +28,7 @@ Parameter | Type | Description
 | - | - | -
 `script` | string | The game function to hook.
 `fn` | function | The function to register. <br>The parameters for it are `self, other, result, args`.
-`[priority]` | number | The priority of the function. <br>Higher values run before lower ones; can be negative. <br>`Callback.Priority.NORMAL` (`0`) by default.
+`[priority]` | number | *Optional.* The priority of the function. <br>Higher values run before lower ones; can be negative. <br>`Callback.Priority.NORMAL` (`0`) by default.
 
 <br><br>
 
@@ -50,7 +50,7 @@ Parameter | Type | Description
 | - | - | -
 `script` | string | The game function to hook.
 `fn` | function | The function to register. <br>The parameters for it are `self, other, result, args`.
-`[priority]` | number | The priority of the function. <br>Higher values run before lower ones; can be negative. <br>`Callback.Priority.NORMAL` (`0`) by default.
+`[priority]` | number | *Optional.* The priority of the function. <br>Higher values run before lower ones; can be negative. <br>`Callback.Priority.NORMAL` (`0`) by default.
 
 <br><br>
 

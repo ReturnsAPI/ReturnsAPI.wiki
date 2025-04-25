@@ -24,7 +24,7 @@ If you need to be more specific than that, try to keep a distance of at least `1
 Parameter | Type | Description
 | - | - | -
 `fn` | function | The function to register. <br>The parameters for it are `api`.
-`[priority]` | number | The priority of the function. <br>Higher values run before lower ones; can be negative. <br>`Callback.Priority.NORMAL` (`0`) by default.
+`[priority]` | number | *Optional.* The priority of the function. <br>Higher values run before lower ones; can be negative. <br>`Callback.Priority.NORMAL` (`0`) by default.
 
 <br><br>
 

@@ -28,9 +28,9 @@ Parameter | Type | Description
 | - | - | -
 `identifier` | string | The identifier for the sprite.
 `path` | string | The file path to the sprite. <br>`~` expands to your mod folder (without a trailing slash).
-`[image_number]` | number | The number of subimages. <br>`1` by default.
-`[x_origin]` | number | The x coordinate of the origin (offset). <br>`0` by default.
-`[y_origin]` | number | The y coordinate of the origin (offset). <br>`0` by default.
+`[image_number]` | number | *Optional.* The number of subimages. <br>`1` by default.
+`[x_origin]` | number | *Optional.* The x coordinate of the origin (offset). <br>`0` by default.
+`[y_origin]` | number | *Optional.* The y coordinate of the origin (offset). <br>`0` by default.
 
 <br><br>
 
@@ -46,7 +46,7 @@ If no namespace is provided, searches in your mod's namespace first, and "ror" s
 Parameter | Type | Description
 | - | - | -
 `identifier` | string | The identifier to search for.
-`[namespace]` | string | The namespace to search in.
+`[namespace]` | string | *Optional.* The namespace to search in.
 
 <br><br>
 
@@ -61,7 +61,7 @@ If no namespace is provided, retrieves from both your mod's namespace and "ror".
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`[namespace]` | string | The namespace to check.
+`[namespace]` | string | *Optional.* The namespace to check.
 
 <br><br>
 
@@ -94,8 +94,8 @@ Resets unspecified coordinates to `0`.
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`[x_origin]` | number | The x coordinate of the origin (offset). <br>`0` by default.
-`[y_origin]` | number | The y coordinate of the origin (offset). <br>`0` by default.
+`[x_origin]` | number | *Optional.* The x coordinate of the origin (offset). <br>`0` by default.
+`[y_origin]` | number | *Optional.* The y coordinate of the origin (offset). <br>`0` by default.
 
 <br><br>
 

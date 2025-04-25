@@ -140,8 +140,8 @@ It is automatically deleted upon the instance's destruction.
 Parameter | Type | Description
 | - | - | -
 `instance` | Instance | The instance to get the table from.
-`[subtable]` | string | If specified, returns a different table under the ID `subtable`. <br>Useful for organization and preventing variable name conflicts within a mod itself. <br>This string can be whatever you want.
-`[namespace]` | string | If specified, returns another mod's table for the instance.
+`[subtable]` | string | *Optional.* If specified, returns a different table under the ID `subtable`. <br>Useful for organization and preventing variable name conflicts within a mod itself. <br>This string can be whatever you want.
+`[namespace]` | string | *Optional.* If specified, returns another mod's table for the instance.
 
 <br><br>
 
@@ -244,8 +244,8 @@ Be mindful of this.
 Parameter | Type | Description
 | - | - | -
 `object` | Object | The object to check.
-`[x]` | number | The x position to check at. <br>Uses this instance's current position by default.
-`[y]` | number | The y position to check at. <br>Uses this instance's current position by default.
+`[x]` | number | *Optional.* The x position to check at. <br>Uses this instance's current position by default.
+`[y]` | number | *Optional.* The y position to check at. <br>Uses this instance's current position by default.
 
 <br><br>
 
@@ -264,8 +264,8 @@ Be mindful of this.
 Parameter | Type | Description
 | - | - | -
 `object` | Object | The object to check.
-`[x]` | number | The x position to check at. <br>Uses this instance's current position by default.
-`[y]` | number | The y position to check at. <br>Uses this instance's current position by default.
+`[x]` | number | *Optional.* The x position to check at. <br>Uses this instance's current position by default.
+`[y]` | number | *Optional.* The y position to check at. <br>Uses this instance's current position by default.
 
 <br><br>
 

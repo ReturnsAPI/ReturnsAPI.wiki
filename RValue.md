@@ -57,7 +57,7 @@ Wraps a value as an RValue and returns it.
 Parameter | Type | Description
 | - | - | -
 `value` |  | The value to wrap.
-`[rvalue_type]` | number | The [`RValue.Type`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/RValue#Type) to wrap as. <br>Not required for Lua primitives.
+`[rvalue_type]` | number | *Optional.* The [`RValue.Type`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/RValue#Type) to wrap as. <br>Not required for Lua primitives.
 
 <br><br>
 
@@ -115,7 +115,7 @@ Prints the contents of an RValue.
 Parameter | Type | Description
 | - | - | -
 `rvalue` | RValue | The RValue to peek at.
-`[label]` | string | Prepend text to the print.
+`[label]` | string | *Optional.* Prepend text to the print.
 
 <br><br>
 

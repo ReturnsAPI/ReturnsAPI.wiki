@@ -71,7 +71,7 @@ Must be called as host.
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`[...]` |  | A variable number of arguments to pass to the serialization function.
+`[...]` |  | *Optional.* A variable number of arguments to pass to the serialization function.
 
 <br><br>
 
@@ -87,7 +87,7 @@ Must be called as host.
 Parameter | Type | Description
 | - | - | -
 `target` |  | The target player to send to.
-`[...]` |  | A variable number of arguments to pass to the serialization function.
+`[...]` |  | *Optional.* A variable number of arguments to pass to the serialization function.
 
 <br><br>
 
@@ -103,7 +103,7 @@ Must be called as host.
 Parameter | Type | Description
 | - | - | -
 `target` |  | The target player to exclude.
-`[...]` |  | A variable number of arguments to pass to the serialization function.
+`[...]` |  | *Optional.* A variable number of arguments to pass to the serialization function.
 
 <br><br>
 
@@ -118,4 +118,4 @@ Must be called as client.
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`[...]` |  | A variable number of arguments to pass to the serialization function.
+`[...]` |  | *Optional.* A variable number of arguments to pass to the serialization function.
