@@ -1,6 +1,6 @@
-This class allows for manipulation of GameMaker structs.
-Struct wrappers can be get/set to using dot syntax (e.g., `struct.my_key = 123`).
-
+This class allows for manipulation of GameMaker structs.  
+Struct wrappers can be get/set to using dot syntax (e.g., `struct.my_key = 123`).  
+  
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Struct#static-methods)  
   * [`Struct.new`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Struct#new)  
   * [`Struct.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Struct#wrap)  
