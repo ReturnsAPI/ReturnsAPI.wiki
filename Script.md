@@ -24,9 +24,25 @@ self_struct.skill_start_cooldown()
 
 ---
 
+* [**Properties**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Script#properties)  
+
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Script#static-methods)  
   * [`Script.bind`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Script#bind)  
   * [`Script.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Script#wrap)  
+
+<br><br>
+
+---
+
+## Properties  
+
+Property | Type | Description  
+| - | - | -  
+`cscriptref` | | *Read-only.* Alias for `value`.  
+`yy_object_base` | | *Read-only.* A `struct YYObjectBase *` of type `3`.  
+`name` | string | The script name.  
+`self` | Struct or Instance | The struct/instance binded as `self`; used when calling.  
+`other` | Struct or Instance | The struct/instance binded as `other`; used when calling.  
 
 <br><br>
 
