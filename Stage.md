@@ -1,6 +1,8 @@
 * [**Enums**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Stage#enums)  
   * [`Stage.Property`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Stage#Property)  
 
+* [**Properties**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Stage#properties)  
+
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Stage#static-methods)  
   * [`Stage.new`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Stage#new)  
   * [`Stage.find`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Stage#)  
@@ -40,6 +42,12 @@ Stage.Property = {
 
 <br><br>
 
+---
+
+## Properties  
+
+Property | Type | Description  
+| - | - | -  
 namespace | string | The namespace the stage is in.  
 identifier | string | The identifier for the stage within the namespace.  
 token_name | string | The localization token for the stage's name.  

@@ -2,6 +2,8 @@
   * [`ItemLog.Property`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ItemLog#Property)  
   * [`ItemLog.Group`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ItemLog#Group)  
 
+* [**Properties**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ItemLog#properties)  
+
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ItemLog#static-methods)  
   * [`ItemLog.new`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ItemLog#new)  
   * [`ItemLog.new_from_item`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ItemLog#new_from_item)  
@@ -50,6 +52,12 @@ ItemLog.Group = {
 
 <br><br>
 
+---
+
+## Properties  
+
+Property | Type | Description  
+| - | - | -  
 namespace | string | The namespace the log is in.  
 identifier | string | The identifier for the log within the namespace.  
 token_name | string | The localization token for the log's name.  

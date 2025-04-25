@@ -3,6 +3,8 @@
   * [`Item.LootTag`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#LootTag)  
   * [`Item.StackKind`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#StackKind)  
 
+* [**Properties**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#properties)  
+
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#static-methods)  
   * [`Item.new`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#new)  
   * [`Item.find`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#)  
@@ -65,6 +67,12 @@ Item.StackKind = {
 
 <br><br>
 
+---
+
+## Properties  
+
+Property | Type | Description  
+| - | - | -  
 namespace | string | The namespace the item is in.  
 identifier | string | The identifier for the item within the namespace.  
 token_name | string | The localization token for the item's name.  

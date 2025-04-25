@@ -1,6 +1,8 @@
 * [**Enums**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Buff#enums)  
   * [`Buff.Property`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Buff#Property)  
 
+* [**Properties**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Buff#properties)  
+
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Buff#static-methods)  
   * [`Buff.new`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Buff#new)  
 
@@ -35,6 +37,12 @@ Buff.Property = {
 
 <br><br>
 
+---
+
+## Properties  
+
+Property | Type | Description  
+| - | - | -  
 namespace | string | The namespace the buff is in.  
 identifier | string | The identifier for the buff within the namespace.  
 show_icon | bool | `true` if the icon should be shown.  
