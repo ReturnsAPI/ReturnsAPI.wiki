@@ -1,8 +1,15 @@
+This class allows for manipulation of GameMaker structs.
+Struct wrappers can be get/set to using dot syntax (e.g., `struct.my_key = 123`).
+
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Struct#static-methods)  
   * [`Struct.new`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Struct#new)  
   * [`Struct.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Struct#wrap)  
   * [`Struct.wrap_yyobjectbase`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Struct#wrap_yyobjectbase)  
   * [`Struct.is`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Struct#is)  
+
+* [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Struct#instance-methods)  
+  * [`struct:get_keys`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Struct#get_keys)  
+  * [`struct:print`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Struct#print)  
 
 <br><br>
 
@@ -65,3 +72,31 @@ Returns `true` if `value` is a struct, and `false` otherwise.
 Parameter | Type | Description
 | - | - | -
 `value` | RValue or Array wrapper | The value to check.
+
+<br><br>
+
+---
+
+## Instance Methods  
+
+<a name="get_keys"></a>
+```lua
+struct:get_keys() -> table  
+```
+
+Returns a table of keys in use by the struct.  
+
+**Parameters**  
+None
+
+<br><br>
+
+<a name="print"></a>
+```lua
+struct:print() -> nil  
+```
+
+Prints the struct.  
+
+**Parameters**  
+None

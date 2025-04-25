@@ -1,6 +1,19 @@
+This class allows for easier manipulation of GameMaker DS Maps.
+DS structures should always be destroyed once
+they are no longer in use to free up memory.
+
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Map#static-methods)  
   * [`Map.new`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Map#new)  
   * [`Map.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Map#wrap)  
+
+* [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Map#instance-methods)  
+  * [`map:exists`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Map#exists)  
+  * [`map:destroy`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Map#destroy)  
+  * [`map:get`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Map#get)  
+  * [`map:set`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Map#set)  
+  * [`map:size`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Map#size)  
+  * [`map:delete`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Map#delete)  
+  * [`map:clear`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Map#clear)  
 
 <br><br>
 
@@ -33,3 +46,101 @@ Returns a Map wrapper containing the provided map ID.
 Parameter | Type | Description
 | - | - | -
 `map` | number | The ID of the map.
+
+<br><br>
+
+---
+
+## Instance Methods  
+
+<a name="exists"></a>
+```lua
+map:exists() -> bool  
+```
+
+Returns `true` if the DS Map exists.  
+
+**Parameters**  
+None
+
+<br><br>
+
+<a name="destroy"></a>
+```lua
+map:destroy() -> nil  
+```
+
+Destroys the DS Map.  
+
+**Parameters**  
+None
+
+<br><br>
+
+<a name="get"></a>
+```lua
+map:get(key) -> any  
+```
+
+Returns the value of the specified key.  
+You can also use Lua syntax (e.g., `map.my_key`).  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`key` |  | The key to get from.
+
+<br><br>
+
+<a name="set"></a>
+```lua
+map:set(key, value) -> nil  
+```
+
+Sets the value of the specified key.  
+You can also use Lua syntax (e.g., `map.my_key = 123`).  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`key` |  | The key to set to.
+`value` |  | The value to set.
+
+<br><br>
+
+<a name="size"></a>
+```lua
+map:size() -> number  
+```
+
+Returns the size (length) of the map.  
+You can also use Lua syntax (i.e., `#map`).  
+
+**Parameters**  
+None
+
+<br><br>
+
+<a name="delete"></a>
+```lua
+map:delete(key) -> nil  
+```
+
+Deletes the key-value pair of the specified key.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`key` |  | The key to delete.
+
+<br><br>
+
+<a name="clear"></a>
+```lua
+map:clear() -> nil  
+```
+
+Deletes all key-value pairs in the map.  
+
+**Parameters**  
+None
