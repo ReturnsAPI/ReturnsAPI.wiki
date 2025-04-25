@@ -157,11 +157,11 @@ Parameter | Type | Description
 
 <a name="set_tier"></a>
 ```lua
-stage:set_tier(...) -> nil  
+stage:set_tier([...]) -> nil  
 ```
 
 Adds the stage to the specified tiers after removing it from its previous ones.  
-If no arguments are provided, removes the stage from progression.  
+If *no arguments* are provided, removes the stage from progression.  
   
 A new tier may be created by providing a tier 1 higher than the current count.  
 (E.g., By default, there are 5 tiers of progression, excluding the final stage;  
@@ -170,4 +170,4 @@ assigning the stage to tier 6 will add another one.)
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`...` |  | A variable number of tiers. <br>Alternatively, a table may be provided.
+`[...]` |  | *Optional.* A variable number of tiers. <br>Alternatively, a table may be provided. <br>If not provided, removes stage from progression.
