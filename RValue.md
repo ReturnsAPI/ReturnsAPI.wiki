@@ -51,7 +51,7 @@ RValue.Type = {
 RValue.new(value, [rvalue_type]) -> RValue  
 ```
 
-Wraps a value as an RValue and returns it.
+Wraps a value as an RValue and returns it.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -66,7 +66,7 @@ Parameter | Type | Description
 RValue.copy(rvalue_dest, rvalue_src) -> nil  
 ```
 
-Copies the contents of `src` RValue to `dest` RValue.
+Copies the contents of `src` RValue to `dest` RValue.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -81,7 +81,7 @@ Parameter | Type | Description
 RValue.new_holder(size) -> RValue[]  
 ```
 
-Returns a new RValue holder of the specified size (for builtin functions).
+Returns a new RValue holder of the specified size (for builtin functions).  
 
 **Parameters**  
 Parameter | Type | Description
@@ -95,7 +95,7 @@ Parameter | Type | Description
 RValue.new_holder_scr(size) -> RValue*[]  
 ```
 
-Returns a new RValue* holder of the specified size (for script functions).
+Returns a new RValue* holder of the specified size (for script functions).  
 
 **Parameters**  
 Parameter | Type | Description
@@ -109,7 +109,7 @@ Parameter | Type | Description
 RValue.peek(rvalue, [label]) -> nil  
 ```
 
-Prints the contents of an RValue.
+Prints the contents of an RValue.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -128,7 +128,7 @@ Parameter | Type | Description
 RValue.to_wrapper(rvalue) -> RAPI wrapper or Lua primitive  
 ```
 
-Converts an RValue into the appropriate RAPI wrapper or Lua primitive.
+Converts an RValue into the appropriate RAPI wrapper or Lua primitive.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -142,7 +142,7 @@ Parameter | Type | Description
 RValue.from_wrapper(value) -> RValue  
 ```
 
-Converts a RAPI wrapper or Lua primitive into the appropriate RValue.
+Converts a RAPI wrapper or Lua primitive into the appropriate RValue.  
 
 **Parameters**  
 Parameter | Type | Description

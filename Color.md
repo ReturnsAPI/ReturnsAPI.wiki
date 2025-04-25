@@ -84,8 +84,8 @@ Color.Text = {
 Color.from_hex(hex) -> number  
 ```
 
-Returns a decimal color value from a hex string.
-Can also be called via `Color(<hex>)`.
+Returns a decimal color value from a hex string.  
+Can also be called via `Color(<hex>)`.  
 
 **Parameters**  
 Parameter | Type | Description

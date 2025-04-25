@@ -33,8 +33,8 @@ LootPool.FOOD              = 6
 LootPool.new(identifier) -> LootPool  
 ```
 
-Creates a new loot pool with the given identifier if it does not already exist,
-or returns the existing one if it does.
+Creates a new loot pool with the given identifier if it does not already exist,  
+or returns the existing one if it does.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -48,9 +48,9 @@ Parameter | Type | Description
 LootPool.new_from_tier(tier) -> LootPool  
 ```
 
-Creates a new loot pool using an item tier as a base,
-automatically populating the pool's properties and
-setting the item tier's `_pool_for_reroll` properties.
+Creates a new loot pool using an item tier as a base,  
+automatically populating the pool's properties and  
+setting the item tier's `_pool_for_reroll` properties.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -64,8 +64,8 @@ Parameter | Type | Description
 LootPool.find(identifier, [namespace]) -> LootPool or nil  
 ```
 
-Searches for the specified loot pool and returns it.
-If no namespace is provided, searches in your mod's namespace first, and vanilla pools second.
+Searches for the specified loot pool and returns it.  
+If no namespace is provided, searches in your mod's namespace first, and vanilla pools second.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -80,7 +80,7 @@ Parameter | Type | Description
 LootPool.wrap(pool) -> LootPool  
 ```
 
-Returns an LootPool wrapper containing the provided loot pool.
+Returns an LootPool wrapper containing the provided loot pool.  
 
 **Parameters**  
 Parameter | Type | Description

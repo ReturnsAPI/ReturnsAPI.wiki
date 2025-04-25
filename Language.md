@@ -13,8 +13,8 @@
 Language.translate_token(token) -> string  
 ```
 
-Returns the actual text of the localization token in the current language,
-or `token` if none is found.
+Returns the actual text of the localization token in the current language,  
+or `token` if none is found.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -28,9 +28,9 @@ Parameter | Type | Description
 Language.register_autoload(env) -> string  
 ```
 
-Registers a mod to autoload language files in a `language` folder.
-
-Automatically called on `.auto()` import.
+Registers a mod to autoload language files in a `language` folder.  
+  
+Automatically called on `.auto()` import.  
 
 **Parameters**  
 Parameter | Type | Description

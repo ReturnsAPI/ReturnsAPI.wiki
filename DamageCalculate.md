@@ -13,12 +13,12 @@
 DamageCalculate.add(fn, [priority]) -> nil  
 ```
 
-Registers a function for modifying damage calculation.
-
-**Priority Convention**
-To allow for a decent amount of space between priorities,
-use the enum values in [`Callback.Priority`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#Priority) .
-If you need to be more specific than that, try to keep a distance of at least `100`.
+Registers a function for modifying damage calculation.  
+  
+**Priority Convention**  
+To allow for a decent amount of space between priorities,  
+use the enum values in [`Callback.Priority`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#Priority) .  
+If you need to be more specific than that, try to keep a distance of at least `100`.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -33,8 +33,8 @@ Parameter | Type | Description
 DamageCalculate.remove_all() -> nil  
 ```
 
-Removes all registered damage calculation functions from your namespace.
-
-Automatically called when you hotload your mod.
+Removes all registered damage calculation functions from your namespace.  
+  
+Automatically called when you hotload your mod.  
 
 **Parameters**  

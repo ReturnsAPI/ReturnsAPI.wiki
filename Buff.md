@@ -72,8 +72,8 @@ Property | Type | Description
 Buff.new(identifier) -> Buff  
 ```
 
-Creates a new buff with the given identifier if it does not already exist,
-or returns the existing one if it does.
+Creates a new buff with the given identifier if it does not already exist,  
+or returns the existing one if it does.  
 
 **Parameters**  
 Parameter | Type | Description

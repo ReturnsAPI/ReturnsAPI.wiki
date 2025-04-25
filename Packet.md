@@ -13,7 +13,7 @@
 Packet.new() -> Packet  
 ```
 
-Creates a new Packet and returns it.
+Creates a new Packet and returns it.  
 
 **Parameters**  
 
@@ -24,7 +24,7 @@ Creates a new Packet and returns it.
 Packet.wrap(packet_id) -> Packet  
 ```
 
-Returns a Packet wrapper containing the provided packet ID.
+Returns a Packet wrapper containing the provided packet ID.  
 
 **Parameters**  
 Parameter | Type | Description

@@ -33,8 +33,8 @@ ItemTier.NOTIER       = 7
 ItemTier.new(identifier) -> ItemTier  
 ```
 
-Creates a new item tier with the given identifier if it does not already exist,
-or returns the existing one if it does.
+Creates a new item tier with the given identifier if it does not already exist,  
+or returns the existing one if it does.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -48,8 +48,8 @@ Parameter | Type | Description
 ItemTier.find(identifier, [namespace]) -> ItemTier or nil  
 ```
 
-Searches for the specified item tier and returns it.
-If no namespace is provided, searches in your mod's namespace first, and vanilla tiers second.
+Searches for the specified item tier and returns it.  
+If no namespace is provided, searches in your mod's namespace first, and vanilla tiers second.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -64,7 +64,7 @@ Parameter | Type | Description
 ItemTier.wrap(tier) -> ItemTier  
 ```
 
-Returns an ItemTier wrapper containing the provided item tier.
+Returns an ItemTier wrapper containing the provided item tier.  
 
 **Parameters**  
 Parameter | Type | Description

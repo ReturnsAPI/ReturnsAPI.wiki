@@ -15,8 +15,8 @@
 Struct.new([constructor], [...]) -> Struct  
 ```
 
-Returns a newly created GameMaker struct.
-Can also create one from a constructor.
+Returns a newly created GameMaker struct.  
+Can also create one from a constructor.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -31,7 +31,7 @@ Parameter | Type | Description
 Struct.wrap(struct) -> Struct  
 ```
 
-Returns a Struct wrapper containing the provided struct.
+Returns a Struct wrapper containing the provided struct.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -45,7 +45,7 @@ Parameter | Type | Description
 Struct.wrap_yyobjectbase(struct_yy) -> Struct  
 ```
 
-Returns a Struct wrapper containing the provided struct.
+Returns a Struct wrapper containing the provided struct.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -59,7 +59,7 @@ Parameter | Type | Description
 Struct.is(value) -> bool  
 ```
 
-Returns `true` if `value` is a struct, and `false` otherwise.
+Returns `true` if `value` is a struct, and `false` otherwise.  
 
 **Parameters**  
 Parameter | Type | Description

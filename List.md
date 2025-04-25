@@ -13,7 +13,7 @@
 List.new([table]) -> List  
 ```
 
-Returns a newly created GameMaker list.
+Returns a newly created GameMaker list.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -27,7 +27,7 @@ Parameter | Type | Description
 List.wrap(list) -> List  
 ```
 
-Returns a List wrapper containing the provided list ID.
+Returns a List wrapper containing the provided list ID.  
 
 **Parameters**  
 Parameter | Type | Description

@@ -28,13 +28,13 @@ Hook.POST    = 1
 Hook.pre(script, fn, [priority]) -> number  
 ```
 
-Registers a function under a game function pre-hook.
-Returns the unique ID of the registered function.
-
-**Priority Convention**
-To allow for a decent amount of space between priorities,
-use the enum values in [`Callback.Priority`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#Priority) .
-If you need to be more specific than that, try to keep a distance of at least `100`.
+Registers a function under a game function pre-hook.  
+Returns the unique ID of the registered function.  
+  
+**Priority Convention**  
+To allow for a decent amount of space between priorities,  
+use the enum values in [`Callback.Priority`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#Priority) .  
+If you need to be more specific than that, try to keep a distance of at least `100`.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -50,13 +50,13 @@ Parameter | Type | Description
 Hook.post(script, fn, [priority]) -> number  
 ```
 
-Registers a function under a game function post-hook.
-Returns the unique ID of the registered function.
-
-**Priority Convention**
-To allow for a decent amount of space between priorities,
-use the enum values in [`Callback.Priority`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#Priority) .
-If you need to be more specific than that, try to keep a distance of at least `100`.
+Registers a function under a game function post-hook.  
+Returns the unique ID of the registered function.  
+  
+**Priority Convention**  
+To allow for a decent amount of space between priorities,  
+use the enum values in [`Callback.Priority`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#Priority) .  
+If you need to be more specific than that, try to keep a distance of at least `100`.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -72,8 +72,8 @@ Parameter | Type | Description
 Hook.remove(id) -> nil  
 ```
 
-Removes a registered hook function.
-The ID is the one from [`Hook.add`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Hook#add) .
+Removes a registered hook function.  
+The ID is the one from [`Hook.add`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Hook#add) .  
 
 **Parameters**  
 Parameter | Type | Description
@@ -87,8 +87,8 @@ Parameter | Type | Description
 Hook.remove_all() -> nil  
 ```
 
-Removes all registered hook functions from your namespace.
-
-Automatically called when you hotload your mod.
+Removes all registered hook functions from your namespace.  
+  
+Automatically called when you hotload your mod.  
 
 **Parameters**  

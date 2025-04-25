@@ -14,8 +14,8 @@
 Initialize.add() -> bool  
 ```
 
-Adds a new function to run during ReturnsAPI's initialization loop.
-This happens after all vanilla content has loaded.
+Adds a new function to run during ReturnsAPI's initialization loop.  
+This happens after all vanilla content has loaded.  
 
 **Parameters**  
 
@@ -26,8 +26,8 @@ This happens after all vanilla content has loaded.
 Initialize.has_started() -> bool  
 ```
 
-Returns `true` if ReturnsAPI's initialization loop has started.
-This happens after all vanilla content has loaded.
+Returns `true` if ReturnsAPI's initialization loop has started.  
+This happens after all vanilla content has loaded.  
 
 **Parameters**  
 
@@ -38,6 +38,6 @@ This happens after all vanilla content has loaded.
 Initialize.is_done() -> bool  
 ```
 
-Returns `true` if ReturnsAPI's initialization loop has finished.
+Returns `true` if ReturnsAPI's initialization loop has finished.  
 
 **Parameters**  

@@ -58,8 +58,8 @@ Particle.Shape = {
 Particle.new(identifier) -> Particle  
 ```
 
-Creates a new particle type with the given identifier if it does not already exist,
-or returns the existing one if it does.
+Creates a new particle type with the given identifier if it does not already exist,  
+or returns the existing one if it does.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -73,8 +73,8 @@ Parameter | Type | Description
 Particle.find(identifier, [namespace]) -> Particle or nil  
 ```
 
-Searches for the specified particle and returns it.
-If no namespace is provided, searches in your mod's namespace first, and "ror" second.
+Searches for the specified particle and returns it.  
+If no namespace is provided, searches in your mod's namespace first, and "ror" second.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -89,8 +89,8 @@ Parameter | Type | Description
 Particle.find_all([namespace]) -> table  
 ```
 
-Returns a table of all particles in the specified namespace.
-If no namespace is provided, retrieves from both your mod's namespace and "ror".
+Returns a table of all particles in the specified namespace.  
+If no namespace is provided, retrieves from both your mod's namespace and "ror".  
 
 **Parameters**  
 Parameter | Type | Description
@@ -104,7 +104,7 @@ Parameter | Type | Description
 Particle.wrap(particle) -> Particle  
 ```
 
-Returns a Particle wrapper containing the provided particle type.
+Returns a Particle wrapper containing the provided particle type.  
 
 **Parameters**  
 Parameter | Type | Description

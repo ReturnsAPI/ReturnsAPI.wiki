@@ -81,8 +81,8 @@ Property | Type | Description
 ItemLog.new(identifier) -> ItemLog  
 ```
 
-Creates a new item log with the given identifier if it does not already exist,
-or returns the existing one if it does.
+Creates a new item log with the given identifier if it does not already exist,  
+or returns the existing one if it does.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -96,9 +96,9 @@ Parameter | Type | Description
 ItemLog.new_from_item(item) -> ItemLog  
 ```
 
-Creates a new item log using an item as a base,
-automatically populating the log's properties and
-setting the item's `item_log_id` property.
+Creates a new item log using an item as a base,  
+automatically populating the log's properties and  
+setting the item's `item_log_id` property.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -112,9 +112,9 @@ Parameter | Type | Description
 ItemLog.new_from_equipment(equip) -> ItemLog  
 ```
 
-Creates a new item log using an equipment as a base,
-automatically populating the log's properties and
-setting the equipment's `item_log_id` property.
+Creates a new item log using an equipment as a base,  
+automatically populating the log's properties and  
+setting the equipment's `item_log_id` property.  
 
 **Parameters**  
 Parameter | Type | Description

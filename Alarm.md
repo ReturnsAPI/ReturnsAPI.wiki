@@ -12,9 +12,9 @@
 Alarm.new(time, fn, [...]) -> number  
 ```
 
-Creates a new alarm which calls the provided function
-with passed args after the specified amount of time.
-Returns the unique ID of the alarm.
+Creates a new alarm which calls the provided function  
+with passed args after the specified amount of time.  
+Returns the unique ID of the alarm.  
 
 **Parameters**  
 Parameter | Type | Description

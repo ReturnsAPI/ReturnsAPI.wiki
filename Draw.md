@@ -19,7 +19,7 @@
 Draw.rectangle(x1, y1, x2, y2, [outline], [color]) -> nil  
 ```
 
-Draws a rectangle.
+Draws a rectangle.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -38,7 +38,7 @@ Parameter | Type | Description
 Draw.circle(x, y, r, [outline], [color]) -> nil  
 ```
 
-Draws a circle.
+Draws a circle.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -56,7 +56,7 @@ Parameter | Type | Description
 Draw.ellipse(x1, y1, x2, y2, [outline], [color]) -> nil  
 ```
 
-Draws an ellipse.
+Draws an ellipse.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -75,7 +75,7 @@ Parameter | Type | Description
 Draw.triangle(x1, y1, x2, y2, x3, y3, [outline], [color]) -> nil  
 ```
 
-Draws a triangle.
+Draws a triangle.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -96,7 +96,7 @@ Parameter | Type | Description
 Draw.line(x1, y1, x2, y2, [outline], [color]) -> nil  
 ```
 
-Draws a line.
+Draws a line.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -115,7 +115,7 @@ Parameter | Type | Description
 Draw.point(x, y, [color]) -> nil  
 ```
 
-Draws a single pixel.
+Draws a single pixel.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -131,7 +131,7 @@ Parameter | Type | Description
 Draw.color([color]) -> color or nil  
 ```
 
-Returns the current draw color, or sets a new one.
+Returns the current draw color, or sets a new one.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -145,7 +145,7 @@ Parameter | Type | Description
 Draw.alpha([alpha]) -> number or nil  
 ```
 
-Returns the current draw alpha, or sets a new one.
+Returns the current draw alpha, or sets a new one.  
 
 **Parameters**  
 Parameter | Type | Description

@@ -35,11 +35,11 @@
 Util.print(...) -> nil  
 ```
 
-Prints a variable number of arguments.
-Works just like regular `print`, but prints wrapper types instead of "table".
-
-Automatically replaces `print()` with this on `.auto()` import;
-the original is saved as `lua_print()`.
+Prints a variable number of arguments.  
+Works just like regular `print`, but prints wrapper types instead of "table".  
+  
+Automatically replaces `print()` with this on `.auto()` import;  
+the original is saved as `lua_print()`.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -53,11 +53,11 @@ Parameter | Type | Description
 Util.type(value, [is_RAPI?]) -> string, [bool]  
 ```
 
-Returns the type of the value as a string.
-Wrappers (which are just tables) will have their type returned instead of "table".
-
-Automatically replaces `type()` with this on `.auto()` import;
-the original is saved as `lua_type()`.
+Returns the type of the value as a string.  
+Wrappers (which are just tables) will have their type returned instead of "table".  
+  
+Automatically replaces `type()` with this on `.auto()` import;  
+the original is saved as `lua_type()`.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -72,12 +72,12 @@ Parameter | Type | Description
 Util.tostring(value) -> string  
 ```
 
-Returns the string representation of the value.
-Works just like regular `tostring`, but "table" substrings
-are replaced with the appropriate wrapper type (if applicable).
-
-Automatically replaces `tostring()` with this on `.auto()` import;
-the original is saved as `lua_tostring()`.
+Returns the string representation of the value.  
+Works just like regular `tostring`, but "table" substrings  
+are replaced with the appropriate wrapper type (if applicable).  
+  
+Automatically replaces `tostring()` with this on `.auto()` import;  
+the original is saved as `lua_tostring()`.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -91,8 +91,8 @@ Parameter | Type | Description
 Util.gm_trace() -> nil  
 ```
 
-Prints the results of `GM.debug_get_callstack()`.
-The value at the top was the most recent previous call.
+Prints the results of `GM.debug_get_callstack()`.  
+The value at the top was the most recent previous call.  
 
 **Parameters**  
 
@@ -103,14 +103,14 @@ The value at the top was the most recent previous call.
 Util.bool(value) -> bool  
 ```
 
-Converts a numerical value into a bool,
-returning `true` if > 0.5, and `false` otherwise.
-
-Other cases:
-Non-numerical, non-bool values will return `true`.
-`nil` will return `false`.
-
-Works just like [`GM.bool`](https://manual.gamemaker.io/lts/en/GameMaker_Language/GML_Reference/Variable_Functions/bool.htm).
+Converts a numerical value into a bool,  
+returning `true` if > 0.5, and `false` otherwise.  
+  
+Other cases:  
+Non-numerical, non-bool values will return `true`.  
+`nil` will return `false`.  
+  
+Works just like [`GM.bool`](https://manual.gamemaker.io/lts/en/GameMaker_Language/GML_Reference/Variable_Functions/bool.htm).  
 
 **Parameters**  
 Parameter | Type | Description
@@ -124,8 +124,8 @@ Parameter | Type | Description
 Util.chance(n) -> bool  
 ```
 
-Rolls for a binary outcome.
-Returns `true` on success, and `false` otherwise.
+Rolls for a binary outcome.  
+Returns `true` on success, and `false` otherwise.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -139,7 +139,7 @@ Parameter | Type | Description
 Util.clamp(n, min, max) -> number  
 ```
 
-Clamps the given value between two boundaries.
+Clamps the given value between two boundaries.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -155,7 +155,7 @@ Parameter | Type | Description
 Util.ease_in(x, [n]) -> number  
 ```
 
-Returns an ease-in value for a given value `x` between `0` and `1`.
+Returns an ease-in value for a given value `x` between `0` and `1`.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -170,7 +170,7 @@ Parameter | Type | Description
 Util.ease_out(x, [n]) -> number  
 ```
 
-Returns an ease-out value for a given value `x` between `0` and `1`.
+Returns an ease-out value for a given value `x` between `0` and `1`.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -185,7 +185,7 @@ Parameter | Type | Description
 Util.table_has(table, value) -> bool  
 ```
 
-Returns `true` if the table contains the value, and `false` otherwise.
+Returns `true` if the table contains the value, and `false` otherwise.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -200,7 +200,7 @@ Parameter | Type | Description
 Util.table_find(table, value) -> string  
 ```
 
-Returns the key of the value to search for.
+Returns the key of the value to search for.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -215,7 +215,7 @@ Parameter | Type | Description
 Util.table_remove_value(table, value) -> nil  
 ```
 
-Removes the first occurence of the specified value from the table.
+Removes the first occurence of the specified value from the table.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -230,7 +230,7 @@ Parameter | Type | Description
 Util.table_get_keys(table) -> table  
 ```
 
-Returns a table of keys of the specified table.
+Returns a table of keys of the specified table.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -244,12 +244,12 @@ Parameter | Type | Description
 Util.table_merge(...) -> table  
 ```
 
-Returns a new table containing the values from input tables.
-The tables are merged in order.
-
-Combining two number indexed tables will order them in the order that they were inputted.
-When mixing number indexed and string keys, the indexed values will come first in order, while string keys will come after unordered.
-Multiple tables with the same string key will take the value of the last table in argument order.
+Returns a new table containing the values from input tables.  
+The tables are merged in order.  
+  
+Combining two number indexed tables will order them in the order that they were inputted.  
+When mixing number indexed and string keys, the indexed values will come first in order, while string keys will come after unordered.  
+Multiple tables with the same string key will take the value of the last table in argument order.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -263,8 +263,8 @@ Parameter | Type | Description
 Util.table_append(dest, src) -> nil  
 ```
 
-Appends keys from `src` to `dest`.
-Existing keys will be overwritten.
+Appends keys from `src` to `dest`.  
+Existing keys will be overwritten.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -279,8 +279,8 @@ Parameter | Type | Description
 Util.table_insert(dest, src) -> nil  
 ```
 
-Inserts a table of values (`src`) to `dest`.
-Both should be numerically-indexed tables.
+Inserts a table of values (`src`) to `dest`.  
+Both should be numerically-indexed tables.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -295,8 +295,8 @@ Parameter | Type | Description
 Util.table_to_string(table) -> string  
 ```
 
-Returns a string encoding of a *numerically-indexed* table.
-The table should contain only basic Lua types (`bool`, `number`, `string`, `table`, `nil`).
+Returns a string encoding of a *numerically-indexed* table.  
+The table should contain only basic Lua types (`bool`, `number`, `string`, `table`, `nil`).  
 
 **Parameters**  
 Parameter | Type | Description
@@ -310,7 +310,7 @@ Parameter | Type | Description
 Util.string_to_table(string) -> table  
 ```
 
-Returns the table from a [string encoding](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#table_to_string) .
+Returns the table from a [string encoding](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#table_to_string) .  
 
 **Parameters**  
 Parameter | Type | Description
@@ -324,7 +324,7 @@ Parameter | Type | Description
 Util.setmetatable_gc(table, metatable) -> table  
 ```
 
-A version of `setmetatable()` that allows for Lua 5.2's `__gc` metamethod.
+A version of `setmetatable()` that allows for Lua 5.2's `__gc` metamethod.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -339,8 +339,8 @@ Parameter | Type | Description
 Util.mixed_hyperbolic(stack_count, chance, [base_chance]) -> number  
 ```
 
-Returns the % chance (between `0` and `1`) of the stack count using a variant of hyperbolic scaling.
-The first stack will always equal the stack %, and not slightly under (as is with the normal hyperbolic formula used).
+Returns the % chance (between `0` and `1`) of the stack count using a variant of hyperbolic scaling.  
+The first stack will always equal the stack %, and not slightly under (as is with the normal hyperbolic formula used).  
 
 **Parameters**  
 Parameter | Type | Description
@@ -356,11 +356,11 @@ Parameter | Type | Description
 Util.benchmark(n, fn, [...]) -> nil  
 ```
 
-Benchmarks a function and prints the results (in milliseconds, up to 7 decimal places).
-The amount of milliseconds per frame is 16.66~ ms.
-
-"Leeway" here is a measure of how many times the function can be called
-per frame *in a vacuum* before stuttering starts to occur.
+Benchmarks a function and prints the results (in milliseconds, up to 7 decimal places).  
+The amount of milliseconds per frame is 16.66~ ms.  
+  
+"Leeway" here is a measure of how many times the function can be called  
+per frame *in a vacuum* before stuttering starts to occur.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -376,8 +376,8 @@ Parameter | Type | Description
 Util.pad_string_left(str, length, [char]) -> strings  
 ```
 
-Returns a string with character padding on the
-left side to match the desired string length.
+Returns a string with character padding on the  
+left side to match the desired string length.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -393,8 +393,8 @@ Parameter | Type | Description
 Util.pad_string_right(str, length, [char]) -> strings  
 ```
 
-Returns a string with character padding on the
-right side to match the desired string length.
+Returns a string with character padding on the  
+right side to match the desired string length.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -410,8 +410,8 @@ Parameter | Type | Description
 Util.jit_off(fn) -> strings  
 ```
 
-Returns back the function (or table of functions) with JIT compilation disabled.
-Use in tandem with ImGui callbacks.
+Returns back the function (or table of functions) with JIT compilation disabled.  
+Use in tandem with ImGui callbacks.  
 
 **Parameters**  
 Parameter | Type | Description

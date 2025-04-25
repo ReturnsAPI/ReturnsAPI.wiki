@@ -15,8 +15,8 @@
 Sound.new(identifier, path) -> Sound  
 ```
 
-Creates a new sound with the given identifier if it does not already exist,
-or returns the existing one if it does.
+Creates a new sound with the given identifier if it does not already exist,  
+or returns the existing one if it does.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -31,8 +31,8 @@ Parameter | Type | Description
 Sound.find(identifier, [namespace]) -> Sound or nil  
 ```
 
-Searches for the specified sound and returns it.
-If no namespace is provided, searches in your mod's namespace first, and "ror" second.
+Searches for the specified sound and returns it.  
+If no namespace is provided, searches in your mod's namespace first, and "ror" second.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -47,8 +47,8 @@ Parameter | Type | Description
 Sound.find_all([namespace]) -> table  
 ```
 
-Returns a table of all sounds in the specified namespace.
-If no namespace is provided, retrieves from both your mod's namespace and "ror".
+Returns a table of all sounds in the specified namespace.  
+If no namespace is provided, retrieves from both your mod's namespace and "ror".  
 
 **Parameters**  
 Parameter | Type | Description
@@ -62,7 +62,7 @@ Parameter | Type | Description
 Sound.wrap(sound) -> Sound  
 ```
 
-Returns a Sound wrapper containing the provided sound ID.
+Returns a Sound wrapper containing the provided sound ID.  
 
 **Parameters**  
 Parameter | Type | Description

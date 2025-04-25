@@ -55,7 +55,7 @@ AttackInfo.Tracer = {
 AttackInfo.wrap(attack_info) -> AttackInfo  
 ```
 
-Returns an AttackInfo wrapper containing the provided `attack_info` struct.
+Returns an AttackInfo wrapper containing the provided `attack_info` struct.  
 
 **Parameters**  
 Parameter | Type | Description

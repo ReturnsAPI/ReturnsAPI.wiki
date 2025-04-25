@@ -13,7 +13,7 @@
 RecalculateStats.add(fn) -> nil  
 ```
 
-Registers a function for stat recalculation.
+Registers a function for stat recalculation.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -27,8 +27,8 @@ Parameter | Type | Description
 RecalculateStats.remove_all() -> nil  
 ```
 
-Removes all registered stat recalculation functions from your namespace.
-
-Automatically called when you hotload your mod.
+Removes all registered stat recalculation functions from your namespace.  
+  
+Automatically called when you hotload your mod.  
 
 **Parameters**  

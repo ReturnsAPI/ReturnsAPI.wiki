@@ -16,7 +16,7 @@ Array.new([size], [value]) -> Array
 Array.new(table) -> Array  
 ```
 
-Returns a newly created GameMaker array.
+Returns a newly created GameMaker array.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -35,7 +35,7 @@ Parameter | Type | Description
 Array.wrap(array) -> Array  
 ```
 
-Returns an Array wrapper containing the provided array.
+Returns an Array wrapper containing the provided array.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -49,7 +49,7 @@ Parameter | Type | Description
 Array.wrap_i64(array_i64) -> Array  
 ```
 
-Returns an Array wrapper containing the provided array.
+Returns an Array wrapper containing the provided array.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -63,7 +63,7 @@ Parameter | Type | Description
 Array.is(value) -> bool  
 ```
 
-Returns `true` if `value` is an array, and `false` otherwise.
+Returns `true` if `value` is an array, and `false` otherwise.  
 
 **Parameters**  
 Parameter | Type | Description

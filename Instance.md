@@ -20,9 +20,9 @@
 Instance.create(object, x, y) -> Instance  
 ```
 
-Creates and returns an instance of the specified object.
-
-Also exists as a [method of Object](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Object#create) .
+Creates and returns an instance of the specified object.  
+  
+Also exists as a [method of Object](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Object#create) .  
 
 **Parameters**  
 Parameter | Type | Description
@@ -38,9 +38,9 @@ Parameter | Type | Description
 Instance.exists(inst) -> bool  
 ```
 
-Returns `true` if the instance exists, and `false` otherwise.
-
-Also exists as an [instance method](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#exists-instance) .
+Returns `true` if the instance exists, and `false` otherwise.  
+  
+Also exists as an [instance method](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#exists-instance) .  
 
 **Parameters**  
 Parameter | Type | Description
@@ -54,9 +54,9 @@ Parameter | Type | Description
 Instance.destroy(inst) -> nil  
 ```
 
-Destroys the instance.
-
-Also exists as an [instance method](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#destroy-instance) .
+Destroys the instance.  
+  
+Also exists as an [instance method](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#destroy-instance) .  
 
 **Parameters**  
 Parameter | Type | Description
@@ -70,8 +70,8 @@ Parameter | Type | Description
 Instance.find(object, n) -> Instance  
 ```
 
-Returns the first (or *n*-th) instance of the specified object,
-or an invalid instance (value of `-4`).
+Returns the first (or *n*-th) instance of the specified object,  
+or an invalid instance (value of `-4`).  
 
 **Parameters**  
 Parameter | Type | Description
@@ -86,11 +86,11 @@ Parameter | Type | Description
 Instance.find_all(object) -> table  
 ```
 
-Returns a table of all instances of the specified object.
-
-**NOTE:** The execution time scales with the number of
-instances of the object, and can be *very* expensive at high numbers.
-Try not to call this too much.
+Returns a table of all instances of the specified object.  
+  
+**NOTE:** The execution time scales with the number of  
+instances of the object, and can be *very* expensive at high numbers.  
+Try not to call this too much.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -104,7 +104,7 @@ Parameter | Type | Description
 Instance.count(object) -> number  
 ```
 
-Returns the instance count of the specified object.
+Returns the instance count of the specified object.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -118,11 +118,11 @@ Parameter | Type | Description
 Instance.get_data(instance, [subtable], [namespace]) -> table  
 ```
 
-Returns a table unique to each instance (will be initially empty) and unique to each mod calling this.
-(e.g., Given the same instance and two mods A and B, A calling `get_data` will return a different table to B calling `get_data`).
-
-This table is useful for storing Lua data (such as tables) in instances, which cannot be done with normal instance variables.
-It is automatically deleted upon the instance's destruction.
+Returns a table unique to each instance (will be initially empty) and unique to each mod calling this.  
+(e.g., Given the same instance and two mods A and B, A calling `get_data` will return a different table to B calling `get_data`).  
+  
+This table is useful for storing Lua data (such as tables) in instances, which cannot be done with normal instance variables.  
+It is automatically deleted upon the instance's destruction.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -138,7 +138,7 @@ Parameter | Type | Description
 Instance.wrap(id) -> Instance  
 ```
 
-Returns an Instance wrapper containing the provided instance.
+Returns an Instance wrapper containing the provided instance.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -152,7 +152,7 @@ Parameter | Type | Description
 Instance.is(value) -> bool  
 ```
 
-Returns `true` if `value` is an instance, and `false` otherwise.
+Returns `true` if `value` is an instance, and `false` otherwise.  
 
 **Parameters**  
 Parameter | Type | Description

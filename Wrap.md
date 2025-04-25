@@ -12,8 +12,8 @@
 Wrap.unwrap(value) -> any  
 ```
 
-Returns the unwrapped value of a RAPI wrapper,
-or `value` if it is not a wrapper.
+Returns the unwrapped value of a RAPI wrapper,  
+or `value` if it is not a wrapper.  
 
 **Parameters**  
 Parameter | Type | Description

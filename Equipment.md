@@ -61,8 +61,8 @@ is_new_equipment | bool | `true` for new vanilla equipment added in *Returns*.
 Equipment.new(identifier) -> Equipment  
 ```
 
-Creates a new equipment with the given identifier if it does not already exist,
-or returns the existing one if it does.
+Creates a new equipment with the given identifier if it does not already exist,  
+or returns the existing one if it does.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -76,8 +76,8 @@ Parameter | Type | Description
 Equipment.find(identifier, [namespace]) -> Equipment or nil  
 ```
 
-Searches for the specified equipment and returns it.
-If no namespace is provided, searches in your mod's namespace first, and "ror" second.
+Searches for the specified equipment and returns it.  
+If no namespace is provided, searches in your mod's namespace first, and "ror" second.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -92,10 +92,10 @@ Parameter | Type | Description
 Equipment.find_all(filter, [property]) -> table  
 ```
 
-Returns a table of equipment matching the specified filter and property
-
-**NOTE:** Filtering by a non-namespace property is *very slow*!
-Try not to do that too much.
+Returns a table of equipment matching the specified filter and property  
+  
+**NOTE:** Filtering by a non-namespace property is *very slow*!  
+Try not to do that too much.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -110,7 +110,7 @@ Parameter | Type | Description
 Equipment.wrap(equip_id) -> Equipment  
 ```
 
-Returns an Equipment wrapper containing the provided equipment ID.
+Returns an Equipment wrapper containing the provided equipment ID.  
 
 **Parameters**  
 Parameter | Type | Description

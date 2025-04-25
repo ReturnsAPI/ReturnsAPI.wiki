@@ -15,8 +15,8 @@
 Sprite.new(identifier, path, [image_number], [x_origin], [y_origin]) -> Sprite  
 ```
 
-Creates a new sprite with the given identifier if it does not already exist,
-or returns the existing one if it does.
+Creates a new sprite with the given identifier if it does not already exist,  
+or returns the existing one if it does.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -34,8 +34,8 @@ Parameter | Type | Description
 Sprite.find(identifier, [namespace]) -> Sprite or nil  
 ```
 
-Searches for the specified sprite and returns it.
-If no namespace is provided, searches in your mod's namespace first, and "ror" second.
+Searches for the specified sprite and returns it.  
+If no namespace is provided, searches in your mod's namespace first, and "ror" second.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -50,8 +50,8 @@ Parameter | Type | Description
 Sprite.find_all([namespace]) -> table  
 ```
 
-Returns a table of all sprites in the specified namespace.
-If no namespace is provided, retrieves from both your mod's namespace and "ror".
+Returns a table of all sprites in the specified namespace.  
+If no namespace is provided, retrieves from both your mod's namespace and "ror".  
 
 **Parameters**  
 Parameter | Type | Description
@@ -65,7 +65,7 @@ Parameter | Type | Description
 Sprite.wrap(sprite) -> Sprite  
 ```
 
-Returns a Sprite wrapper containing the provided sprite ID.
+Returns a Sprite wrapper containing the provided sprite ID.  
 
 **Parameters**  
 Parameter | Type | Description

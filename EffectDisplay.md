@@ -46,7 +46,7 @@ EffectDisplay.DrawPriority = {
 EffectDisplay.sprite(sprite, [priority], [anim_speed], [x_origin], [y_origin]) -> Struct  
 ```
 
-Returns a EffectDisplaySprite struct.
+Returns a EffectDisplaySprite struct.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -64,7 +64,7 @@ Parameter | Type | Description
 EffectDisplay.func(func, [priority]) -> Struct  
 ```
 
-Returns a EffectDisplayFunction struct.
+Returns a EffectDisplayFunction struct.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -79,7 +79,7 @@ Parameter | Type | Description
 EffectDisplay.instance(object, [host_only]) -> Struct  
 ```
 
-Returns a EffectDisplayInstance struct.
+Returns a EffectDisplayInstance struct.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -94,7 +94,7 @@ Parameter | Type | Description
 EffectDisplay.particles(particle_type, rate, amount, [system], [xrand], [yrand], [color]) -> Struct  
 ```
 
-Returns a EffectDisplayParticles struct.
+Returns a EffectDisplayParticles struct.  
 
 **Parameters**  
 Parameter | Type | Description

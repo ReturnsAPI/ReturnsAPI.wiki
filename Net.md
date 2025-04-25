@@ -14,7 +14,7 @@
 Net.is_online() -> bool  
 ```
 
-Returns `true` if the game client is currently connected online.
+Returns `true` if the game client is currently connected online.  
 
 **Parameters**  
 
@@ -25,7 +25,7 @@ Returns `true` if the game client is currently connected online.
 Net.is_host() -> bool  
 ```
 
-Returns `true` if the game client is currently the lobby host.
+Returns `true` if the game client is currently the lobby host.  
 
 **Parameters**  
 
@@ -36,6 +36,6 @@ Returns `true` if the game client is currently the lobby host.
 Net.is_client() -> bool  
 ```
 
-Returns `true` if the game client is currently a lobby client.
+Returns `true` if the game client is currently a lobby client.  
 
 **Parameters**  

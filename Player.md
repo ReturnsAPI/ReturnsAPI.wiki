@@ -12,7 +12,7 @@
 Player.get_local() -> Player or Instance  
 ```
 
-Returns the Player instance of this game client,
-or an invalid Instance if they do not exist.
+Returns the Player instance of this game client,  
+or an invalid Instance if they do not exist.  
 
 **Parameters**  

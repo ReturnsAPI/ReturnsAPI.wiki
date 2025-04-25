@@ -78,8 +78,8 @@ Property | Type | Description
 Stage.new(identifier) -> Stage  
 ```
 
-Creates a new stage with the given identifier if it does not already exist,
-or returns the existing one if it does.
+Creates a new stage with the given identifier if it does not already exist,  
+or returns the existing one if it does.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -93,8 +93,8 @@ Parameter | Type | Description
 Stage.find(identifier, [namespace]) -> Stage or nil  
 ```
 
-Searches for the specified stage and returns it.
-If no namespace is provided, searches in your mod's namespace first, and "ror" second.
+Searches for the specified stage and returns it.  
+If no namespace is provided, searches in your mod's namespace first, and "ror" second.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -109,10 +109,10 @@ Parameter | Type | Description
 Stage.find_all(filter, [property]) -> table  
 ```
 
-Returns a table of stages matching the specified filter and property.
-
-**NOTE:** Filtering by a non-namespace property is *very slow*!
-Try not to do that too much.
+Returns a table of stages matching the specified filter and property.  
+  
+**NOTE:** Filtering by a non-namespace property is *very slow*!  
+Try not to do that too much.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -127,7 +127,7 @@ Parameter | Type | Description
 Stage.print_tiers() -> nil  
 ```
 
-Prints the stage progression order.
+Prints the stage progression order.  
 
 **Parameters**  
 
@@ -138,7 +138,7 @@ Prints the stage progression order.
 Stage.wrap(stage_id) -> Stage  
 ```
 
-Returns a Stage wrapper containing the provided stage ID.
+Returns a Stage wrapper containing the provided stage ID.  
 
 **Parameters**  
 Parameter | Type | Description

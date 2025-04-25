@@ -59,8 +59,8 @@ Object.Parent = {
 Object.new(identifier) -> Object  
 ```
 
-Creates a new object with the given identifier if it does not already exist,
-or returns the existing one if it does.
+Creates a new object with the given identifier if it does not already exist,  
+or returns the existing one if it does.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -74,8 +74,8 @@ Parameter | Type | Description
 Object.find(identifier, [namespace]) -> Object or nil  
 ```
 
-Searches for the specified object and returns it.
-If no namespace is provided, searches in your mod's namespace first, and "ror" second.
+Searches for the specified object and returns it.  
+If no namespace is provided, searches in your mod's namespace first, and "ror" second.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -90,10 +90,10 @@ Parameter | Type | Description
 Object.find_by_tag(tag) -> table, number  
 ```
 
-Returns a key-value pair table of all objects with the specified tag,
-and the number of objects in the table.
-
-Each key-value pair is `object_index, Object wrapper`.
+Returns a key-value pair table of all objects with the specified tag,  
+and the number of objects in the table.  
+  
+Each key-value pair is `object_index, Object wrapper`.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -107,7 +107,7 @@ Parameter | Type | Description
 Object.wrap(object) -> Object  
 ```
 
-Returns an Object wrapper containing the provided object index.
+Returns an Object wrapper containing the provided object index.  
 
 **Parameters**  
 Parameter | Type | Description

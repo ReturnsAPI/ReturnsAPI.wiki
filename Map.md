@@ -13,7 +13,7 @@
 Map.new([table]) -> Map  
 ```
 
-Returns a newly created GameMaker map.
+Returns a newly created GameMaker map.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -27,7 +27,7 @@ Parameter | Type | Description
 Map.wrap(map) -> Map  
 ```
 
-Returns a Map wrapper containing the provided map ID.
+Returns a Map wrapper containing the provided map ID.  
 
 **Parameters**  
 Parameter | Type | Description

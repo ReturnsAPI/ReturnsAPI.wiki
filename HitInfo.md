@@ -12,7 +12,7 @@
 HitInfo.wrap(hit_info) -> HitInfo  
 ```
 
-Returns a HitInfo wrapper containing the provided `hit_info` struct.
+Returns a HitInfo wrapper containing the provided `hit_info` struct.  
 
 **Parameters**  
 Parameter | Type | Description

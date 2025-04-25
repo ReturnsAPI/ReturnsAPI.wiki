@@ -13,7 +13,7 @@
 Script.bind(func) -> Script  
 ```
 
-Binds a Lua function to a GML script function and returns it.
+Binds a Lua function to a GML script function and returns it.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -27,7 +27,7 @@ Parameter | Type | Description
 Script.wrap(script) -> Script  
 ```
 
-Returns a Script wrapper containing the provided script.
+Returns a Script wrapper containing the provided script.  
 
 **Parameters**  
 Parameter | Type | Description
