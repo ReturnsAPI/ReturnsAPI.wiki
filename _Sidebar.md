@@ -1,14 +1,10 @@
 - ### [Home](https://github.com/ReturnsAPI/ReturnsAPI/wiki)
 
-    - [RValue](https://github.com/ReturnsAPI/ReturnsAPI/wiki/RValue)
-    <br>
-
     <details open>
     <summary>General (need to sort)</summary>
 
     - [Alarm](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Alarm)
     - [AttackInfo](https://github.com/ReturnsAPI/ReturnsAPI/wiki/AttackInfo)
-    - [Buffer](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Buffer)
     - [Callback](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback)
     - [Class](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Class)
     - [Color](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Color)
@@ -24,18 +20,14 @@
     - [Language](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Language)
     - [LootPool](https://github.com/ReturnsAPI/ReturnsAPI/wiki/LootPool)
     - [Math](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Math)
-    - [Net](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Net)
-    - [Packet](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Packet)
-    - [Particle](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Particle)
     - [ReadOnly](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ReadOnly)
     - [RecalculateStats](https://github.com/ReturnsAPI/ReturnsAPI/wiki/RecalculateStats)
     - [Script](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Script)
-    - [Sound](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Sound)
-    - [Sprite](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Sprite)
     - [Util](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util)
     - [Wrap](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Wrap)
 
     </details>
+
     <details open>
     <summary>Data Structures</summary>
 
@@ -45,6 +37,7 @@
     - [Struct](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Struct)
 
     </details>
+
     <details open>
     <summary>Class Arrays</summary>
 
@@ -55,6 +48,7 @@
     - [Stage](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Stage)
 
     </details>
+
     <details open>
     <summary>Instances</summary>
 
@@ -62,5 +56,30 @@
     - [Actor](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor)
     - [Player](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Player)
     - [Object](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Object)
+
+    </details>
+
+    <details open>
+    <summary>Assets</summary>
+
+    - [Sprite](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Sprite)
+    - [Sound](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Sound)
+    - [Particle](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Particle)
+
+    </details>
+
+    <details open>
+    <summary>Net</summary>
+
+    - [Net](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Net)
+    - [Packet](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Packet)
+    - [Buffer](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Buffer)
+
+    </details>
+
+    <details open>
+    <summary>Other</summary>
+
+    - [RValue](https://github.com/ReturnsAPI/ReturnsAPI/wiki/RValue)
 
     </details>
