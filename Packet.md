@@ -51,6 +51,7 @@ packet:set_serializers(serializer, deserializer) -> nil
 ```
 
 Set the serialization and deserialization functions for the packet.  
+The arguments for each are `buffer, player`.  
 
 **Parameters**  
 Parameter | Type | Description

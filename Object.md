@@ -14,6 +14,8 @@ This class provides some functionality for manipulating GameMaker objects.
   * [`Object.new`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Object#new)  
   * [`Object.find`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Object#find)  
   * [`Object.find_by_tag`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Object#find_by_tag)  
+  * [`Object.add_serializers`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Object#add_serializers)  
+  * [`Object.remove_all_serializers`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Object#remove_all_serializers)  
   * [`Object.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Object#wrap)  
 
 * [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Object#instance-methods)  
@@ -140,6 +142,40 @@ Each key-value pair is `object_index, Object wrapper`.
 Parameter | Type | Description
 | - | - | -
 `tag` | string | The tag to search by.
+
+<br><br>
+
+<a name="add_serializers"></a>
+```lua
+Object.add_serializers(object, serializer, deserializer) -> nil  
+```
+
+Adds serialization and deserialization functions for the object.  
+The arguments for each are `self, buffer`.  
+  
+**NOTE:** You must read all data you send in `serializer`,  
+as all object serializations share the same packet.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`object` | Object | The object to set for.
+`serializer` | function | The serialization function.
+`deserializer` | function | The deserialization function.
+
+<br><br>
+
+<a name="remove_all_serializers"></a>
+```lua
+Object.remove_all_serializers() -> nil  
+```
+
+Removes all registered serializers from your namespace.  
+  
+Automatically called when you hotload your mod.  
+
+**Parameters**  
+None
 
 <br><br>
 
