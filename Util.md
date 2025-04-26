@@ -5,8 +5,6 @@
   * [`Util.gm_trace`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#gm_trace)  
   * [`Util.bool`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#bool)  
   * [`Util.chance`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#chance)  
-  * [`Util.ease_in`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#ease_in)  
-  * [`Util.ease_out`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#ease_out)  
   * [`Util.table_has`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#table_has)  
   * [`Util.table_find`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#table_find)  
   * [`Util.table_remove_value`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#table_remove_value)  
@@ -131,36 +129,6 @@ Returns `true` on success, and `false` otherwise.
 Parameter | Type | Description
 | - | - | -
 `n` | number | The chance to succeed, between `0` and `1`.
-
-<br><br>
-
-<a name="ease_in"></a>
-```lua
-Util.ease_in(x, [n]) -> number  
-```
-
-Returns an ease-in value for a given value `x` between `0` and `1`.  
-
-**Parameters**  
-Parameter | Type | Description
-| - | - | -
-`x` | number | The value to ease, between `0` and `1`.
-`[n]` | number | *Optional.* The easing power. <br>`2` (quadratic) by default.
-
-<br><br>
-
-<a name="ease_out"></a>
-```lua
-Util.ease_out(x, [n]) -> number  
-```
-
-Returns an ease-out value for a given value `x` between `0` and `1`.  
-
-**Parameters**  
-Parameter | Type | Description
-| - | - | -
-`x` | number | The value to ease, between `0` and `1`.
-`[n]` | number | *Optional.* The easing power. <br>`2` (quadratic) by default.
 
 <br><br>
 

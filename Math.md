@@ -13,6 +13,8 @@ These are automatically added to `math` on `.auto()` import.
   * [`Math.dcos`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Math#dcos)  
   * [`Math.dsin`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Math#dsin)  
   * [`Math.clamp`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Math#clamp)  
+  * [`Math.easein`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Math#easein)  
+  * [`Math.easeout`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Math#easeout)  
 
 <br><br>
 
@@ -101,3 +103,33 @@ Parameter | Type | Description
 `n` | number | The number to clamp.
 `min` | number | The minimum clamp value.
 `max` | number | The maximum clamp value.
+
+<br><br>
+
+<a name="easein"></a>
+```lua
+Math.easein(x, [n]) -> number  
+```
+
+Returns an ease-in value for a given value `x` between `0` and `1`.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`x` | number | The value to ease, between `0` and `1`.
+`[n]` | number | *Optional.* The easing power. <br>`2` (quadratic) by default.
+
+<br><br>
+
+<a name="easeout"></a>
+```lua
+Math.easeout(x, [n]) -> number  
+```
+
+Returns an ease-out value for a given value `x` between `0` and `1`.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`x` | number | The value to ease, between `0` and `1`.
+`[n]` | number | *Optional.* The easing power. <br>`2` (quadratic) by default.
