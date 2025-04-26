@@ -7,6 +7,8 @@
   * [`Util.chance`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#chance)  
   * [`Util.randomf`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#randomf)  
   * [`Util.sign`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#sign)  
+  * [`Util.dcos`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#dcos)  
+  * [`Util.dsin`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#dsin)  
   * [`Util.clamp`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#clamp)  
   * [`Util.ease_in`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#ease_in)  
   * [`Util.ease_out`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#ease_out)  
@@ -163,6 +165,34 @@ Returns the sign of the value (either `1`, `-1`, or `0`).
 Parameter | Type | Description
 | - | - | -
 `n` | number | The value to get the sign of.
+
+<br><br>
+
+<a name="dcos"></a>
+```lua
+Util.dcos(angle) -> number  
+```
+
+Returns the cosine of the angle (in degrees).  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`angle` | number | The angle (in degrees).
+
+<br><br>
+
+<a name="dsin"></a>
+```lua
+Util.dsin(angle) -> number  
+```
+
+Returns the sine of the angle (in degrees).  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`angle` | number | The angle (in degrees).
 
 <br><br>
 
