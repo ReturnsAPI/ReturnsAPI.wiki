@@ -3,6 +3,7 @@
   * [`Sound.find`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Sound#find)  
   * [`Sound.find_all`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Sound#find_all)  
   * [`Sound.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Sound#wrap)  
+  * [`sound:play`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Sound#play)  
 
 <br><br>
 
@@ -68,3 +69,20 @@ Returns a Sound wrapper containing the provided sound ID.
 Parameter | Type | Description
 | - | - | -
 `sound` | number | The sound ID to wrap.
+
+<br><br>
+
+<a name="play"></a>
+```lua
+sound:play(x, y, [volume], [pitch]) -> nil  
+```
+
+Plays the sound at the specified location.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`x` | number | The x coordinate to play at.
+`y` | number | The y coordinate to play at.
+`[volume]` | number | *Optional.* The volume of the sound. <br>`1` by default.
+`[pitch]` | number | *Optional.* The pitch of the sound. <br>`1` by default.
