@@ -93,7 +93,7 @@ Parameter | Type | Description
 
 <a name="line"></a>
 ```lua
-Draw.line(x1, y1, x2, y2, [outline], [color]) -> nil  
+Draw.line(x1, y1, x2, y2, [width], [color]) -> nil  
 ```
 
 Draws a line.  
@@ -105,7 +105,7 @@ Parameter | Type | Description
 `y1` | number | The y coordinate of end 1.
 `x2` | number | The x coordinate of end 2.
 `y2` | number | The y coordinate of end 2.
-`[outline]` | bool | *Optional.* If `true`, the shape is drawn as an outline. <br>`false` by default.
+`[width]` | number | *Optional.* The width of the line. <br>`1` by default.
 `[color]` | color | *Optional.* The color of the shape. <br>Uses the current draw color by default.
 
 <br><br>

@@ -5,6 +5,8 @@
   * [`Util.gm_trace`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#gm_trace)  
   * [`Util.bool`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#bool)  
   * [`Util.chance`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#chance)  
+  * [`Util.randomf`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#randomf)  
+  * [`Util.sign`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#sign)  
   * [`Util.clamp`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#clamp)  
   * [`Util.ease_in`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#ease_in)  
   * [`Util.ease_out`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#ease_out)  
@@ -132,6 +134,35 @@ Returns `true` on success, and `false` otherwise.
 Parameter | Type | Description
 | - | - | -
 `n` | number | The chance to succeed, between `0` and `1`.
+
+<br><br>
+
+<a name="randomf"></a>
+```lua
+Util.randomf(a, b) -> number  
+```
+
+Returns a random float between `a` (inclusive) and `b` (exclusive).  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`a` | number | The lower bound (inclusive).
+`b` | number | The upper bound (exclusive).
+
+<br><br>
+
+<a name="sign"></a>
+```lua
+Util.sign(n) -> number  
+```
+
+Returns the sign of the value (either `1`, `-1`, or `0`).  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`n` | number | The value to get the sign of.
 
 <br><br>
 
