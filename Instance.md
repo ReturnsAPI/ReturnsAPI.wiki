@@ -8,7 +8,7 @@ instance passed in as `self`/`other` using `:` syntax.
 
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#static-methods)  
   * [`Instance.create`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#create)  
-  * [`Instance.exists`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#exists-static)  
+  * [`Instance.exists`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#exists)  
   * [`Instance.destroy`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#destroy-static)  
   * [`Instance.find`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#find)  
   * [`Instance.find_all`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#find_all)  
@@ -18,7 +18,6 @@ instance passed in as `self`/`other` using `:` syntax.
   * [`Instance.is`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#is)  
 
 * [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#instance-methods)  
-  * [`instance:exists`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#exists-instance)  
   * [`instance:destroy`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#destroy-instance)  
   * [`instance:get_object`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#get_object)  
   * [`instance:get_object_index`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#get_object_index)  
@@ -53,14 +52,12 @@ Parameter | Type | Description
 
 <br><br>
 
-<a name="exists-static"></a>
+<a name="exists"></a>
 ```lua
 Instance.exists(inst) -> bool  
 ```
 
 Returns `true` if the instance exists, and `false` otherwise.  
-  
-Also exists as an [instance method](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#exists-instance).  
 
 **Parameters**  
 Parameter | Type | Description
@@ -184,20 +181,6 @@ Parameter | Type | Description
 ---
 
 ## Instance Methods  
-
-<a name="exists-instance"></a>
-```lua
-instance:exists() -> bool  
-```
-
-Returns `true` if the instance exists, and `false` otherwise.  
-  
-Also exists as a [static method](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#exists-static).  
-
-**Parameters**  
-None
-
-<br><br>
 
 <a name="destroy-instance"></a>
 ```lua
