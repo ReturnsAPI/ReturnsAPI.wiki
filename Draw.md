@@ -7,6 +7,7 @@
   * [`Draw.point`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Draw#point)  
   * [`Draw.color`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Draw#color)  
   * [`Draw.alpha`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Draw#alpha)  
+  * [`Draw.circle_precision`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Draw#circle_precision)  
 
 <br><br>
 
@@ -151,3 +152,17 @@ Returns the current draw alpha, or sets a new one.
 Parameter | Type | Description
 | - | - | -
 `[alpha]` | number | *Optional.* The new draw alpha to set.
+
+<br><br>
+
+<a name="circle_precision"></a>
+```lua
+Draw.circle_precision([prec]) -> nil  
+```
+
+Sets the circle precision (number of sides) for subsequently drawn circles.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`[prec]` | number | *Optional.* The new precision. <br>Must be *divisible by 4*, between `4` and `64`. <br>`24` by default.
