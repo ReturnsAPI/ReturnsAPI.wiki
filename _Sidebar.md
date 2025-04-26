@@ -23,6 +23,7 @@
     - [ItemTier](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ItemTier)
     - [Language](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Language)
     - [LootPool](https://github.com/ReturnsAPI/ReturnsAPI/wiki/LootPool)
+    - [Math](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Math)
     - [Net](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Net)
     - [Packet](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Packet)
     - [Particle](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Particle)
