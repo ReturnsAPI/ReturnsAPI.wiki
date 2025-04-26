@@ -3,6 +3,8 @@
   * [`Sound.find`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Sound#find)  
   * [`Sound.find_all`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Sound#find_all)  
   * [`Sound.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Sound#wrap)  
+
+* [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Sound#instance-methods)  
   * [`sound:play`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Sound#play)  
 
 <br><br>
@@ -71,6 +73,10 @@ Parameter | Type | Description
 `sound` | number | The sound ID to wrap.
 
 <br><br>
+
+---
+
+## Instance Methods  
 
 <a name="play"></a>
 ```lua
