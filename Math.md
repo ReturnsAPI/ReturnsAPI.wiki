@@ -1,0 +1,103 @@
+Extensions of Lua `math` library.  
+These are automatically added to `math` on `.auto()` import.  
+  
+<br><br>
+
+---
+
+* [**Constants**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Math#constants)  
+
+* [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Math#static-methods)  
+  * [`Math.randomf`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Math#randomf)  
+  * [`Math.sign`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Math#sign)  
+  * [`Math.dcos`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Math#dcos)  
+  * [`Math.dsin`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Math#dsin)  
+  * [`Math.clamp`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Math#clamp)  
+
+<br><br>
+
+---
+
+## Constants  
+
+```lua
+Math.DEG2RAD    = 0.01745329251  
+Math.RAD2DEG    = 57.2957795131  
+```
+
+<br><br>
+
+---
+
+## Static Methods  
+
+<a name="randomf"></a>
+```lua
+Math.randomf(a, b) -> number  
+```
+
+Returns a random float between `a` (inclusive) and `b` (exclusive).  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`a` | number | The lower bound (inclusive).
+`b` | number | The upper bound (exclusive).
+
+<br><br>
+
+<a name="sign"></a>
+```lua
+Math.sign(n) -> number  
+```
+
+Returns the sign of the value (either `1`, `-1`, or `0`).  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`n` | number | The value to get the sign of.
+
+<br><br>
+
+<a name="dcos"></a>
+```lua
+Math.dcos(angle) -> number  
+```
+
+Returns the cosine of the angle (in degrees).  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`angle` | number | The angle (in degrees).
+
+<br><br>
+
+<a name="dsin"></a>
+```lua
+Math.dsin(angle) -> number  
+```
+
+Returns the sine of the angle (in degrees).  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`angle` | number | The angle (in degrees).
+
+<br><br>
+
+<a name="clamp"></a>
+```lua
+Math.clamp(n, min, max) -> number  
+```
+
+Clamps the given value between two boundaries.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`n` | number | The number to clamp.
+`min` | number | The minimum clamp value.
+`max` | number | The maximum clamp value.

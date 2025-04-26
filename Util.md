@@ -5,11 +5,6 @@
   * [`Util.gm_trace`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#gm_trace)  
   * [`Util.bool`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#bool)  
   * [`Util.chance`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#chance)  
-  * [`Util.randomf`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#randomf)  
-  * [`Util.sign`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#sign)  
-  * [`Util.dcos`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#dcos)  
-  * [`Util.dsin`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#dsin)  
-  * [`Util.clamp`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#clamp)  
   * [`Util.ease_in`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#ease_in)  
   * [`Util.ease_out`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#ease_out)  
   * [`Util.table_has`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#table_has)  
@@ -136,79 +131,6 @@ Returns `true` on success, and `false` otherwise.
 Parameter | Type | Description
 | - | - | -
 `n` | number | The chance to succeed, between `0` and `1`.
-
-<br><br>
-
-<a name="randomf"></a>
-```lua
-Util.randomf(a, b) -> number  
-```
-
-Returns a random float between `a` (inclusive) and `b` (exclusive).  
-
-**Parameters**  
-Parameter | Type | Description
-| - | - | -
-`a` | number | The lower bound (inclusive).
-`b` | number | The upper bound (exclusive).
-
-<br><br>
-
-<a name="sign"></a>
-```lua
-Util.sign(n) -> number  
-```
-
-Returns the sign of the value (either `1`, `-1`, or `0`).  
-
-**Parameters**  
-Parameter | Type | Description
-| - | - | -
-`n` | number | The value to get the sign of.
-
-<br><br>
-
-<a name="dcos"></a>
-```lua
-Util.dcos(angle) -> number  
-```
-
-Returns the cosine of the angle (in degrees).  
-
-**Parameters**  
-Parameter | Type | Description
-| - | - | -
-`angle` | number | The angle (in degrees).
-
-<br><br>
-
-<a name="dsin"></a>
-```lua
-Util.dsin(angle) -> number  
-```
-
-Returns the sine of the angle (in degrees).  
-
-**Parameters**  
-Parameter | Type | Description
-| - | - | -
-`angle` | number | The angle (in degrees).
-
-<br><br>
-
-<a name="clamp"></a>
-```lua
-Util.clamp(n, min, max) -> number  
-```
-
-Clamps the given value between two boundaries.  
-
-**Parameters**  
-Parameter | Type | Description
-| - | - | -
-`n` | number | The number to clamp.
-`min` | number | The minimum clamp value.
-`max` | number | The maximum clamp value.
 
 <br><br>
 
