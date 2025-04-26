@@ -17,4 +17,4 @@ Returns a read-only version of the provided table.
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`t` | table | The table to make read=only.
+`t` | table | The table to make read-only.
