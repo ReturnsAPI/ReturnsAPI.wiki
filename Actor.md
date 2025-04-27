@@ -228,6 +228,7 @@ actor:apply_knockback(direction, [duration], [force], [kind]) -> nil
 ```
 
 Applies knockback to the actor.  
+  
 This can be called multiple times to stack effects from different `kind`s  
 (although it seems that they must be called in numerical order).  
 
