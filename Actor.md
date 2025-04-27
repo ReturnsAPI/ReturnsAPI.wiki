@@ -7,6 +7,8 @@ Actor wrappers are "children" of [`Instance`](https://github.com/ReturnsAPI/Retu
 * [**Enums**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#enums)  
   * [`Actor.KnockbackKind`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#KnockbackKind)  
 
+* [**Properties**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#properties)  
+
 * [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#instance-methods)  
   * [`actor:is_grounded`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#is_grounded)  
   * [`actor:is_climbing`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#is_climbing)  
@@ -22,8 +24,6 @@ Actor wrappers are "children" of [`Instance`](https://github.com/ReturnsAPI/Retu
   * [`actor:buff_count`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#buff_count)  
   * [`actor:equipment_get`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#equipment_get)  
   * [`actor:apply_knockback`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#apply_knockback)  
-
-* [**Notable Variables**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#notable-variables)  
 
 <br><br>
 
@@ -41,6 +41,18 @@ Actor.KnockbackKind = {
     PULL          = 4     -- STANDARD, but in the opposite direction  
 }
 ```
+
+<br><br>
+
+---
+
+## Properties  
+
+Notable variables belonging to actors.  
+  
+Variable | Description  
+| - | -  
+`free` | `false` if the actor is grounded, and <br>`true` otherwise (in the air, climbing, etc.)  
 
 <br><br>
 
@@ -291,13 +303,3 @@ Parameter | Type | Description
 `[duration]` | number | *Optional.* The duration of knockback (in frames). <br>`20` by default.
 `[force]` | number | *Optional.* The force of knockback (in some unknown metric). <br>`3` by default.
 `[kind]` | number | *Optional.* The [kind](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#KnockbackKind) of knockback. <br>`Actor.KnockbackKind.STANDARD` (`1`) by default.
-
-<br><br>
-
----
-
-## Notable Variables  
-
-Variable | Description  
-| - | -  
-`free` | `false` if the actor is grounded, and <br>`true` otherwise (in the air, climbing, etc.)  
