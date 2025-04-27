@@ -4,6 +4,9 @@ Actor wrappers are "children" of [`Instance`](https://github.com/ReturnsAPI/Retu
 
 ---
 
+* [**Enums**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#enums)  
+  * [`Actor.KnockbackKind`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#KnockbackKind)  
+
 * [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#instance-methods)  
   * [`actor:is_grounded`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#is_grounded)  
   * [`actor:is_climbing`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#is_climbing)  
@@ -18,6 +21,24 @@ Actor wrappers are "children" of [`Instance`](https://github.com/ReturnsAPI/Retu
   * [`actor:buff_remove`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#buff_remove)  
   * [`actor:buff_count`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#buff_count)  
   * [`actor:equipment_get`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#equipment_get)  
+  * [`actor:apply_knockback`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#apply_knockback)  
+
+<br><br>
+
+---
+
+## Enums  
+
+<a name="KnockbackKind"></a>
+```lua
+Actor.KnockbackKind = {
+    NONE          = 0  
+    STANDARD      = 1  
+    FREEZE        = 2  
+    DEEPFREEZE    = 3  
+    PULL          = 4  
+}
+```
 
 <br><br>
 
@@ -30,8 +51,7 @@ Actor wrappers are "children" of [`Instance`](https://github.com/ReturnsAPI/Retu
 actor:is_grounded() -> bool  
 ```
 
-Returns `true` if the actor is on the  
-ground and is *not* climbing on a rope.  
+Returns `true` if the actor is on the ground.  
 
 **Parameters**  
 None
@@ -252,3 +272,20 @@ Always `nil` for non-player actors.
 
 **Parameters**  
 None
+
+<br><br>
+
+<a name="apply_knockback"></a>
+```lua
+actor:apply_knockback(direction, [duration], [force], [kind]) -> nil  
+```
+
+Applies knockback to the actor.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`direction` | number | The direction of knockback. <br>`-1` is left, and `1` is right. <br>Other values will stretch/compress the sprite horizontally.
+`[duration]` | number | *Optional.* The duration of knockback (in frames). <br>`20` by default.
+`[force]` | number | *Optional.* The force of knockback. <br>`3` by default.
+`[kind]` | number | *Optional.* The [kind](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#KnockbackKind) of knockback. <br>`Actor.KnockbackKind.STANDARD` (`1`) by default.
