@@ -78,7 +78,7 @@ Object.CUSTOM_START    = 800
 ## Properties  
 
 These properties only exist for custom objects.  
-
+  
 Property | Type | Description  
 | - | - | -  
 `base` | number | The object_index of the parent object.  
