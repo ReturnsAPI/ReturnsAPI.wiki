@@ -33,10 +33,10 @@ Actor wrappers are "children" of [`Instance`](https://github.com/ReturnsAPI/Retu
 ```lua
 Actor.KnockbackKind = {
     NONE          = 0  
-    STANDARD      = 1  
-    FREEZE        = 2  
-    DEEPFREEZE    = 3  
-    PULL          = 4  
+    STANDARD      = 1,    -- Applies stun; actor cannot move horizontally or act, but can jump  
+    FREEZE        = 2,    -- Frozen color shader vfx; actor cannot move horizontally, but can still jump and attack  
+    DEEPFREEZE    = 3,    -- Ice cube vfx; actor cannot move horizontally, but can still jump and attack  
+    PULL          = 4     -- STANDARD, but in the opposite direction  
 }
 ```
 
