@@ -298,6 +298,6 @@ Parameter | Type | Description
 
 ## Notable Variables  
 
-Variable |  
+Variable | Description  
 | - | -  
 `free` | `false` if the actor is grounded, and <br>`true` otherwise (in the air, climbing, etc.)  
