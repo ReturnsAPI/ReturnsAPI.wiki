@@ -6,6 +6,8 @@ instance passed in as `self`/`other` using `:` syntax.
 
 ---
 
+* [**Properties**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#properties)  
+
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#static-methods)  
   * [`Instance.create`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#create)  
   * [`Instance.exists`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#exists)  
@@ -27,6 +29,14 @@ instance passed in as `self`/`other` using `:` syntax.
   * [`instance:direction_to`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#direction_to)  
   * [`instance:has_tag`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#has_tag)  
   * [`instance:print_variables`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#print_variables)  
+
+<br><br>
+
+---
+
+## Properties  
+
+Instances possess all the builtin [GameMaker instance variables](https://manual.gamemaker.io/lts/en/GameMaker_Language/GML_Reference/Asset_Management/Instances/Instance_Variables/Instance_Variables.htm).  
 
 <br><br>
 
