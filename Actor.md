@@ -287,5 +287,5 @@ Parameter | Type | Description
 | - | - | -
 `direction` | number | The direction of knockback. <br>`-1` is left, and `1` is right. <br>Other values will stretch/compress the sprite horizontally.
 `[duration]` | number | *Optional.* The duration of knockback (in frames). <br>`20` by default.
-`[force]` | number | *Optional.* The force of knockback. <br>`3` by default.
+`[force]` | number | *Optional.* The force of knockback (in some unknown metric). <br>`3` by default.
 `[kind]` | number | *Optional.* The [kind](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#KnockbackKind) of knockback. <br>`Actor.KnockbackKind.STANDARD` (`1`) by default.
