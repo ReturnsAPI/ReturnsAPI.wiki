@@ -167,7 +167,8 @@ Parameter | Type | Description
 Util.table_remove_value(table, value) -> nil  
 ```
 
-Removes the first occurence of the specified value from the table.  
+Removes the first occurence of the specified  
+value from a numerically-indexed table.  
 
 **Parameters**  
 Parameter | Type | Description
