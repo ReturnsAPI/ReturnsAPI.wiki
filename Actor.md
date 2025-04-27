@@ -36,8 +36,8 @@ Actor wrappers are "children" of [`Instance`](https://github.com/ReturnsAPI/Retu
 Actor.KnockbackKind = {
     NONE          = 0,    -- Does nothing; do not use  
     STANDARD      = 1,    -- Applies stun; actor cannot move horizontally or act, but can jump  
-    FREEZE        = 2,    -- Frozen color shader vfx; actor cannot move horizontally, but can jump and attack  
-    DEEPFREEZE    = 3,    -- Ice cube vfx; actor cannot move horizontally, but can jump and attack  
+    FREEZE        = 2,    -- Frozen color shader vfx; actor cannot move horizontally, but can jump and attack; actor also slides with less friction  
+    DEEPFREEZE    = 3,    -- Ice cube vfx; actor cannot move horizontally, but can jump and attack; actor also slides with less friction  
     PULL          = 4     -- STANDARD, but in the opposite direction  
 }
 ```
@@ -228,6 +228,7 @@ actor:apply_knockback(direction, [duration], [force], [kind]) -> nil
 ```
 
 Applies knockback to the actor.  
+This can be called multiple times to stack effects from different `kind`s.  
 
 **Parameters**  
 Parameter | Type | Description
