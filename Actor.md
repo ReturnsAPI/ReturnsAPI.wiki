@@ -23,6 +23,8 @@ Actor wrappers are "children" of [`Instance`](https://github.com/ReturnsAPI/Retu
   * [`actor:equipment_get`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#equipment_get)  
   * [`actor:apply_knockback`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#apply_knockback)  
 
+* [**Notable Variables**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#notable-variables)  
+
 <br><br>
 
 ---
@@ -289,3 +291,13 @@ Parameter | Type | Description
 `[duration]` | number | *Optional.* The duration of knockback (in frames). <br>`20` by default.
 `[force]` | number | *Optional.* The force of knockback (in some unknown metric). <br>`3` by default.
 `[kind]` | number | *Optional.* The [kind](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#KnockbackKind) of knockback. <br>`Actor.KnockbackKind.STANDARD` (`1`) by default.
+
+<br><br>
+
+---
+
+## Notable Variables  
+
+Variable |  
+| - | -  
+`free` | `false` if the actor is grounded, and <br>`true` otherwise (in the air, climbing, etc.)  
