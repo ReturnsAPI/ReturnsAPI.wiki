@@ -144,7 +144,7 @@ Parameter | Type | Description
 `damage` | number | The damage coefficient of the attack, <br>scaled off of the `actor`'s base damage. <br>`1` is 100% damage.
 `[pierce_multiplier]` | number | *Optional.* Remaining damage is multiplied by this value per pierce. <br>If `nil` or `0`, no piercing happens.
 `[hit_sprite]` | sprite | *Optional.* The sprite to draw on collision with an actor or wall. <br>`nil` by default (no sprite).
-`[tracer]` | number | *Optional.* The bullet tracer to use. <br>[`AttackInfo.Tracer.NONE`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/AttackInfo#Tracer) by default.
+`[tracer]` | Tracer | *Optional.* The bullet tracer to use. <br>[`Tracer.NONE`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Tracer#constants) by default.
 `[can_proc]` | bool | *Optional.* If `false` the attack will not proc. <br>`true` by default.
 
 <br><br>
