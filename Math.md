@@ -12,8 +12,6 @@ These are automatically added to `math` on `.auto()` import.
   * [`Math.sign`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Math#sign)  
   * [`Math.dcos`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Math#dcos)  
   * [`Math.dsin`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Math#dsin)  
-  * [`Math.distance`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Math#distance)  
-  * [`Math.direction`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Math#direction)  
   * [`Math.clamp`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Math#clamp)  
   * [`Math.easein`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Math#easein)  
   * [`Math.easeout`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Math#easeout)  
@@ -89,40 +87,6 @@ Returns the sine of the angle (in degrees).
 Parameter | Type | Description
 | - | - | -
 `angle` | number | The angle (in degrees).
-
-<br><br>
-
-<a name="distance"></a>
-```lua
-Math.distance(x1, y1, x2, y2) -> number  
-```
-
-Returns the distance between two points.  
-
-**Parameters**  
-Parameter | Type | Description
-| - | - | -
-`x1` | number | The x coordinate of point 1.
-`y1` | number | The y coordinate of point 1.
-`x2` | number | The x coordinate of point 2.
-`y2` | number | The y coordinate of point 2.
-
-<br><br>
-
-<a name="direction"></a>
-```lua
-Math.direction(x1, y1, x2, y2) -> number  
-```
-
-Returns the angle (in degrees) to face point 2 from point 1.  
-
-**Parameters**  
-Parameter | Type | Description
-| - | - | -
-`x1` | number | The x coordinate of point 1.
-`y1` | number | The y coordinate of point 1.
-`x2` | number | The x coordinate of point 2.
-`y2` | number | The y coordinate of point 2.
 
 <br><br>
 

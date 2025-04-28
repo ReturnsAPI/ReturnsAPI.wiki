@@ -25,6 +25,8 @@ instance passed in as `self`/`other` using `:` syntax.
   * [`instance:get_object_index`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#get_object_index)  
   * [`instance:is_colliding`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#is_colliding)  
   * [`instance:get_collisions`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#get_collisions)  
+  * [`instance:distance_to`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#distance_to)  
+  * [`instance:direction_to`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#direction_to)  
   * [`instance:has_tag`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#has_tag)  
   * [`instance:print_variables`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#print_variables)  
 
@@ -265,6 +267,38 @@ Parameter | Type | Description
 `object` | Object | The object to check.
 `[x]` | number | *Optional.* The x position to check at. <br>Uses this instance's current position by default.
 `[y]` | number | *Optional.* The y position to check at. <br>Uses this instance's current position by default.
+
+<br><br>
+
+<a name="distance_to"></a>
+```lua
+instance:distance_to(x, y) -> number or nil  
+```
+
+Returns the distance between this instance's position and a point.  
+Returns `nil` if this instance does not exist.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`x` | number | The target x position.
+`y` | number | The target y position.
+
+<br><br>
+
+<a name="direction_to"></a>
+```lua
+instance:direction_to(x, y) -> number or nil  
+```
+
+Returns the angle to face a point from this instance's position.  
+Returns `nil` if this instance does not exist.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`x` | number | The target x position.
+`y` | number | The target y position.
 
 <br><br>
 
