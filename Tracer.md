@@ -48,10 +48,12 @@ Tracer.PLAYER_DRONE            = 27
 
 <a name="set_func"></a>
 ```lua
-tracer:set_func() -> nil  
+tracer:set_func(func) -> nil  
 ```
 
-Sets the function that gets called whenever the tracer spawns  
+Sets the function that gets called whenever the tracer spawns.  
 
 **Parameters**  
-None
+Parameter | Type | Description
+| - | - | -
+`func` | function | The function to set.
