@@ -23,7 +23,6 @@ Actor wrappers are "children" of [`Instance`](https://github.com/ReturnsAPI/Retu
   * [`actor:buff_apply`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#buff_apply)  
   * [`actor:buff_remove`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#buff_remove)  
   * [`actor:buff_count`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#buff_count)  
-  * [`actor:queue_dirty`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#queue_dirty)  
   * [`actor:equipment_get`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#equipment_get)  
 
 <br><br>
@@ -332,19 +331,6 @@ Returns the number of stacks of the specified buff the actor has.
 Parameter | Type | Description
 | - | - | -
 `buff` | Buff | The buff to check.
-
-<br><br>
-
-<a name="queue_dirty"></a>
-```lua
-actor:queue_dirty() -> nil  
-```
-
-Queues the actor's stats to be recalculated next frame.  
-Prevents running recalculate_stats more than once per frame, so it's preferable over calling recalculate_stats directly.  
-
-**Parameters**  
-None
 
 <br><br>
 
