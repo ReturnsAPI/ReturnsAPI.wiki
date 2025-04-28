@@ -2,7 +2,7 @@
   * [`DamageCalculate.add`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/DamageCalculate#add)  
   * [`DamageCalculate.remove_all`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/DamageCalculate#remove_all)  
 
-* [**`api`**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/DamageCalculate#`api`)  
+* [**`api`**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/DamageCalculate#api)  
 
 <br><br>
 
