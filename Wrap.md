@@ -1,5 +1,6 @@
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Wrap#static-methods)  
   * [`Wrap.unwrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Wrap#unwrap)  
+  * [`Wrap.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Wrap#wrap)  
 
 <br><br>
 
@@ -19,3 +20,17 @@ or `value` if it is not a wrapper.
 Parameter | Type | Description
 | - | - | -
 `value` |  | The value to unwrap (if applicable).
+
+<br><br>
+
+<a name="wrap"></a>
+```lua
+Wrap.wrap(value) -> any  
+```
+
+Wraps the value with the appropriate RAPI wrapper (if applicable).  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`value` |  | The value to wrap.

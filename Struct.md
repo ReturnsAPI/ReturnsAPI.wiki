@@ -8,8 +8,6 @@ Struct wrappers can be get/set to using dot syntax (e.g., `struct.my_key = 123`)
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Struct#static-methods)  
   * [`Struct.new`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Struct#new)  
   * [`Struct.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Struct#wrap)  
-  * [`Struct.wrap_yyobjectbase`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Struct#wrap_yyobjectbase)  
-  * [`Struct.is`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Struct#is)  
 
 * [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Struct#instance-methods)  
   * [`struct:get_keys`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Struct#get_keys)  
@@ -47,35 +45,7 @@ Returns a Struct wrapper containing the provided struct.
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`struct` | RValue or Struct wrapper | The struct to wrap.
-
-<br><br>
-
-<a name="wrap_yyobjectbase"></a>
-```lua
-Struct.wrap_yyobjectbase(struct_yy) -> Struct  
-```
-
-Returns a Struct wrapper containing the provided struct.  
-
-**Parameters**  
-Parameter | Type | Description
-| - | - | -
-`struct_yy` |  | `struct YYObjectBase*` pointing to a struct.
-
-<br><br>
-
-<a name="is"></a>
-```lua
-Struct.is(value) -> bool  
-```
-
-Returns `true` if `value` is a struct, and `false` otherwise.  
-
-**Parameters**  
-Parameter | Type | Description
-| - | - | -
-`value` | RValue or Array wrapper | The value to check.
+`struct` | `sol.YYObjectBase*` or Struct wrapper | The struct to wrap.
 
 <br><br>
 
