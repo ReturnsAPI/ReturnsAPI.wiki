@@ -69,9 +69,7 @@ Method | Arguments | Description
 `maxhp_to_maxshield( value )` | `value` (number) <br>* The value to convert. | Converts % of `maxhp` to `maxshield`.  
 `armor_add( value )` | `value` (number) <br>* The value to add. |  
 `armor_mult( value )` | `value` (number) <br>* The value to multiply by. |  
-`_add( value )` | `value` (number) <br>* The value to add. |  
 `cooldown_mult( value )` | `value` (number) <br>* The value to multiply by. |  
-`_add( value )` | `value` (number) <br>* The value to add. |  
 `equipment_cooldown_mult( value )` | `value` (number) <br>* The value to multiply by. |  
 `knockback_cap_add( value )` | `value` (number) <br>* The value to add. |  
 `knockback_cap_mult( value )` | `value` (number) <br>* The value to multiply by. |  
