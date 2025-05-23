@@ -10,6 +10,12 @@ local v2 = Vector(1, 1)     -- <1, 1>
 -- Clone
 local v3 = Vector(v2)       -- <1, 1>
 
+-- x and y
+print(v2.x, v2.y)           -- 1, 1
+v2.x = 4
+v2.y = 6
+print(v2)                   -- <4, 6>
+
 -- Length and direction
 -- Setting these modifies the vector directly
 print(v3.length)            -- 1.4142135623731
