@@ -74,4 +74,4 @@ Returns a Script wrapper containing the provided script.
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`script` | RValue or Script wrapper | The script to wrap.
+`script` | `sol.CScriptRef*` or Script wrapper | The script to wrap.

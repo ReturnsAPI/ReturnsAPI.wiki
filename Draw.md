@@ -1,7 +1,3 @@
-* [**Enums**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Draw#enums)  
-  * [`Draw.Mode`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Draw#Mode)  
-  * [`Draw.ModeExt`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Draw#ModeExt)  
-
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Draw#static-methods)  
   * [`Draw.rectangle`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Draw#rectangle)  
   * [`Draw.circle`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Draw#circle)  
@@ -11,42 +7,7 @@
   * [`Draw.point`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Draw#point)  
   * [`Draw.color`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Draw#color)  
   * [`Draw.alpha`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Draw#alpha)  
-  * [`Draw.mode`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Draw#mode)  
-  * [`Draw.mode_ext`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Draw#mode_ext)  
   * [`Draw.circle_precision`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Draw#circle_precision)  
-
-<br><br>
-
----
-
-## Enums  
-
-<a name="Mode"></a>
-```lua
-Draw.Mode = {
-    NORMAL      = 0  
-    ADDITIVE    = 1  
-    MAX         = 2  
-    SUBTRACT    = 3  
-}
-```
-
-<a name="ModeExt"></a>
-```lua
-Draw.ModeExt = {
-    ZERO                       = 1  
-    ONE                        = 2  
-    SOURCE_COLOR               = 3  
-    SOURCE_COLOR_INV           = 4  
-    SOURCE_ALPHA               = 5  
-    SOURCE_ALPHA_INV           = 6  
-    DEST_COLOR                 = 9  
-    DEST_COLOR_INV             = 10  
-    DEST_ALPHA                 = 7  
-    DEST_ALPHA_INV             = 8  
-    SOURCE_ALPHA_SATURATION    = 11  
-}
-```
 
 <br><br>
 
@@ -191,35 +152,6 @@ Returns the current draw alpha, or sets a new one.
 Parameter | Type | Description
 | - | - | -
 `[alpha]` | number | *Optional.* The new draw alpha to set.
-
-<br><br>
-
-<a name="mode"></a>
-```lua
-Draw.mode([mode]) -> number or nil  
-```
-
-Returns the current draw mode, or sets a new one.  
-
-**Parameters**  
-Parameter | Type | Description
-| - | - | -
-`[mode]` | number | *Optional.* The [draw mode](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Draw#Mode) to use.
-
-<br><br>
-
-<a name="mode_ext"></a>
-```lua
-Draw.mode_ext([src_mode], [dst_mode]) -> number, number or nil  
-```
-
-Returns the current extended draw mode, or sets a new one.  
-
-**Parameters**  
-Parameter | Type | Description
-| - | - | -
-`[src_mode]` | number | *Optional.* The [extended draw mode](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Draw#ModeExt) to use for the source (what's being drawn).
-`[dst_mode]` | number | *Optional.* The [extended draw mode](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Draw#ModeExt) to use for the destination (the background pixels).
 
 <br><br>
 
