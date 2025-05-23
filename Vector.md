@@ -11,6 +11,7 @@ local v2 = Vector(1, 1)     -- <1, 1>
 local v3 = Vector(v2)       -- <1, 1>
 
 -- Length and direction
+-- Setting these modifies the vector directly
 print(v3.length)            -- 1
 print(v3.direction)         -- -45
 v3.length = 1               -- <0.70710678118655, 0.70710678118655>
