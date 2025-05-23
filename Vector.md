@@ -4,7 +4,7 @@ This is a simple implementation for 2D vectors.
 -- Some operations may not be exact due to floating-point errors.
 
 -- New
-local v1 = Vector()         -- <0, 0>
+local v1 = Vector()         -- Error; use Vector.ZERO for <0, 0>
 local v2 = Vector(1, 1)     -- <1, 1>
 
 -- Clone
@@ -37,6 +37,15 @@ print(v4 / 2)               -- <0.5, 1>
 
 -- Negation
 print(-v4)                  -- <-1, -2>
+
+-- Constants
+print(Vector.ZERO)          -- <0, 0>
+print(Vector.ONE)           -- <1, 1>
+print(Vector.LEFT)          -- <-1, 0>
+print(Vector.RIGHT)         -- <1, 0>
+print(Vector.UP)            -- <0, -1>
+print(Vector.DOWN)          -- <0, 1>
+print(Vector.HUGE)          -- <inf, inf>
 ```  
   
 <br><br>
