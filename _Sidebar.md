@@ -24,6 +24,7 @@
     - [RecalculateStats](https://github.com/ReturnsAPI/ReturnsAPI/wiki/RecalculateStats)
     - [Script](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Script)
     - [Util](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util)
+    - [Vector](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Vector)
     - [Wrap](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Wrap)
 
     </details>
