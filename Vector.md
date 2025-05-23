@@ -1,7 +1,4 @@
 This is a simple implementation for 2D vectors.  
-  
-```lua  
-This is a simple implementation for 2D vectors.
 
 ```lua
 -- Some operations may not be exact due to floating-point errors.
