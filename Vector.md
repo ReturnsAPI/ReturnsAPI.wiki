@@ -18,8 +18,8 @@ v3.length = 1               -- <0.70710678118655, 0.70710678118655>
 v3.direction = 180          -- <-1, 0>
 
 -- Operations
-local v4 = Vector(1, 2)
-local v5 = Vector(3, 4)
+local v4 = Vector(1, 2)     -- <1, 2>
+local v5 = Vector(3, 4)     -- <3, 4>
 print(v4 == v5)             -- false
 print(v4 + v5)              -- <4, 6>
 print(v4 - v5)              -- <-2, -2>
