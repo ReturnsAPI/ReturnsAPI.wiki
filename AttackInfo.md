@@ -152,7 +152,7 @@ Parameter | Type | Description
 attackInfo:set_flag(flag, state) -> nil  
 ```
 
-Returns `true` if the attack flag is active, and `false` otherwise.  
+Sets the state of the specified attack flag(s).  
 
 **Parameters**  
 Parameter | Type | Description
