@@ -143,7 +143,7 @@ Returns `true` if the attack flag is active, and `false` otherwise.
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`flag` | number | The {flag | AttackInfo#Flag} to check.
+`flag` | number | The [flag](https://github.com/ReturnsAPI/ReturnsAPI/wiki/AttackInfo#Flag) to check.
 
 <br><br>
 
@@ -157,5 +157,5 @@ Returns `true` if the attack flag is active, and `false` otherwise.
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`flag` | number or table | A {flag | AttackInfo#Flag} or table of flags to modify.
+`flag` | number or table | A [flag](https://github.com/ReturnsAPI/ReturnsAPI/wiki/AttackInfo#Flag) or table of flags to modify.
 `state` | bool | `true` - Enable flag(s) <br>`false` - Disable flag(s)
