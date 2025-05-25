@@ -4,6 +4,7 @@
     <summary>General (need to sort)</summary>
 
     - [Alarm](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Alarm)
+    - [AttackFlag](https://github.com/ReturnsAPI/ReturnsAPI/wiki/AttackFlag)
     - [AttackInfo](https://github.com/ReturnsAPI/ReturnsAPI/wiki/AttackInfo)
     - [Callback](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback)
     - [Class](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Class)
