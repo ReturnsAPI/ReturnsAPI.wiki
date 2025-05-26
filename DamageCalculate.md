@@ -16,6 +16,7 @@ DamageCalculate.add(fn, [priority]) -> nil
 ```
 
 Registers a function for modifying damage calculation.  
+The function runs for both host and client.  
   
 **Priority Convention**  
 To allow for a decent amount of space between priorities,  
