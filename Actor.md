@@ -229,7 +229,7 @@ Parameter | Type | Description
 actor:apply_knockback(direction, [duration], [force], [kind]) -> nil  
 ```
 
-Applies knockback to the actor.  
+Applies knockback (stun) to the actor.  
   
 This can only be called from host, but automatically syncs.  
 Can be called multiple times to stack effects from different `kind`s  

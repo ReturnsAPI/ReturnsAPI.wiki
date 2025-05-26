@@ -6,6 +6,7 @@
   * [`attackInfo:get_damage_nocrit`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/AttackInfo#get_damage_nocrit)  
   * [`attackInfo:set_damage`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/AttackInfo#set_damage)  
   * [`attackInfo:set_critical`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/AttackInfo#set_critical)  
+  * [`attackInfo:set_knockback`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/AttackInfo#set_knockback)  
   * [`attackInfo:get_flag`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/AttackInfo#get_flag)  
   * [`attackInfo:set_flag`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/AttackInfo#set_flag)  
 
@@ -85,6 +86,23 @@ Sets whether or not this attack is a critical hit.
 Parameter | Type | Description
 | - | - | -
 `bool` | bool | `true` - Crit <br>`false` - Non-crit
+
+<br><br>
+
+<a name="set_knockback"></a>
+```lua
+attackInfo:set_knockback(direction, [duration], [force], [kind]) -> nil  
+```
+
+Sets the knockback (stun) that is applied to hit actors.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`direction` | number | The direction of knockback. <br>`-1` is left, and `1` is right. <br>Other values will stretch/compress the sprite horizontally.
+`[duration]` | number | *Optional.* The duration of knockback (in frames). <br>`20` by default.
+`[force]` | number | *Optional.* The force of knockback (in some unknown metric). <br>`3` by default.
+`[kind]` | number | *Optional.* The [kind](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#KnockbackKind) of knockback. <br>`Actor.KnockbackKind.STANDARD` (`1`) by default.
 
 <br><br>
 
