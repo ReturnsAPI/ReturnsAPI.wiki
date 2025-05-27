@@ -25,8 +25,8 @@ These are automatically added to `math` on `.auto()` import.
 ## Constants  
 
 ```lua
-Math.DEG2RAD    = math.pi  
-Math.RAD2DEG    = 180  
+Math.DEG2RAD    = 0.01745329251  
+Math.RAD2DEG    = 57.2957795131  
 ```
 
 <br><br>

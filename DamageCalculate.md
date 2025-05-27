@@ -16,7 +16,6 @@ DamageCalculate.add(fn, [priority]) -> nil
 ```
 
 Registers a function for modifying damage calculation.  
-The function runs for both host and client.  
   
 **Priority Convention**  
 To allow for a decent amount of space between priorities,  
@@ -53,7 +52,7 @@ None
 These can all be get/set to.  
 Property | Type | Description  
 | - | - | -  
-`hit_info` | Struct | The `hit_info` struct. <br>May not exist. <br>Does not exist for clients.  
+`hit_info` | Struct | The `hit_info` struct. <br>May not exist.  
 `true_hit` | Actor(?) | The actual instance hit. <br>May be different from `hit` (i.e., a worm segment).  
 `hit` | Actor | The actor that was hit.  
 `damage` | number | The damage of the attack.  

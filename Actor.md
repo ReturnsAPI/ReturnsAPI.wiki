@@ -23,7 +23,7 @@ Actor wrappers are "children" of [`Instance`](https://github.com/ReturnsAPI/Retu
   * [`actor:buff_apply`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#buff_apply)  
   * [`actor:buff_remove`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#buff_remove)  
   * [`actor:buff_count`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#buff_count)  
-  * [`actor:queue_recalculate_stats`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#queue_recalculate_stats)  
+  * [`actor:queue_dirty`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#queue_dirty)  
   * [`actor:equipment_get`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#equipment_get)  
 
 <br><br>
@@ -50,7 +50,6 @@ Actor.KnockbackKind = {
 ## Properties  
 
 Notable variables belonging to actors.  
-TODO populate with more  
   
 Variable | Type | Description  
 | --------------------- | ------------- | -----------  
@@ -229,10 +228,9 @@ Parameter | Type | Description
 actor:apply_knockback(direction, [duration], [force], [kind]) -> nil  
 ```
 
-Applies knockback (stun) to the actor.  
+Applies knockback to the actor.  
   
-This can only be called from host, but automatically syncs.  
-Can be called multiple times to stack effects from different `kind`s  
+This can be called multiple times to stack effects from different `kind`s  
 (although it seems that they must be called in numerical order).  
 
 **Parameters**  
@@ -337,13 +335,13 @@ Parameter | Type | Description
 
 <br><br>
 
-<a name="queue_recalculate_stats"></a>
+<a name="queue_dirty"></a>
 ```lua
-actor:queue_recalculate_stats() -> nil  
+actor:queue_dirty() -> nil  
 ```
 
 Queues the actor's stats to be recalculated next frame.  
-Prevents running `recalculate_stats` more than once per frame, so it's preferable over calling `recalculate_stats` directly.  
+Prevents running recalculate_stats more than once per frame, so it's preferable over calling recalculate_stats directly.  
 
 **Parameters**  
 None

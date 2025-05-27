@@ -142,20 +142,11 @@ Parameter | Type | Description
 <a name="create_color"></a>
 ```lua
 particle:create_color(x, y, [color], [count], [system]) -> nil  
-particle:create_colour(x, y, [color], [count], [system]) -> nil  
 ```
 
 Spawns colored particles at the specified location.  
 
 **Parameters**  
-Parameter | Type | Description
-| - | - | -
-`x` | number | The x coordinate to spawn at.
-`y` | number | The y coordinate to spawn at.
-`[color]` | color | *Optional.* The color to blend. <br>`Color.WHITE` by default.
-`[count]` | number | *Optional.* The number of particles to spawn. <br>`1` by default.
-`[system]` | number | *Optional.* The [particle system](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Particle#System) to use. <br>`Particle.System.ABOVE` by default.
-
 Parameter | Type | Description
 | - | - | -
 `x` | number | The x coordinate to spawn at.

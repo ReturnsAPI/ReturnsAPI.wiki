@@ -360,7 +360,7 @@ Parameter | Type | Description
 
 <a name="jit_off"></a>
 ```lua
-Util.jit_off(fn) -> function or table  
+Util.jit_off(fn) -> strings  
 ```
 
 Returns back the function (or table of functions) with JIT compilation disabled.  
