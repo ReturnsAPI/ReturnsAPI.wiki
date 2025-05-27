@@ -17,7 +17,6 @@ instance passed in as `self`/`other` using `:` syntax.
   * [`Instance.count`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#count)  
   * [`Instance.get_data`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#get_data)  
   * [`Instance.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#wrap)  
-  * [`Instance.is`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#is)  
 
 * [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#instance-methods)  
   * [`instance:destroy`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#destroy-instance)  
@@ -172,20 +171,6 @@ Parameter | Type | Description
 
 <br><br>
 
-<a name="is"></a>
-```lua
-Instance.is(value) -> bool  
-```
-
-Returns `true` if `value` is an instance, and `false` otherwise.  
-
-**Parameters**  
-Parameter | Type | Description
-| - | - | -
-`value` | RValue or Instance wrapper | The value to check.
-
-<br><br>
-
 ---
 
 ## Instance Methods  
@@ -209,7 +194,7 @@ None
 instance:get_object() -> Object  
 ```
 
-Returns the object that the instance is a type of.  
+Returns the object that the instance is a type of, accounting for custom objects.  
 
 **Parameters**  
 None

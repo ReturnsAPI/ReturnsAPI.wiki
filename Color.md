@@ -1,3 +1,9 @@
+Alias: `Colour`  
+  
+<br><br>
+
+---
+
 * [**Constants**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Color#constants)  
 
 * [**Enums**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Color#enums)  

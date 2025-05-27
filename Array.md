@@ -7,8 +7,6 @@ This class allows for manipulation of GameMaker arrays.
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Array#static-methods)  
   * [`Array.new`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Array#new)  
   * [`Array.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Array#wrap)  
-  * [`Array.wrap_i64`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Array#wrap_i64)  
-  * [`Array.is`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Array#is)  
 
 * [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Array#instance-methods)  
   * [`array:get`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Array#get)  
@@ -62,35 +60,7 @@ Returns an Array wrapper containing the provided array.
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`array` | RValue or Array wrapper | The array to wrap.
-
-<br><br>
-
-<a name="wrap_i64"></a>
-```lua
-Array.wrap_i64(array_i64) -> Array  
-```
-
-Returns an Array wrapper containing the provided array.  
-
-**Parameters**  
-Parameter | Type | Description
-| - | - | -
-`array_i64` | number | `i64` reference to an array.
-
-<br><br>
-
-<a name="is"></a>
-```lua
-Array.is(value) -> bool  
-```
-
-Returns `true` if `value` is an array, and `false` otherwise.  
-
-**Parameters**  
-Parameter | Type | Description
-| - | - | -
-`value` | RValue or Array wrapper | The value to check.
+`array` | `sol.RefDynamicArrayOfRValue*` or Array wrapper | The array to wrap.
 
 <br><br>
 
@@ -100,16 +70,18 @@ Parameter | Type | Description
 
 <a name="get"></a>
 ```lua
-array:get(index) -> any  
+array:get(index, [size]) -> any  
 ```
 
-Returns the value at the specified index, starting at `0`.  
+Returns the value at the specified index (starting at `0`),  
+or `nil` if out-of-bounds.  
 You can also use Lua syntax (e.g., `array[4]`), which starts at `1`.  
 
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
 `index` | number | The index to get from.
+`[size]` | number | *Optional.* The size of the array, if it already known (this skips a `:size` call).
 
 <br><br>
 

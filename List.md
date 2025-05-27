@@ -94,7 +94,8 @@ None
 list:get(index) -> any  
 ```
 
-Returns the value at the specified index, starting at `0`.  
+Returns the value at the specified index (starting at `0`),  
+or `nil` if out-of-bounds.  
 You can also use Lua syntax (e.g., `list[4]`), which starts at `1`.  
 
 **Parameters**  
