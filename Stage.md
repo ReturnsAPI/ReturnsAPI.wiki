@@ -8,6 +8,8 @@
   * [`Stage.find`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Stage#find)  
   * [`Stage.find_all`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Stage#find_all)  
   * [`Stage.print_tiers`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Stage#print_tiers)  
+  * [`Stage.add_room`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Stage#add_room)  
+  * [`Stage.remove_all_rooms`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Stage#remove_all_rooms)  
   * [`Stage.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Stage#wrap)  
 
 * [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Stage#instance-methods)  
@@ -64,7 +66,7 @@ Property | Type | Description
 `allow_mountain_shrine_spawn` | |  
 `classic_variant_count` | |  
 `is_new_stage` | bool |  
-`room_list` | |  
+`room_list` | number | The ID of a list containing the rooms (variants) of the stage.  
 `music_id` | number | The ID of the sound to play as background music.  
 `teleporter_index` | |  
 `populate_biome_properties` | |  
@@ -131,6 +133,35 @@ Stage.print_tiers() -> nil
 ```
 
 Prints the stage progression order.  
+
+**Parameters**  
+None
+
+<br><br>
+
+<a name="add_room"></a>
+```lua
+Stage.add_room(...) -> nil  
+```
+
+Adds a new room(s) to the stage, and adds it as  
+a variant to the environment log (if applicable).  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`...` |  | A variable number of paths.
+
+<br><br>
+
+<a name="remove_all_rooms"></a>
+```lua
+Stage.remove_all_rooms() -> nil  
+```
+
+Removes all rooms added from your mod.  
+  
+Automatically called when you hotload your mod.  
 
 **Parameters**  
 None
