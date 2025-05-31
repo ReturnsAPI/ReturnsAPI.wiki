@@ -144,7 +144,7 @@ None
 Stage.add_room(...) -> nil  
 ```
 
-Adds a new room(s) to the stage, and adds it as  
+Adds a new room(s) (variant(s)) to the stage, and adds it as  
 a variant to the environment log (if applicable).  
 
 **Parameters**  
@@ -159,7 +159,7 @@ Parameter | Type | Description
 Stage.remove_all_rooms() -> nil  
 ```
 
-Removes all rooms added from your mod.  
+Removes all rooms (variants) added from your mod.  
   
 Automatically called when you hotload your mod.  
 
