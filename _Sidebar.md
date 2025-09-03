@@ -78,10 +78,3 @@
     - [Buffer](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Buffer)
 
     </details>
-
-    <details open>
-    <summary>Other</summary>
-
-    - [RValue](https://github.com/ReturnsAPI/ReturnsAPI/wiki/RValue)
-
-    </details>
