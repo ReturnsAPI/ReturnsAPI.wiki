@@ -92,7 +92,7 @@ Returns the string name of the callback type with the given ID.
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`num_id` | number | The numerical ID of the callback type.
+`num_id` | number | The numerical ID of the callback type (`0` to `42`).
 
 <br><br>
 
@@ -144,7 +144,7 @@ Callback | Parameters
 `ON_DAMAGE_BLOCKED` |  
 `ON_ENEMY_INIT` |  
 `ON_ELITE_INIT` |  
-`ON_DEATH` |  
+`ON_DEATH` | `actor` (Actor) - The actor that died <br>`out_of_bounds` (bool) - `true` if the actor died by falling out of bounds  
 `ON_PLAYER_INIT` |  
 `ON_PLAYER_STEP` |  
 `PRE_PLAYER_HUD_DRAW` |  

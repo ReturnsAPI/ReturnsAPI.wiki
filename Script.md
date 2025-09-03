@@ -39,7 +39,7 @@ self_struct.skill_start_cooldown()
 Property | Type | Description  
 | - | - | -  
 `cscriptref` | | *Read-only.* Alias for `value`.  
-`yy_object_base` | | *Read-only.* A `struct YYObjectBase *` of type `3`.  
+`yy_object_base` | | *Read-only.* A `struct YYObjectBase*` of type `3`.  
 `name` | string | *Read-only.* The script name.  
 `self` | Struct or Instance | The struct/instance binded as `self`; used when calling.  
 `other` | Struct or Instance | The struct/instance binded as `other`; used when calling.  

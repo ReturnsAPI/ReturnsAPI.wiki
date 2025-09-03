@@ -1,13 +1,5 @@
 * [**Constants**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/AttackFlag#constants)  
 
-* [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/AttackFlag#static-methods)  
-  * [`AttackFlag.new`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/AttackFlag#new)  
-  * [`AttackFlag.find`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/AttackFlag#find)  
-  * [`AttackFlag.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/AttackFlag#wrap)  
-
-* [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/AttackFlag#instance-methods)  
-  * [`attackFlag:set_func`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/AttackFlag#set_func)  
-
 <br><br>
 
 ---
@@ -48,72 +40,3 @@ AttackFlag.INFLICT_ARTI_FLAME_DOT      = 27
 AttackFlag.SAWMERANG                   = 28  
 AttackFlag.FORCE_PROC                  = 29  
 ```
-
-<br><br>
-
----
-
-## Static Methods  
-
-<a name="new"></a>
-```lua
-AttackFlag.new(identifier) -> AttackFlag  
-```
-
-Creates a new attack flag with the given identifier if it does not already exist,  
-or returns the existing one if it does.  
-
-**Parameters**  
-Parameter | Type | Description
-| - | - | -
-`identifier` | string | The identifier for the attack flag.
-
-<br><br>
-
-<a name="find"></a>
-```lua
-AttackFlag.find(identifier, [namespace]) -> AttackFlag or nil  
-```
-
-Searches for the specified attack flag and returns it.  
-If no namespace is provided, searches in your mod's namespace.  
-
-**Parameters**  
-Parameter | Type | Description
-| - | - | -
-`identifier` | string | The identifier to search for.
-`[namespace]` | string | *Optional.* The namespace to search in.
-
-<br><br>
-
-<a name="wrap"></a>
-```lua
-AttackFlag.wrap(flag) -> AttackFlag  
-```
-
-Returns an AttackFlag wrapper containing the provided attack flag.  
-
-**Parameters**  
-Parameter | Type | Description
-| - | - | -
-`flag` | number | The attack flag to wrap.
-
-<br><br>
-
----
-
-## Instance Methods  
-
-<a name="set_func"></a>
-```lua
-attackFlag:set_func(func) -> nil  
-```
-
-Sets the function that gets called whenever the attack flag is used.  
-  
-The function is only called for the host.  
-
-**Parameters**  
-Parameter | Type | Description
-| - | - | -
-`func` | function | The function to set. <br>The parameters for it are `hit_info`.

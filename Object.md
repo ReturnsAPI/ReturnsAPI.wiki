@@ -68,7 +68,7 @@ Object.Parent = {
 ```
 
 ```lua
-Object.CUSTOM_START    = 800  
+Object.CUSTOM_START    = 900  
 ```
 
 <br><br>
@@ -205,7 +205,7 @@ Parameter | Type | Description
 
 <a name="create"></a>
 ```lua
-object:create(x, y) -> Instance  
+object:create([x], [y]) -> Instance  
 ```
 
 Creates and returns an instance of the specified object.  
@@ -215,8 +215,8 @@ Also exists as a [method of Instance](https://github.com/ReturnsAPI/ReturnsAPI/w
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`x` | number | The x spawn coordinate. <br>`0` by default.
-`y` | number | The y spawn coordinate. <br>`0` by default.
+`[x]` | number | *Optional.* The x spawn coordinate. <br>`0` by default.
+`[y]` | number | *Optional.* The y spawn coordinate. <br>`0` by default.
 
 <br><br>
 

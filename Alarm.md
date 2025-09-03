@@ -1,3 +1,10 @@
+Custom alarm system separate from GameMaker's alarms.  
+These alarms will automatically pause if the game is paused while in a run.  
+  
+<br><br>
+
+---
+
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Alarm#static-methods)  
   * [`Alarm.new`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Alarm#new)  
 

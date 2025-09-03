@@ -319,7 +319,7 @@ Removes stacks of the specified buff from the actor.
 Parameter | Type | Description
 | - | - | -
 `buff` | Buff | The buff to remove.
-`[count]` | number | *Optional.* The amount of stacks to remove. <br>`1` by default.
+`[count]` | number | *Optional.* The amount of stacks to remove. <br>Removes all stacks by default.
 
 <br><br>
 

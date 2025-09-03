@@ -27,7 +27,7 @@ or returns the existing one if it does.
 Parameter | Type | Description
 | - | - | -
 `identifier` | string | The identifier for the sprite.
-`path` | string | The file path to the sprite. <br>`~` expands to your mod folder (without a trailing slash).
+`path` | string | The file path to the sprite. <br>`~` expands to your mod folder.
 `[image_number]` | number | *Optional.* The number of subimages. <br>`1` by default.
 `[x_origin]` | number | *Optional.* The x coordinate of the origin (offset). <br>`0` by default.
 `[y_origin]` | number | *Optional.* The y coordinate of the origin (offset). <br>`0` by default.

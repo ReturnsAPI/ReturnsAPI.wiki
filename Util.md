@@ -19,7 +19,6 @@
   * [`Util.benchmark`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#benchmark)  
   * [`Util.pad_string_left`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#pad_string_left)  
   * [`Util.pad_string_right`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#pad_string_right)  
-  * [`Util.jit_off`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#jit_off)  
 
 <br><br>
 
@@ -149,10 +148,14 @@ Parameter | Type | Description
 
 <a name="table_find"></a>
 ```lua
-Util.table_find(table, value) -> string  
+Util.table_find(table, value) -> string or nil  
 ```
 
-Returns the key of the value to search for.  
+Returns the key of the value to search for,  
+or `nil` if it does not exist.  
+  
+If multiple of the specified value exists,  
+the first key found will be returned.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -233,7 +236,7 @@ Util.table_insert(dest, src) -> nil
 ```
 
 Inserts a table of values (`src`) to `dest`.  
-Both should be numerically-indexed tables.  
+Both should be *numerically-indexed* tables.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -293,7 +296,7 @@ Util.mixed_hyperbolic(stack_count, chance, [base_chance]) -> number
 ```
 
 Returns the % chance (between `0` and `1`) of the stack count using a variant of hyperbolic scaling.  
-The first stack will always equal the stack %, and not slightly under (as is with the normal hyperbolic formula used).  
+The first stack will always equal the stack %, and not slightly under (which happens with the normal hyperbolic formula used).  
 
 **Parameters**  
 Parameter | Type | Description
@@ -314,6 +317,7 @@ The amount of milliseconds per frame is 16.66~ ms.
   
 "Leeway" here is a measure of how many times the function can be called  
 per frame *in a vacuum* before stuttering starts to occur.  
+(The actual value in practice will be much lower when accounting for the rest of the game.)  
 
 **Parameters**  
 Parameter | Type | Description
@@ -355,18 +359,3 @@ Parameter | Type | Description
 `str` | string | The string to pad.
 `length` | number | The desired string length.
 `[char]` | string | *Optional.* The character to use. <br>`" "` (space) by default.
-
-<br><br>
-
-<a name="jit_off"></a>
-```lua
-Util.jit_off(fn) -> function or table  
-```
-
-Returns back the function (or table of functions) with JIT compilation disabled.  
-Use in tandem with ImGui callbacks.  
-
-**Parameters**  
-Parameter | Type | Description
-| - | - | -
-`fn` | function or table | A function or table of functions.
