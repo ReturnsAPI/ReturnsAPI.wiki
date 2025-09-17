@@ -15,6 +15,7 @@ HitInfo wrappers are "children" of [`Struct`](https://github.com/ReturnsAPI/Retu
 
 ## Properties  
 
+**Wrapper**  
 Property | Type | Description  
 | - | - | -  
 `value` | Struct |  

@@ -77,6 +77,7 @@ Object.CUSTOM_START    = 900
 
 ## Properties  
 
+**Wrapper**  
 Property | Type | Description  
 | - | - | -  
 `value` | number | The `object_index` of the object.  

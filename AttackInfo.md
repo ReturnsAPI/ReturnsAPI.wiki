@@ -24,6 +24,7 @@ AttackInfo wrappers are "children" of [`Struct`](https://github.com/ReturnsAPI/R
 
 ## Properties  
 
+**Wrapper**  
 Property | Type | Description  
 | - | - | -  
 `value` | Struct |  

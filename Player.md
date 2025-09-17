@@ -19,6 +19,7 @@ Player wrappers are "children" of both [`Instance`](https://github.com/ReturnsAP
 
 ## Properties  
 
+**Wrapper**  
 Property | Type | Description  
 | - | - | -  
 `value`/`id` | number | The instance ID of the Instance.  

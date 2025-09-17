@@ -32,6 +32,7 @@ as well as allowing GM function calls with the instance passed in as `self`/`oth
 
 ## Properties  
 
+**Wrapper**  
 Property | Type | Description  
 | - | - | -  
 `value`/`id` | number | The instance ID of the Instance.  
