@@ -1,5 +1,6 @@
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/RecalculateStats#static-methods)  
   * [`RecalculateStats.add`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/RecalculateStats#add)  
+  * [`RecalculateStats.remove`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/RecalculateStats#remove)  
   * [`RecalculateStats.remove_all`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/RecalculateStats#remove_all)  
 
 <br><br>
@@ -10,7 +11,7 @@
 
 <a name="add"></a>
 ```lua
-RecalculateStats.add(func, [priority]) -> nil  
+RecalculateStats.add(fn, [priority]) -> number  
 ```
 
 Registers a function for stat recalculation.  
@@ -24,8 +25,23 @@ If you need to be more specific than that, try to keep a distance of at least `1
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`func` | function | The function to register. <br>The parameter for it is `actor`.
+`fn` | function | The function to register. <br>The parameter for it is `actor`.
 `[priority]` | number | *Optional.* The priority of the function. <br>Higher values run before lower ones; can be negative. <br>`Callback.Priority.NORMAL` (`0`) by default.
+
+<br><br>
+
+<a name="remove"></a>
+```lua
+RecalculateStats.remove(id) -> nil  
+```
+
+Removes a registered stat recalculation function.  
+The ID is the one from [`RecalculateStats.add`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/RecalculateStats#add).  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`id` | number | The unique ID of the registered function to remove.
 
 <br><br>
 
