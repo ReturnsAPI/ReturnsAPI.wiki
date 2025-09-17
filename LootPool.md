@@ -1,5 +1,7 @@
 * [**Constants**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/LootPool#constants)  
 
+* [**Properties**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/LootPool#properties)  
+
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/LootPool#static-methods)  
   * [`LootPool.new`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/LootPool#new)  
   * [`LootPool.new_from_tier`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/LootPool#new_from_tier)  
@@ -29,6 +31,18 @@ LootPool.BOSS              = 4
 LootPool.BOSS_EQUIPMENT    = 5  
 LootPool.FOOD              = 6  
 ```
+
+<br><br>
+
+---
+
+## Properties  
+
+**Wrapper**  
+Property | Type | Description  
+| - | - | -  
+`value` | number | The ID of the loot pool.  
+`RAPI` | string | The wrapper name.  
 
 <br><br>
 

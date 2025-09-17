@@ -1,5 +1,7 @@
 * [**Constants**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ItemTier#constants)  
 
+* [**Properties**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ItemTier#properties)  
+
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ItemTier#static-methods)  
   * [`ItemTier.new`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ItemTier#new)  
   * [`ItemTier.find`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ItemTier#find)  
@@ -24,6 +26,18 @@ ItemTier.SPECIAL      = 5
 ItemTier.FOOD         = 6  
 ItemTier.NOTIER       = 7  
 ```
+
+<br><br>
+
+---
+
+## Properties  
+
+**Wrapper**  
+Property | Type | Description  
+| - | - | -  
+`value` | number | The ID of the item tier.  
+`RAPI` | string | The wrapper name.  
 
 <br><br>
 
