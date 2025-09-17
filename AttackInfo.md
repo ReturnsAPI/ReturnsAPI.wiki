@@ -27,7 +27,7 @@ AttackInfo wrappers are "children" of [`Struct`](https://github.com/ReturnsAPI/R
 **Wrapper**  
 Property | Type | Description  
 | - | - | -  
-`value` | Struct |  
+`value` | | The `sol.YYObjectBase*` being wrapped.  
 `RAPI` | string | The wrapper name.  
 
 <br><br>

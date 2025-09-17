@@ -18,7 +18,7 @@ HitInfo wrappers are "children" of [`Struct`](https://github.com/ReturnsAPI/Retu
 **Wrapper**  
 Property | Type | Description  
 | - | - | -  
-`value` | Struct |  
+`value` | | The `sol.YYObjectBase*` being wrapped.  
 `RAPI` | string | The wrapper name.  
 `attack_info` | AttackInfo | The attack_info struct of the HitInfo. <br>Comes automatically wrapped.  
 

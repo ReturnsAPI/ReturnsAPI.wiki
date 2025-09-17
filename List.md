@@ -7,6 +7,8 @@ they are no longer in use to free up memory.
 
 ---
 
+* [**Properties**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/List#properties)  
+
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/List#static-methods)  
   * [`List.new`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/List#new)  
   * [`List.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/List#wrap)  
@@ -26,6 +28,18 @@ they are no longer in use to free up memory.
   * [`list:find`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/List#find)  
   * [`list:sort`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/List#sort)  
   * [`list:print`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/List#print)  
+
+<br><br>
+
+---
+
+## Properties  
+
+**Wrapper**  
+Property | Type | Description  
+| - | - | -  
+`value` | number | The ID of the List.  
+`RAPI` | string | The wrapper name.  
 
 <br><br>
 

@@ -5,6 +5,8 @@ Struct wrappers can be get/set to using dot syntax (e.g., `struct.my_key = 123`)
 
 ---
 
+* [**Properties**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Struct#properties)  
+
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Struct#static-methods)  
   * [`Struct.new`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Struct#new)  
   * [`Struct.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Struct#wrap)  
@@ -12,6 +14,18 @@ Struct wrappers can be get/set to using dot syntax (e.g., `struct.my_key = 123`)
 * [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Struct#instance-methods)  
   * [`struct:get_keys`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Struct#get_keys)  
   * [`struct:print`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Struct#print)  
+
+<br><br>
+
+---
+
+## Properties  
+
+**Wrapper**  
+Property | Type | Description  
+| - | - | -  
+`value`/`cinstance` | | The `sol.YYObjectBase*` being wrapped.  
+`RAPI` | string | The wrapper name.  
 
 <br><br>
 
