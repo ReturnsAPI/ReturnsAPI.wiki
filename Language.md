@@ -12,24 +12,24 @@ Example:
 -- language/english/subfolder/myTranslations.lua  
   
 return {  
-item = {  
-myItem = {  
-name        = "My Item",  
-pickup      = "A cool item!",  
-description = "Does something really cool.",  
-destination = "A place",  
-date        = "A time",  
-story       = "I found it on the ground.",  
-priority    = "Standard"  
-}  
-},  
+    item = {  
+        myItem = {  
+            name        = "My Item",  
+            pickup      = "A cool item!",  
+            description = "Does something really cool.",  
+            destination = "A place",  
+            date        = "A time",  
+            story       = "I found it on the ground.",  
+            priority    = "Standard"  
+        }  
+    },  
   
-skill = {  
-mySkill = {  
-name        = "My Skill",  
-description = "Pew pew"  
-}  
-}  
+    skill = {  
+        mySkill = {  
+            name        = "My Skill",  
+            description = "Pew pew"  
+        }  
+    }  
 }  
 ```  
   
