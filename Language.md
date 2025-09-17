@@ -14,19 +14,19 @@ Example:
 return {  
 item = {  
 myItem = {  
-name = "My Item",  
-pickup = "A cool item!",  
+name        = "My Item",  
+pickup      = "A cool item!",  
 description = "Does something really cool.",  
 destination = "A place",  
-date = "A time",  
-story = "I found it on the ground.",  
-priority = "Standard"  
+date        = "A time",  
+story       = "I found it on the ground.",  
+priority    = "Standard"  
 }  
 },  
   
 skill = {  
 mySkill = {  
-name = "My Skill",  
+name        = "My Skill",  
 description = "Pew pew"  
 }  
 }  
