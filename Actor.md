@@ -1,4 +1,4 @@
-Actor wrappers are "children" of [`Instance`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance) , and can use their properties and instance methods.  
+Actor wrappers are "children" of [`Instance`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance) , and can use its properties and instance methods.  
   
 <br><br>
 
@@ -49,6 +49,14 @@ Actor.KnockbackKind = {
 
 ## Properties  
 
+Property | Type | Description  
+| - | - | -  
+`value`/`id` | number | The instance ID of the Instance.  
+`RAPI` | string | The wrapper name.  
+`cinstance` | CInstance | The CInstance of the Actor.  
+  
+<br>  
+  
 Notable variables belonging to actors.  
 TODO populate with more  
   
