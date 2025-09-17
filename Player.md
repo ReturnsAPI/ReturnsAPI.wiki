@@ -6,6 +6,9 @@ Player wrappers are "children" of both [`Instance`](https://github.com/ReturnsAP
 
 * [**Properties**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Player#properties)  
 
+* [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Player#static-methods)  
+  * [`Player.get_local`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Player#get_local)  
+
 * [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Player#instance-methods)  
   * [`player:equipment_get`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Player#equipment_get)  
   * [`player:equipment_set`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Player#equipment_set)  
@@ -21,18 +24,23 @@ Property | Type | Description
 `value`/`id` | number | The instance ID of the Instance.  
 `RAPI` | string | The wrapper name.  
 `cinstance` | CInstance | The CInstance of the Player.  
-  
-  
-  
--- ========== Static Methods ==========  
-  
---@section Static Methods  
-  
---@static  
---@return Player or Instance  
-@mlstart  
+
+<br><br>
+
+---
+
+## Static Methods  
+
+<a name="get_local"></a>
+```lua
+Player.get_local() -> Player or Instance  
+```
+
 Returns the Player instance of this game client,  
 or an invalid Instance if they do not exist.  
+
+**Parameters**  
+None
 
 <br><br>
 

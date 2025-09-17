@@ -6,6 +6,9 @@ AttackInfo wrappers are "children" of [`Struct`](https://github.com/ReturnsAPI/R
 
 * [**Properties**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/AttackInfo#properties)  
 
+* [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/AttackInfo#static-methods)  
+  * [`AttackInfo.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/AttackInfo#wrap)  
+
 * [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/AttackInfo#instance-methods)  
   * [`attackInfo:use_raw_damage`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/AttackInfo#use_raw_damage)  
   * [`attackInfo:get_damage_nocrit`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/AttackInfo#get_damage_nocrit)  
@@ -25,18 +28,24 @@ Property | Type | Description
 | - | - | -  
 `value` | Struct |  
 `RAPI` | string | The wrapper name.  
-  
-  
-  
--- ========== Static Methods ==========  
-  
---@section Static Methods  
-  
---@static  
---@return AttackInfo  
---@param attack_info | Struct | The `attack_info` struct to wrap.  
-@mlstart  
+
+<br><br>
+
+---
+
+## Static Methods  
+
+<a name="wrap"></a>
+```lua
+AttackInfo.wrap(attack_info) -> AttackInfo  
+```
+
 Returns an AttackInfo wrapper containing the provided `attack_info` struct.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`attack_info` | Struct | The `attack_info` struct to wrap.
 
 <br><br>
 

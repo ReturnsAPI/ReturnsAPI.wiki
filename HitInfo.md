@@ -6,6 +6,9 @@ HitInfo wrappers are "children" of [`Struct`](https://github.com/ReturnsAPI/Retu
 
 * [**Properties**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/HitInfo#properties)  
 
+* [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/HitInfo#static-methods)  
+  * [`HitInfo.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/HitInfo#wrap)  
+
 <br><br>
 
 ---
@@ -17,15 +20,21 @@ Property | Type | Description
 `value` | Struct |  
 `RAPI` | string | The wrapper name.  
 `attack_info` | AttackInfo | The attack_info struct of the HitInfo. <br>Comes automatically wrapped.  
-  
-  
-  
--- ========== Static Methods ==========  
-  
---@section Static Methods  
-  
---@static  
---@return HitInfo  
---@param hit_info | Struct | The `hit_info` struct to wrap.  
-@mlstart  
+
+<br><br>
+
+---
+
+## Static Methods  
+
+<a name="wrap"></a>
+```lua
+HitInfo.wrap(hit_info) -> HitInfo  
+```
+
 Returns a HitInfo wrapper containing the provided `hit_info` struct.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`hit_info` | Struct | The `hit_info` struct to wrap.
