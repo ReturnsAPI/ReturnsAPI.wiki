@@ -51,6 +51,14 @@ Stage.Property = {
 
 ## Properties  
 
+**Wrapper**  
+Property | Type | Description  
+| - | - | -  
+`value` | | *Read-only.* The stage ID being wrapped.  
+`RAPI` | string | *Read-only.* The wrapper name.  
+  
+<br>  
+  
 Property | Type | Description  
 | - | - | -  
 `namespace` | string | The namespace the stage is in.  
