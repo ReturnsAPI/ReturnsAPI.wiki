@@ -11,7 +11,8 @@
 
 <a name="add"></a>
 ```lua
-RecalculateStats.add(fn, [priority]) -> number  
+RecalculateStats.add(fn) -> number  
+RecalculateStats.add(priority, fn) -> nil  
 ```
 
 Registers a function for stat recalculation.  
@@ -26,7 +27,11 @@ If you need to be more specific than that, try to keep a distance of at least `1
 Parameter | Type | Description
 | - | - | -
 `fn` | function | The function to register. <br>The parameter for it is `actor`.
-`[priority]` | number | *Optional.* The priority of the function. <br>Higher values run before lower ones; can be negative. <br>`Callback.Priority.NORMAL` (`0`) by default.
+
+Parameter | Type | Description
+| - | - | -
+`priority` | number | The priority of the function. <br>Higher values run before lower ones; can be negative. <br>`Callback.Priority.NORMAL` (`0`) by default.
+`fn` | function | The function to register. <br>The parameter for it is `actor`.
 
 <br><br>
 

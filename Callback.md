@@ -98,7 +98,8 @@ Parameter | Type | Description
 
 <a name="add"></a>
 ```lua
-Callback.add(callback, fn, [priority]) -> number  
+Callback.add(callback, fn) -> number  
+Callback.add(callback, priority, fn) -> nil  
 ```
 
 Registers a function under a callback type.  
@@ -114,7 +115,12 @@ Parameter | Type | Description
 | - | - | -
 `callback` | number | The [callback type](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#constants) to register under.
 `fn` | function | The function to register. <br>The parameters for it depend on the callback type (see below).
-`[priority]` | number | *Optional.* The priority of the function. <br>Higher values run before lower ones; can be negative. <br>`Callback.Priority.NORMAL` (`0`) by default.  
+
+Parameter | Type | Description
+| - | - | -
+`callback` | number | The [callback type](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#constants) to register under.
+`priority` | number | The priority of the function. <br>Higher values run before lower ones; can be negative. <br>`Callback.Priority.NORMAL` (`0`) by default.
+`fn` | function | The function to register. <br>The parameters for it depend on the callback type (see below).  
   
 **Callbacks**  
 Parameters are listed in order for each callback.  
