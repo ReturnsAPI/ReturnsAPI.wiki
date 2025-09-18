@@ -96,7 +96,7 @@ Parameter | Type | Description
 
 <a name="set_critical"></a>
 ```lua
-attackInfo:set_critical(bool, [ignore_spotter]) -> nil  
+attackInfo:set_critical(bool) -> nil  
 ```
 
 Sets whether or not this attack is a critical hit.  
@@ -106,7 +106,6 @@ Sets whether or not this attack is a critical hit.
 Parameter | Type | Description
 | - | - | -
 `bool` | bool | `true` - Crit <br>`false` - Non-crit
-`[ignore_spotter]` | bool | *Optional.* If `true`, the attack will *not* crit on a SCANned target (Sniper). <br>`false` by default.
 
 <br><br>
 

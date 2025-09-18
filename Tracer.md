@@ -1,6 +1,9 @@
 * [**Constants**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Tracer#constants)  
 
+* [**Properties**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Tracer#properties)  
+
 * [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Tracer#instance-methods)  
+  * [`tracer:print_properties`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Tracer#print_properties)  
   * [`tracer:set_func`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Tracer#set_func)  
 
 <br><br>
@@ -44,7 +47,31 @@ Tracer.PLAYER_DRONE            = 27
 
 ---
 
+## Properties  
+
+**Wrapper**  
+Property | Type | Description  
+| - | - | -  
+`value` | number | The ID of the tracer.  
+`RAPI` | string | The wrapper name.  
+
+<br><br>
+
+---
+
 ## Instance Methods  
+
+<a name="print_properties"></a>
+```lua
+tracer:print_properties() -> nil  
+```
+
+Prints the tracer's properties.  
+
+**Parameters**  
+None
+
+<br><br>
 
 <a name="set_func"></a>
 ```lua
