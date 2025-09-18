@@ -17,6 +17,7 @@
   * [`item:set_sprite`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#set_sprite)  
   * [`item:set_tier`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#set_tier)  
   * [`item:set_loot_tags`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#set_loot_tags)  
+  * [`item:get_holding_actors`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#get_holding_actors)  
 
 <br><br>
 
@@ -84,8 +85,8 @@ Property | Type | Description
 `identifier` | string | The identifier for the item within the namespace.  
 `token_name` | string | The localization token for the item's name.  
 `token_text` | string | The localization token for the item's pickup text.  
-`on_acquired` | number | The ID of the callback that runs when the item is acquired.  
-`on_removed` | number | The ID of the callback that runs when the item is removed.  
+`on_acquired` | number | The ID of the callback that runs when the item is acquired. <br>The callback function should have the arguments `actor, stack`.  
+`on_removed` | number | The ID of the callback that runs when the item is removed. <br>The callback function should have the arguments `actor, stack`.  
 `tier` | number | The tier of the item.  
 `sprite_id` | sprite | The sprite ID of the item.  
 `object_id` | object | The object ID of the item.  
@@ -238,3 +239,15 @@ Sets the loot tags of the item.
 Parameter | Type | Description
 | - | - | -
 `...` | number(s) | A variable number of [loot tags](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#LootTag) to add.
+
+<br><br>
+
+<a name="get_holding_actors"></a>
+```lua
+item:get_holding_actors() -> nil  
+```
+
+Returns a table of all actors that currently hold the item.  
+
+**Parameters**  
+None
