@@ -85,7 +85,7 @@ Returns a EffectDisplayInstance struct.
 Parameter | Type | Description
 | - | - | -
 `object` | Object | The object.
-`[host_only]` | bool | *Optional.* desc. <br>`false` by default.
+`[host_only]` | bool | *Optional.* `false` by default.
 
 <br><br>
 

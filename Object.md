@@ -13,7 +13,7 @@ This class provides some functionality for manipulating GameMaker objects.
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Object#static-methods)  
   * [`Object.new`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Object#new)  
   * [`Object.find`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Object#find)  
-  * [`Object.find_by_tag`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Object#find_by_tag)  
+  * [`Object.find_all_by_tag`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Object#find_all_by_tag)  
   * [`Object.add_serializers`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Object#add_serializers)  
   * [`Object.remove_all_serializers`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Object#remove_all_serializers)  
   * [`Object.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Object#wrap)  
@@ -137,9 +137,9 @@ Parameter | Type | Description
 
 <br><br>
 
-<a name="find_by_tag"></a>
+<a name="find_all_by_tag"></a>
 ```lua
-Object.find_by_tag(tag) -> table, number  
+Object.find_all_by_tag(tag) -> table, number  
 ```
 
 Returns a key-value pair table of all objects with the specified tag,  
@@ -168,7 +168,7 @@ Relevant functions:
 - `projectile_sync(interval)` - Same as `instance_resync`, but with automatic periodic resync  
 - `instance_destroy_sync` - Sync destruction; place in `on_destroy` (host only)  
   
-**NOTE:** You must read all data you send in `serializer`,  
+**NOTE:** You *must* read all data you send in `serializer`,  
 as all object serializations share the same packet.  
 
 **Parameters**  
