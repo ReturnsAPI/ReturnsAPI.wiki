@@ -12,7 +12,7 @@
 <a name="add"></a>
 ```lua
 RecalculateStats.add(fn) -> number  
-RecalculateStats.add(priority, fn) -> nil  
+RecalculateStats.add(priority, fn) -> number  
 ```
 
 Registers a function for stat recalculation.  

@@ -99,7 +99,7 @@ Parameter | Type | Description
 <a name="add"></a>
 ```lua
 Callback.add(callback, fn) -> number  
-Callback.add(callback, priority, fn) -> nil  
+Callback.add(callback, priority, fn) -> number  
 ```
 
 Registers a function under a callback type.  
