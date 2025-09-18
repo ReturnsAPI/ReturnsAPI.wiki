@@ -38,8 +38,8 @@ they are no longer in use to free up memory.
 **Wrapper**  
 Property | Type | Description  
 | - | - | -  
-`value` | number | The ID of the List.  
-`RAPI` | string | The wrapper name.  
+`value` | number | *Read-only.* The ID of the List.  
+`RAPI` | string | *Read-only.* The wrapper name.  
 
 <br><br>
 

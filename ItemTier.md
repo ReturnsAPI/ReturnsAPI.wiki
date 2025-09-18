@@ -36,8 +36,8 @@ ItemTier.NOTIER       = 7
 **Wrapper**  
 Property | Type | Description  
 | - | - | -  
-`value` | number | The ID of the item tier.  
-`RAPI` | string | The wrapper name.  
+`value` | number | *Read-only.* The ID of the item tier.  
+`RAPI` | string | *Read-only.* The wrapper name.  
 
 <br><br>
 

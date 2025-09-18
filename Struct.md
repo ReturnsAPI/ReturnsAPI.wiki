@@ -24,8 +24,8 @@ Struct wrappers can be get/set to using dot syntax (e.g., `struct.my_key = 123`)
 **Wrapper**  
 Property | Type | Description  
 | - | - | -  
-`value`/`cinstance` | | The `sol.YYObjectBase*` being wrapped.  
-`RAPI` | string | The wrapper name.  
+`value`/`cinstance` | | *Read-only.* The `sol.YYObjectBase*` being wrapped.  
+`RAPI` | string | *Read-only.* The wrapper name.  
 
 <br><br>
 
