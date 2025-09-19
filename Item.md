@@ -255,7 +255,7 @@ Parameter | Type | Description
 item:get_holding_actors() -> nil  
 ```
 
-Returns a table of all actors that currently hold the item.  
+Returns a table of all actors that currently hold at least 1 stack of the item.  
 
 **Parameters**  
 None

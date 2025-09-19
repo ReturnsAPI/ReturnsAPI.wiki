@@ -8,6 +8,7 @@
 
 * [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Buff#instance-methods)  
   * [`buff:print_properties`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Buff#print_properties)  
+  * [`buff:get_holding_actors`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Buff#get_holding_actors)  
 
 <br><br>
 
@@ -103,6 +104,18 @@ buff:print_properties() -> nil
 ```
 
 Prints the buff's properties.  
+
+**Parameters**  
+None
+
+<br><br>
+
+<a name="get_holding_actors"></a>
+```lua
+buff:get_holding_actors() -> nil  
+```
+
+Returns a table of all actors that currently hold at least 1 stack of the buff.  
 
 **Parameters**  
 None
