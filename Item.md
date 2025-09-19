@@ -252,7 +252,7 @@ Parameter | Type | Description
 
 <a name="get_holding_actors"></a>
 ```lua
-item:get_holding_actors() -> nil  
+item:get_holding_actors() -> table  
 ```
 
 Returns a table of all actors that currently hold at least 1 stack of the item.  
