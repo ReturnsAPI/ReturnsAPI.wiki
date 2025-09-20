@@ -248,7 +248,8 @@ Parameter | Type | Description
 object:set_depth(depth) -> nil  
 ```
 
-Sets the depth of the object.  
+Sets the initial depth for created instances of the object.  
+Does not apply retroactively to existing instances.  
 
 **Parameters**  
 Parameter | Type | Description
