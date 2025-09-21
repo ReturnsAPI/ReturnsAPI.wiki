@@ -361,8 +361,8 @@ stage:set_title_screen_properties(ground_strip, [objs_back], [objs_front]) -> ni
 
 Sets the properties of the mini-planet on the title screen.  
   
-If both `objs_back` and `objs_front` are  
-empty, the default set will be used.  
+If both `objs_back` and `objs_front` are empty,  
+the default random object sprite set will be used.  
 
 **Parameters**  
 Parameter | Type | Description
