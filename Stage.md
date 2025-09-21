@@ -255,7 +255,7 @@ Parameter | Type | Description
 stage:add_interactable(...) -> nil  
 ```
 
-Adds an [interactable card](https://github.com/ReturnsAPI/ReturnsAPI/wiki/InteractableCard) (s) to the stage's spawn pool.  
+Adds an [interactable card(s)](https://github.com/ReturnsAPI/ReturnsAPI/wiki/InteractableCard) to the stage's spawn pool.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -269,7 +269,7 @@ Parameter | Type | Description
 stage:add_interactable_loop(...) -> nil  
 ```
 
-Adds an [interactable card](https://github.com/ReturnsAPI/ReturnsAPI/wiki/InteractableCard) (s) to the stage's post-loop spawn pool.  
+Adds an [interactable card(s)](https://github.com/ReturnsAPI/ReturnsAPI/wiki/InteractableCard) to the stage's post-loop spawn pool.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -307,7 +307,7 @@ None
 stage:add_monster(...) -> nil  
 ```
 
-Adds a [monster card](https://github.com/ReturnsAPI/ReturnsAPI/wiki/InteractableCard) (s) to the stage's spawn pool.  
+Adds a [monster card(s)](https://github.com/ReturnsAPI/ReturnsAPI/wiki/InteractableCard) to the stage's spawn pool.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -321,7 +321,7 @@ Parameter | Type | Description
 stage:add_monster_loop(...) -> nil  
 ```
 
-Adds a [monster card](https://github.com/ReturnsAPI/ReturnsAPI/wiki/InteractableCard) (s) to the stage's post-loop spawn pool.  
+Adds a [monster card(s)](https://github.com/ReturnsAPI/ReturnsAPI/wiki/InteractableCard) to the stage's post-loop spawn pool.  
 
 **Parameters**  
 Parameter | Type | Description
