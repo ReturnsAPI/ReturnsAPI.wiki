@@ -246,7 +246,7 @@ Sets the loot tags of the item.
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`...` | number(s) | A variable number of [loot tags](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#LootTag) to add.
+`...` | number(s) | A variable number of [loot tags](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#LootTag) to add. <br>Alternatively, a table may be provided.
 
 <br><br>
 

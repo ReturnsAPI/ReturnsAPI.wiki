@@ -13,7 +13,18 @@
   * [`Stage.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Stage#wrap)  
 
 * [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Stage#instance-methods)  
+  * [`stage:print_properties`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Stage#print_properties)  
   * [`stage:set_tier`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Stage#set_tier)  
+  * [`stage:get_room`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Stage#get_room)  
+  * [`stage:add_interactable`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Stage#add_interactable)  
+  * [`stage:add_interactable_loop`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Stage#add_interactable_loop)  
+  * [`stage:clear_interactables`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Stage#clear_interactables)  
+  * [`stage:clear_interactables_loop`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Stage#clear_interactables_loop)  
+  * [`stage:add_monster`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Stage#add_monster)  
+  * [`stage:add_monster_loop`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Stage#add_monster_loop)  
+  * [`stage:clear_monsters`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Stage#clear_monsters)  
+  * [`stage:clear_monsters_loop`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Stage#clear_monsters_loop)  
+  * [`stage:set_title_screen_properties`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Stage#set_title_screen_properties)  
 
 <br><br>
 
@@ -158,7 +169,7 @@ a variant to the environment log (if applicable).
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`...` |  | A variable number of paths.
+`...` | string(s) | A variable number of paths. <br>`~` expands to your mod folder.
 
 <br><br>
 
@@ -194,6 +205,18 @@ Parameter | Type | Description
 
 ## Instance Methods  
 
+<a name="print_properties"></a>
+```lua
+stage:print_properties() -> nil  
+```
+
+Prints the item's properties.  
+
+**Parameters**  
+None
+
+<br><br>
+
 <a name="set_tier"></a>
 ```lua
 stage:set_tier([...]) -> nil  
@@ -210,3 +233,140 @@ assigning the stage to tier 6 will add another one.)
 Parameter | Type | Description
 | - | - | -
 `[...]` |  | *Optional.* A variable number of tiers. <br>Alternatively, a table may be provided. <br>If not provided, removes stage from progression.
+
+<br><br>
+
+<a name="get_room"></a>
+```lua
+stage:get_room(variant) -> number  
+```
+
+Returns the room ID of the specified variant.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`variant` | number | The stage variant to get the room of. <br>Starts from `1`.
+
+<br><br>
+
+<a name="add_interactable"></a>
+```lua
+stage:add_interactable(...) -> nil  
+```
+
+Adds an [interactable card](https://github.com/ReturnsAPI/ReturnsAPI/wiki/InteractableCard) (s) to the stage's spawn pool.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`...` | InteractableCard | A variable number of interactable cards. <br>Alternatively, a table may be provided.
+
+<br><br>
+
+<a name="add_interactable_loop"></a>
+```lua
+stage:add_interactable_loop(...) -> nil  
+```
+
+Adds an [interactable card](https://github.com/ReturnsAPI/ReturnsAPI/wiki/InteractableCard) (s) to the stage's post-loop spawn pool.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`...` | InteractableCard | A variable number of interactable cards. <br>Alternatively, a table may be provided.
+
+<br><br>
+
+<a name="clear_interactables"></a>
+```lua
+stage:clear_interactables() -> nil  
+```
+
+Removes all interactable cards from the stage's spawn pool.  
+
+**Parameters**  
+None
+
+<br><br>
+
+<a name="clear_interactables_loop"></a>
+```lua
+stage:clear_interactables_loop() -> nil  
+```
+
+Removes all interactable cards from the stage's post-loop spawn pool.  
+
+**Parameters**  
+None
+
+<br><br>
+
+<a name="add_monster"></a>
+```lua
+stage:add_monster(...) -> nil  
+```
+
+Adds a [monster card](https://github.com/ReturnsAPI/ReturnsAPI/wiki/InteractableCard) (s) to the stage's spawn pool.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`...` | MonsterCard | A variable number of monster cards. <br>Alternatively, a table may be provided.
+
+<br><br>
+
+<a name="add_monster_loop"></a>
+```lua
+stage:add_monster_loop(...) -> nil  
+```
+
+Adds a [monster card](https://github.com/ReturnsAPI/ReturnsAPI/wiki/InteractableCard) (s) to the stage's post-loop spawn pool.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`...` | MonsterCard | A variable number of monster cards. <br>Alternatively, a table may be provided.
+
+<br><br>
+
+<a name="clear_monsters"></a>
+```lua
+stage:clear_monsters() -> nil  
+```
+
+Removes all monster cards from the stage's spawn pool.  
+
+**Parameters**  
+None
+
+<br><br>
+
+<a name="clear_monsters_loop"></a>
+```lua
+stage:clear_monsters_loop() -> nil  
+```
+
+Removes all monster cards from the stage's post-loop spawn pool.  
+
+**Parameters**  
+None
+
+<br><br>
+
+<a name="set_title_screen_properties"></a>
+```lua
+stage:set_title_screen_properties(ground_strip, [objs_back], [objs_front]) -> nil  
+```
+
+Sets the properties of the mini-planet on the title screen.  
+  
+If both `objs_back` and `objs_front` are  
+empty, the default set will be used.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`ground_strip` | sprite | The sprite to use for the planet's ground (64px x 393px).
+`[objs_back]` | table | *Optional.* A table of sprites for the random objects on the planet, rendered *behind*.
+`[objs_front]` | table | *Optional.* A table of sprites for the random objects on the planet, rendered *in front*.
