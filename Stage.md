@@ -222,7 +222,8 @@ None
 stage:set_tier([...]) -> nil  
 ```
 
-Adds the stage to the specified tiers after removing it from its previous ones.  
+Adds the stage to the specified tiers *after removing it from its previous ones*  
+(i.e., overwrites the stage's tier list).  
 If *no arguments* are provided, removes the stage from progression.  
   
 A new tier may be created by providing a tier 1 higher than the current count.  
