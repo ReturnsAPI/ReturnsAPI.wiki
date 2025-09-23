@@ -17,13 +17,17 @@
   * [`stage:set_tier`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Stage#set_tier)  
   * [`stage:get_room`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Stage#get_room)  
   * [`stage:add_interactable`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Stage#add_interactable)  
+  * [`stage:remove_interactable`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Stage#remove_interactable)  
+  * [`stage:remove_all_interactables`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Stage#remove_all_interactables)  
   * [`stage:add_interactable_loop`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Stage#add_interactable_loop)  
-  * [`stage:clear_interactables`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Stage#clear_interactables)  
-  * [`stage:clear_interactables_loop`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Stage#clear_interactables_loop)  
+  * [`stage:remove_interactable_loop`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Stage#remove_interactable_loop)  
+  * [`stage:remove_all_interactables_loop`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Stage#remove_all_interactables_loop)  
   * [`stage:add_monster`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Stage#add_monster)  
+  * [`stage:remove_monster`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Stage#remove_monster)  
+  * [`stage:remove_all_monsters`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Stage#remove_all_monsters)  
   * [`stage:add_monster_loop`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Stage#add_monster_loop)  
-  * [`stage:clear_monsters`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Stage#clear_monsters)  
-  * [`stage:clear_monsters_loop`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Stage#clear_monsters_loop)  
+  * [`stage:remove_monster_loop`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Stage#remove_monster_loop)  
+  * [`stage:remove_all_monsters_loop`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Stage#remove_all_monsters_loop)  
   * [`stage:set_title_screen_properties`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Stage#set_title_screen_properties)  
 
 <br><br>
@@ -265,6 +269,32 @@ Parameter | Type | Description
 
 <br><br>
 
+<a name="remove_interactable"></a>
+```lua
+stage:remove_interactable(...) -> nil  
+```
+
+Removes an [interactable card(s)](https://github.com/ReturnsAPI/ReturnsAPI/wiki/InteractableCard) from the stage's spawn pool.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`...` | InteractableCard | A variable number of interactable cards. <br>Alternatively, a table may be provided.
+
+<br><br>
+
+<a name="remove_all_interactables"></a>
+```lua
+stage:remove_all_interactables() -> nil  
+```
+
+Removes all interactable cards from the stage's spawn pool.  
+
+**Parameters**  
+None
+
+<br><br>
+
 <a name="add_interactable_loop"></a>
 ```lua
 stage:add_interactable_loop(...) -> nil  
@@ -279,21 +309,23 @@ Parameter | Type | Description
 
 <br><br>
 
-<a name="clear_interactables"></a>
+<a name="remove_interactable_loop"></a>
 ```lua
-stage:clear_interactables() -> nil  
+stage:remove_interactable_loop(...) -> nil  
 ```
 
-Removes all interactable cards from the stage's spawn pool.  
+Removes an [interactable card(s)](https://github.com/ReturnsAPI/ReturnsAPI/wiki/InteractableCard) from the stage's post-loop spawn pool.  
 
 **Parameters**  
-None
+Parameter | Type | Description
+| - | - | -
+`...` | InteractableCard | A variable number of interactable cards. <br>Alternatively, a table may be provided.
 
 <br><br>
 
-<a name="clear_interactables_loop"></a>
+<a name="remove_all_interactables_loop"></a>
 ```lua
-stage:clear_interactables_loop() -> nil  
+stage:remove_all_interactables_loop() -> nil  
 ```
 
 Removes all interactable cards from the stage's post-loop spawn pool.  
@@ -308,7 +340,7 @@ None
 stage:add_monster(...) -> nil  
 ```
 
-Adds a [monster card(s)](https://github.com/ReturnsAPI/ReturnsAPI/wiki/InteractableCard) to the stage's spawn pool.  
+Adds a [monster card(s)](https://github.com/ReturnsAPI/ReturnsAPI/wiki/MonsterCard) to the stage's spawn pool.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -317,12 +349,12 @@ Parameter | Type | Description
 
 <br><br>
 
-<a name="add_monster_loop"></a>
+<a name="remove_monster"></a>
 ```lua
-stage:add_monster_loop(...) -> nil  
+stage:remove_monster(...) -> nil  
 ```
 
-Adds a [monster card(s)](https://github.com/ReturnsAPI/ReturnsAPI/wiki/InteractableCard) to the stage's post-loop spawn pool.  
+Removes a [monster card(s)](https://github.com/ReturnsAPI/ReturnsAPI/wiki/MonsterCard) from the stage's spawn pool.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -331,9 +363,9 @@ Parameter | Type | Description
 
 <br><br>
 
-<a name="clear_monsters"></a>
+<a name="remove_all_monsters"></a>
 ```lua
-stage:clear_monsters() -> nil  
+stage:remove_all_monsters() -> nil  
 ```
 
 Removes all monster cards from the stage's spawn pool.  
@@ -343,9 +375,37 @@ None
 
 <br><br>
 
-<a name="clear_monsters_loop"></a>
+<a name="add_monster_loop"></a>
 ```lua
-stage:clear_monsters_loop() -> nil  
+stage:add_monster_loop(...) -> nil  
+```
+
+Adds a [monster card(s)](https://github.com/ReturnsAPI/ReturnsAPI/wiki/MonsterCard) to the stage's post-loop spawn pool.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`...` | MonsterCard | A variable number of monster cards. <br>Alternatively, a table may be provided.
+
+<br><br>
+
+<a name="remove_monster_loop"></a>
+```lua
+stage:remove_monster_loop(...) -> nil  
+```
+
+Removes a [monster card(s)](https://github.com/ReturnsAPI/ReturnsAPI/wiki/MonsterCard) from the stage's post-loop spawn pool.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`...` | MonsterCard | A variable number of monster cards. <br>Alternatively, a table may be provided.
+
+<br><br>
+
+<a name="remove_all_monsters_loop"></a>
+```lua
+stage:remove_all_monsters_loop() -> nil  
 ```
 
 Removes all monster cards from the stage's post-loop spawn pool.  
