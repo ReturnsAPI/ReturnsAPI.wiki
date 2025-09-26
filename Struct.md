@@ -35,7 +35,7 @@ Property | Type | Description
 
 <a name="new"></a>
 ```lua
-Struct.new([constructor], [...]) -> Struct  
+Struct.new(constructor, [table], [...]) -> Struct  
 ```
 
 Returns a newly created GameMaker struct.  
@@ -44,8 +44,9 @@ Can also create one from a constructor.
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`[constructor]` | number | *Optional.* The constructor to use.
-`[...]` |  | *Optional.* Arguments to pass to the constructor.
+`constructor` | number | The constructor to use.
+`[table]` | table | *Optional.* A Lua table to create the struct from.
+`[...]` |  | *Optional.* Arguments to pass to the constructor. <br>Alternatively, a table may be provided.
 
 <br><br>
 
