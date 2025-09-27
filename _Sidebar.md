@@ -21,7 +21,6 @@
     - [Language](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Language)
     - [LootPool](https://github.com/ReturnsAPI/ReturnsAPI/wiki/LootPool)
     - [Math](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Math)
-    - [ModOptions](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ModOptions)
     - [ReadOnly](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ReadOnly)
     - [RecalculateStats](https://github.com/ReturnsAPI/ReturnsAPI/wiki/RecalculateStats)
     - [Script](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Script)
@@ -77,5 +76,14 @@
     - [Net](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Net)
     - [Packet](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Packet)
     - [Buffer](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Buffer)
+
+    </details>
+
+    <details open>
+    <summary>ModOptions</summary>
+
+    - [ModOptions](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ModOptions)
+    - [ModOptionsButton](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ModOptionsButton)
+    - [ModOptionsCheckbox](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ModOptionsCheckbox)
 
     </details>
