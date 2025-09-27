@@ -6,6 +6,10 @@
 * [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ModOptions#instance-methods)  
   * [`modOptions:add_button`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ModOptions#add_button)  
   * [`modOptions:add_checkbox`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ModOptions#add_checkbox)  
+  * [`modOptions:find`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ModOptions#find)  
+  * [`modOptions:find_all`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ModOptions#find_all)  
+  * [`modOptions:remove`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ModOptions#remove)  
+  * [`modOptions:remove_all`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ModOptions#remove_all)  
 
 <br><br>
 
@@ -60,29 +64,80 @@ None
 
 <a name="add_button"></a>
 ```lua
-modOptions:add_button(identifier, [...]) -> nil  
+modOptions:add_button(identifier) -> ModOptionsButton  
 ```
 
-Adds a button to the ModOptions.  
+Adds a [button](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ModOptionsButton) to the ModOptions.  
 
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
 `identifier` | string | The identifier for the element.
-`[...]` | function | *Optional.* A variable amount of functions to call when the button is pressed.
 
 <br><br>
 
 <a name="add_checkbox"></a>
 ```lua
-modOptions:add_checkbox(identifier, [get], [set]) -> nil  
+modOptions:add_checkbox(identifier) -> ModOptionsCheckbox  
 ```
 
-Adds a checkbox to the ModOptions.  
+Adds a [checkbox](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ModOptionsCheckbox) to the ModOptions.  
 
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
 `identifier` | string | The identifier for the element.
-`[get]` | function | *Optional.* Called to load default value when opening the options menu. <br>**Should return a bool value.**
-`[set]` | function | *Optional.* The function to call when the checkbox is toggled. <br>The parameter for it is `value` (bool).
+
+<br><br>
+
+<a name="find"></a>
+```lua
+modOptions:find(identifier) -> ModOptions<Element> or nil  
+```
+
+Returns the element with the specified identifier if it exists.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`identifier` | string | 
+
+<br><br>
+
+<a name="find_all"></a>
+```lua
+modOptions:find_all() -> table  
+```
+
+Returns a table of all elements belonging  
+to the ModOptions in display order.  
+
+**Parameters**  
+None
+
+<br><br>
+
+<a name="remove"></a>
+```lua
+modOptions:remove(identifier) -> ModOptions<Element> or nil  
+```
+
+Removes and returns the element with the specified  
+identifier from the ModOptions if it exists.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`identifier` | string | 
+
+<br><br>
+
+<a name="remove_all"></a>
+```lua
+modOptions:remove_all() -> nil  
+```
+
+Removes all elements from the ModOptions.  
+
+**Parameters**  
+None
