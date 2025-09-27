@@ -164,7 +164,7 @@ None
 
 <a name="add_room"></a>
 ```lua
-Stage.add_room(...) -> nil  
+Stage.add_room(stage, ...) -> nil  
 ```
 
 Adds a new room(s) to the stage, and adds it as  
@@ -173,6 +173,7 @@ a variant to the environment log (if applicable).
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
+`stage` | Stage | The stage to add rooms to.
 `...` | string(s) | A variable number of paths. <br>`~` expands to your mod folder.
 
 <br><br>
