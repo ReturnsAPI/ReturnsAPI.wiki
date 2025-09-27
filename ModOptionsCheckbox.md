@@ -1,6 +1,21 @@
+* [**Properties**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ModOptionsCheckbox#properties)  
+
 * [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ModOptionsCheckbox#instance-methods)  
   * [`modOptionsCheckbox:add_getter`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ModOptionsCheckbox#add_getter)  
   * [`modOptionsCheckbox:add_setter`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ModOptionsCheckbox#add_setter)  
+
+<br><br>
+
+---
+
+## Properties  
+
+**Wrapper**  
+Property | Type | Description  
+| - | - | -  
+`RAPI` | string | *Read-only.* The wrapper name.  
+`namespace` | string | *Read-only.* The namespace of the ModOptions the element is in.  
+`identifier` | string | *Read-only.* The identifier of the element.  
 
 <br><br>
 
