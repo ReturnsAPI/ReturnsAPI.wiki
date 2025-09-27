@@ -267,7 +267,7 @@ Adds an [interactable card(s)](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Int
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`...` | InteractableCard | A variable number of interactable cards. <br>Alternatively, a table may be provided.
+`...` | InteractableCard or string | A variable number of interactable cards. <br>Alternatively, a table may be provided. <br>Identifier strings may be provided if they are vanilla.
 
 <br><br>
 
