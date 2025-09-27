@@ -15,6 +15,7 @@
 * [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Stage#instance-methods)  
   * [`stage:print_properties`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Stage#print_properties)  
   * [`stage:set_tier`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Stage#set_tier)  
+  * [`stage:get_tiers`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Stage#get_tiers)  
   * [`stage:get_room`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Stage#get_room)  
   * [`stage:add_interactable`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Stage#add_interactable)  
   * [`stage:remove_interactable`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Stage#remove_interactable)  
@@ -240,6 +241,19 @@ assigning the stage to tier 6 will add another one.)
 Parameter | Type | Description
 | - | - | -
 `[...]` |  | *Optional.* A variable number of tiers. <br>Alternatively, a table may be provided. <br>If not provided, removes stage from progression.
+
+<br><br>
+
+<a name="get_tiers"></a>
+```lua
+stage:get_tiers() -> table, bool  
+```
+
+Returns a table of tiers the stage is in,  
+and `true` if the table is *not* empty.  
+
+**Parameters**  
+None
 
 <br><br>
 

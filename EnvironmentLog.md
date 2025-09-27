@@ -10,6 +10,7 @@
 * [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/EnvironmentLog#instance-methods)  
   * [`environmentLog:print_properties`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/EnvironmentLog#print_properties)  
   * [`environmentLog:set_initial_camera_position`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/EnvironmentLog#set_initial_camera_position)  
+  * [`environmentLog:set_hidden`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/EnvironmentLog#set_hidden)  
 
 <br><br>
 
@@ -127,7 +128,7 @@ None
 
 <a name="set_initial_camera_position"></a>
 ```lua
-environmentLog:set_initial_camera_position(x, y) -> number  
+environmentLog:set_initial_camera_position(x, y) -> nil  
 ```
 
 Sets the initial position of the freecam view in the Logbook.  
@@ -137,3 +138,18 @@ Parameter | Type | Description
 | - | - | -
 `x` | number | The initial x position.
 `y` | number | The initial y position.
+
+<br><br>
+
+<a name="set_hidden"></a>
+```lua
+environmentLog:set_hidden(bool) -> nil  
+```
+
+Sets whether or not the log is hidden in Logbook until acquired.  
+*Technical:* Toggles `is_secret` and moves the log position.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`bool` | bool | `true` - The log is hidden until acquired. <br>`false` - The log is not hidden.
