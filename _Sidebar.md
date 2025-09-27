@@ -44,6 +44,7 @@
     <summary>Class Arrays</summary>
 
     - [Buff](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Buff)
+    - [EnvironmentLog](https://github.com/ReturnsAPI/ReturnsAPI/wiki/EnvironmentLog)
     - [Equipment](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Equipment)
     - [Item](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item)
     - [ItemLog](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ItemLog)
