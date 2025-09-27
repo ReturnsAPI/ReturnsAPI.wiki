@@ -78,6 +78,7 @@ Property | Type | Description
 `token_date` | string | The localization token for the log's date.  
 `token_destination` | string | The localization token for the log's destination.  
 `token_priority` | string | The localization token for the log's priority.  
+`pickup_object_id` | number | The ID of the item's pickup object.  
 `sprite_id` | sprite | The sprite ID of the log.  
 `group` | number | The ordering "group" the log is placed in.  
 `achievement_id` | number | The achievement ID of the log. <br>If *not* `-1`, the log will be locked until the achievement is unlocked.  

@@ -1,0 +1,139 @@
+* [**Enums**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/EnvironmentLog#enums)  
+  * [`EnvironmentLog.Property`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/EnvironmentLog#Property)  
+
+* [**Properties**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/EnvironmentLog#properties)  
+
+* [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/EnvironmentLog#static-methods)  
+  * [`EnvironmentLog.new`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/EnvironmentLog#new)  
+  * [`EnvironmentLog.new_from_stage`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/EnvironmentLog#new_from_stage)  
+
+* [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/EnvironmentLog#instance-methods)  
+  * [`environmentLog:print_properties`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/EnvironmentLog#print_properties)  
+  * [`environmentLog:set_initial_camera_position`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/EnvironmentLog#set_initial_camera_position)  
+
+<br><br>
+
+---
+
+## Enums  
+
+<a name="Property"></a>
+```lua
+EnvironmentLog.Property = {
+    NAMESPACE                 = 0  
+    IDENTIFIER                = 1  
+    TOKEN_NAME                = 2  
+    TOKEN_STORY               = 3  
+    STAGE_ID                  = 4  
+    DISPLAY_ROOM_IDS          = 5  
+    INITIAL_CAM_X_1080        = 6  
+    INITIAL_CAM_Y_1080        = 7  
+    INITIAL_CAM_X_720         = 8  
+    INITIAL_CAM_Y_720         = 9  
+    INITIAL_CAM_ALT_X_1080    = 10  
+    INITIAL_CAM_ALT_Y_1080    = 11  
+    INITIAL_CAM_ALT_X_720     = 12  
+    INITIAL_CAM_ALT_Y_720     = 13  
+    IS_SECRET                 = 14  
+    SPR_ICON                  = 15  
+}
+```
+
+<br><br>
+
+---
+
+## Properties  
+
+**Wrapper**  
+Property | Type | Description  
+| - | - | -  
+`value` | number | *Read-only.* The item log ID being wrapped.  
+`RAPI` | string | *Read-only.* The wrapper name.  
+  
+<br>  
+  
+Property | Type | Description  
+| - | - | -  
+`namespace` | string | The namespace the log is in.  
+`identifier` | string | The identifier for the log within the namespace.  
+`token_name` | string | The localization token for the log's name.  
+`token_story` | string | The localization token for the log's story.  
+`stage_id` | number | The ID of the stage that the log belongs to.  
+`display_room_ids` | |  
+`initial_cam_x_1080` | number |  
+`initial_cam_y_1080` | number |  
+`initial_cam_x_720` | number |  
+`initial_cam_y_720` | number |  
+`initial_cam_alt_x_1080` | number |  
+`initial_cam_alt_y_1080` | number |  
+`initial_cam_alt_x_720` | number |  
+`initial_cam_alt_y_720` | number |  
+`is_secret` | bool | If `true`, the log will be hidden in Logbook until acquired.  
+`spr_icon` | sprite | The sprite used for the small icon in Logbook (163px x 68px).  
+
+<br><br>
+
+---
+
+## Static Methods  
+
+<a name="new"></a>
+```lua
+EnvironmentLog.new(identifier) -> EnvironmentLog  
+```
+
+Creates a new environment log with the given identifier if it does not already exist,  
+or returns the existing one if it does.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`identifier` | string | The identifier for the environment log.
+
+<br><br>
+
+<a name="new_from_stage"></a>
+```lua
+EnvironmentLog.new_from_stage(stage) -> EnvironmentLog  
+```
+
+Creates a new environment log using a stage as a base,  
+automatically populating the log's properties and  
+setting the stage's `log_id` property.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`stage` | Stage | The stage to use as a base.
+
+<br><br>
+
+---
+
+## Instance Methods  
+
+<a name="print_properties"></a>
+```lua
+environmentLog:print_properties() -> nil  
+```
+
+Prints the environment log's properties.  
+
+**Parameters**  
+None
+
+<br><br>
+
+<a name="set_initial_camera_position"></a>
+```lua
+environmentLog:set_initial_camera_position(x, y) -> number  
+```
+
+Sets the initial position of the freecam view in the Logbook.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`x` | number | The initial x position.
+`y` | number | The initial y position.
