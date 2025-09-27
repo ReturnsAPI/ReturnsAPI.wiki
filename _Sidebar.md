@@ -21,6 +21,7 @@
     - [Language](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Language)
     - [LootPool](https://github.com/ReturnsAPI/ReturnsAPI/wiki/LootPool)
     - [Math](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Math)
+    - [ModOptions](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ModOptions)
     - [ReadOnly](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ReadOnly)
     - [RecalculateStats](https://github.com/ReturnsAPI/ReturnsAPI/wiki/RecalculateStats)
     - [Script](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Script)
