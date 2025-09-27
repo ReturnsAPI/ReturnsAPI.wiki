@@ -45,7 +45,7 @@ modOptionsCheckbox:add_setter(...) -> nil
 ```
 
 Add a function(s) to call when the checkbox is toggled.  
-The function **should return a bool value.**  
+The parameters for it are `value` (bool).  
 
 **Parameters**  
 Parameter | Type | Description
