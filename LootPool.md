@@ -186,13 +186,13 @@ Parameter | Type | Description
 
 <a name="roll"></a>
 ```lua
-lootPool:roll([required_loot_tags], [disallowed_loot_tags]) -> Item, number  
+lootPool:roll([required_loot_tags], [disallowed_loot_tags]) -> Item, Object  
 ```
 
 Rolls for a random item from the loot pool, taking  
 into account allowed and disallowed loot tags.  
   
-Returns the chosen Item and the `object_index` of its drop.  
+Returns the chosen Item and its pickup object.  
 
 **Parameters**  
 Parameter | Type | Description
