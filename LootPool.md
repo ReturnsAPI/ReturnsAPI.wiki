@@ -15,6 +15,7 @@
   * [`lootPool:add_equipment`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/LootPool#add_equipment)  
   * [`lootPool:remove_equipment`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/LootPool#remove_equipment)  
   * [`lootPool:roll`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/LootPool#roll)  
+  * [`lootPool:get_crate`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/LootPool#get_crate)  
 
 <br><br>
 
@@ -129,57 +130,57 @@ None
 
 <a name="add_item"></a>
 ```lua
-lootPool:add_item(item) -> nil  
+lootPool:add_item(...) -> nil  
 ```
 
-Adds an item to the loot pool.  
+Adds an item(s) to the loot pool.  
 
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`item` | Item | The item to add.
+`...` | Item(s) | A variable number of items. <br>Alternatively, a table may be provided.
 
 <br><br>
 
 <a name="remove_item"></a>
 ```lua
-lootPool:remove_item(item) -> nil  
+lootPool:remove_item(...) -> nil  
 ```
 
-Removes an item from the loot pool.  
+Removes an item(s) from the loot pool.  
 
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`item` | Item | The item to remove.
+`...` | Item(s) | A variable number of items. <br>Alternatively, a table may be provided.
 
 <br><br>
 
 <a name="add_equipment"></a>
 ```lua
-lootPool:add_equipment(equip) -> nil  
+lootPool:add_equipment(...) -> nil  
 ```
 
-Adds an equipment to the loot pool.  
+Adds (an) equipment to the loot pool.  
 
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`equip` | Equipment | The equipment to add.
+`...` | Equipment | A variable number of equipment. <br>Alternatively, a table may be provided.
 
 <br><br>
 
 <a name="remove_equipment"></a>
 ```lua
-lootPool:remove_equipment(equip) -> nil  
+lootPool:remove_equipment(...) -> nil  
 ```
 
-Removes an equipment from the loot pool.  
+Removes (an) equipment from the loot pool.  
 
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`equip` | Equipment | The equipment to remove.
+`...` | Equipment | A variable number of equipment. <br>Alternatively, a table may be provided.
 
 <br><br>
 
@@ -198,3 +199,15 @@ Parameter | Type | Description
 | - | - | -
 `[required_loot_tags]` | number or table | *Optional.* A bit sum of flags; the chosen item must have at least one. <br>Alternatively, table containing multiple flags can be provided. <br>`0` by default.
 `[disallowed_loot_tags]` | number or table | *Optional.* A bit sum of flags; the chosen item must not have any of these. <br>Alternatively, table containing multiple flags can be provided. <br>`0` by default.
+
+<br><br>
+
+<a name="get_crate"></a>
+```lua
+lootPool:get_crate() -> Object  
+```
+
+Returns the command crate associated with this loot pool.  
+
+**Parameters**  
+None
