@@ -16,16 +16,20 @@
     - [GM](https://github.com/ReturnsAPI/ReturnsAPI/wiki/GM)
     - [HitInfo](https://github.com/ReturnsAPI/ReturnsAPI/wiki/HitInfo)
     - [Initialize](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Initialize)
-    - [ItemTier](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ItemTier)
     - [Language](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Language)
-    - [LootPool](https://github.com/ReturnsAPI/ReturnsAPI/wiki/LootPool)
-    - [Math](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Math)
-    - [ReadOnly](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ReadOnly)
     - [RecalculateStats](https://github.com/ReturnsAPI/ReturnsAPI/wiki/RecalculateStats)
     - [Script](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Script)
-    - [Util](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util)
-    - [Vector](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Vector)
     - [Wrap](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Wrap)
+
+    </details>
+
+    <details open>
+    <summary>Utility</summary>
+
+    - [Util](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util)
+    - [Math](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Math)
+    - [Vector](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Vector)
+    - [ReadOnly](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ReadOnly)
 
     </details>
 
@@ -36,6 +40,16 @@
     - [List](https://github.com/ReturnsAPI/ReturnsAPI/wiki/List)
     - [Map](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Map)
     - [Struct](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Struct)
+
+    </details>
+
+    <details open>
+    <summary>Instances</summary>
+
+    - [Instance](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance)
+    - [Actor](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor)
+    - [Player](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Player)
+    - [Object](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Object)
 
     </details>
 
@@ -66,12 +80,10 @@
     </details>
 
     <details open>
-    <summary>Instances</summary>
+    <summary>Item-related</summary>
 
-    - [Instance](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance)
-    - [Actor](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor)
-    - [Player](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Player)
-    - [Object](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Object)
+    - [ItemTier](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ItemTier)
+    - [LootPool](https://github.com/ReturnsAPI/ReturnsAPI/wiki/LootPool)
 
     </details>
 
