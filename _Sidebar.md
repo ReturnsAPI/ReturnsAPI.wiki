@@ -11,7 +11,6 @@
     - [Color](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Color)
     - [DamageCalculate](https://github.com/ReturnsAPI/ReturnsAPI/wiki/DamageCalculate)
     - [DamageDodge](https://github.com/ReturnsAPI/ReturnsAPI/wiki/DamageDodge)
-    - [Draw](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Draw)
     - [EffectDisplay](https://github.com/ReturnsAPI/ReturnsAPI/wiki/EffectDisplay)
     - [Global](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Global)
     - [GM](https://github.com/ReturnsAPI/ReturnsAPI/wiki/GM)
