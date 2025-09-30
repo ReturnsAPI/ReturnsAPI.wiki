@@ -6,6 +6,9 @@
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/EnvironmentLog#static-methods)  
   * [`EnvironmentLog.new`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/EnvironmentLog#new)  
   * [`EnvironmentLog.new_from_stage`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/EnvironmentLog#new_from_stage)  
+  * [`EnvironmentLog.find`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/EnvironmentLog#find)  
+  * [`EnvironmentLog.find_all`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/EnvironmentLog#find_all)  
+  * [`EnvironmentLog.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/EnvironmentLog#wrap)  
 
 * [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/EnvironmentLog#instance-methods)  
   * [`environmentLog:print_properties`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/EnvironmentLog#print_properties)  
@@ -107,6 +110,54 @@ setting the stage's `log_id` property.
 Parameter | Type | Description
 | - | - | -
 `stage` | Stage | The stage to use as a base.
+
+<br><br>
+
+<a name="find"></a>
+```lua
+EnvironmentLog.find(identifier, [namespace]) -> EnvironmentLog or nil  
+```
+
+Searches for the specified environment log and returns it.  
+If no namespace is provided, searches in your mod's namespace first, and "ror" second.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`identifier` | string | The identifier to search for.
+`[namespace]` | string | *Optional.* The namespace to search in.
+
+<br><br>
+
+<a name="find_all"></a>
+```lua
+EnvironmentLog.find_all(filter, [property]) -> table  
+```
+
+Returns a table of environment logs matching the specified filter and property.  
+  
+**NOTE:** Filtering by a non-namespace property is *very slow*!  
+Try not to do that too much.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`filter` |  | The filter to search by.
+`[property]` | number | *Optional.* The property to check. <br>[`EnvironmentLog.Property.NAMESPACE`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/EnvironmentLog#Property) by default.
+
+<br><br>
+
+<a name="wrap"></a>
+```lua
+EnvironmentLog.wrap(id) -> EnvironmentLog  
+```
+
+Returns an EnvironmentLog wrapper containing the provided environment log ID.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`id` | number | The environment log ID to wrap.
 
 <br><br>
 

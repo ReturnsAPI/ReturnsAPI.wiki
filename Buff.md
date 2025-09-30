@@ -5,6 +5,9 @@
 
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Buff#static-methods)  
   * [`Buff.new`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Buff#new)  
+  * [`Buff.find`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Buff#find)  
+  * [`Buff.find_all`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Buff#find_all)  
+  * [`Buff.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Buff#wrap)  
 
 * [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Buff#instance-methods)  
   * [`buff:print_properties`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Buff#print_properties)  
@@ -91,6 +94,54 @@ or returns the existing one if it does.
 Parameter | Type | Description
 | - | - | -
 `identifier` | string | The identifier for the buff.
+
+<br><br>
+
+<a name="find"></a>
+```lua
+Buff.find(identifier, [namespace]) -> Buff or nil  
+```
+
+Searches for the specified buff and returns it.  
+If no namespace is provided, searches in your mod's namespace first, and "ror" second.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`identifier` | string | The identifier to search for.
+`[namespace]` | string | *Optional.* The namespace to search in.
+
+<br><br>
+
+<a name="find_all"></a>
+```lua
+Buff.find_all(filter, [property]) -> table  
+```
+
+Returns a table of buffs matching the specified filter and property.  
+  
+**NOTE:** Filtering by a non-namespace property is *very slow*!  
+Try not to do that too much.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`filter` |  | The filter to search by.
+`[property]` | number | *Optional.* The property to check. <br>[`Buff.Property.NAMESPACE`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Buff#Property) by default.
+
+<br><br>
+
+<a name="wrap"></a>
+```lua
+Buff.wrap(id) -> Buff  
+```
+
+Returns an Buff wrapper containing the provided buff ID.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`id` | number | The buff ID to wrap.
 
 <br><br>
 
