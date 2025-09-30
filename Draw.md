@@ -143,7 +143,7 @@ Property | Type | Description
 `yscale` | number | The vertical scaling factor. <br>`1` by default.  
 `rotation` | number | The rotation (in degrees). <br>`0` by default.  
 `color`/`colour` | color | The color to blend with. <br>`Color.WHITE` by default.  
-`alpha` | number | The opacity to draw at (from 0 to 1) <br>`1` by default.  
+`alpha` | number | The opacity to draw at (from 0 to 1). <br>`1` by default.  
 `region` | table | The region to draw the sprite within. <br>Pixels outside will be clipped. <br>Table order is `{x1, y1, x2, y2}`. <br>Unused by default. <br>**Mutually exclusive with `xscale`, `yscale`, `rotation`, and `color`**.  
 
 **Parameters**  
