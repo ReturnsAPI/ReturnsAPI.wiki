@@ -2,6 +2,7 @@
   * [`Util.print`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#print)  
   * [`Util.type`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#type)  
   * [`Util.tostring`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#tostring)  
+  * [`Util.log_hook`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#log_hook)  
   * [`Util.gm_trace`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#gm_trace)  
   * [`Util.bool`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#bool)  
   * [`Util.chance`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#chance)  
@@ -79,6 +80,30 @@ the original is saved as `lua_tostring()`.
 Parameter | Type | Description
 | - | - | -
 `value` |  | The value to make a string representation of.
+
+<br><br>
+
+<a name="log_hook"></a>
+```lua
+Util.log_hook(self, other, result, args) -> nil  
+```
+
+Prints the values of a script hook to the console.  
+  
+E.g.,  
+```lua  
+gm.post_script_hook(gm.constants.damager_calculate_damage, function(self, other, result, args)  
+    Util.log_hook(self, other, result, args)  
+end)  
+```  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`self` |  | The `self` argument of the hook.
+`other` |  | The `other` argument of the hook.
+`result` |  | The `result` argument of the hook.
+`args` |  | The `args` argument of the hook.
 
 <br><br>
 
