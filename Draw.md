@@ -5,6 +5,7 @@
   * [`Draw.triangle`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Draw#triangle)  
   * [`Draw.line`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Draw#line)  
   * [`Draw.point`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Draw#point)  
+  * [`Draw.sprite`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Draw#sprite)  
   * [`Draw.color`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Draw#color)  
   * [`Draw.alpha`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Draw#alpha)  
   * [`Draw.circle_precision`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Draw#circle_precision)  
@@ -124,6 +125,34 @@ Parameter | Type | Description
 `x` | number | The x coordinate.
 `y` | number | The y coordinate.
 `[color]` | color | *Optional.* The color of the shape. <br>Uses the current draw color by default.
+
+<br><br>
+
+<a name="sprite"></a>
+```lua
+Draw.sprite(sprite, subimage, x, y, [properties]) -> nil  
+```
+
+Draws a sprite.  
+  
+**Properties**  
+Property | Type | Description  
+| - | - | -  
+`xscale` | number | The horizontal scaling factor. <br>`1` by default.  
+`yscale` | number | The vertical scaling factor. <br>`1` by default.  
+`rotation` | number | The rotation (in degrees). <br>`0` by default.  
+`color`/`colour` | color | The color to blend with. <br>`Color.WHITE` by default.  
+`alpha` | number | The opacity to draw at (from 0 to 1) <br>`1` by default.  
+`region` | table | The region to draw the sprite within. <br>Pixels outside will be clipped. <br>Table order is `{x1, y1, x2, y2}`. <br>Unused by default. <br>**Mutually exclusive with `xscale`, `yscale`, `rotation`, and `color`**.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`sprite` | sprite | The sprite to draw
+`subimage` | number | The subimage of the sprite to draw.
+`x` | number | The x coordinate.
+`y` | number | The y coordinate.
+`[properties]` | table | *Optional.* A key-value table of drawing modifiers.
 
 <br><br>
 
