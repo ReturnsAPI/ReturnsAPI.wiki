@@ -42,12 +42,26 @@
     <details open>
     <summary>Class Arrays</summary>
 
+    - [Achievement](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Achievement)
+    - [ActorSkin](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ActorSkin)
+    - [ActorState](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ActorState)
+    - [Artifact](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Artifact)
     - [Buff](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Buff)
+    - [Difficulty](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Difficulty)
+    - [Elite](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Elite)
+    - [EndingType](https://github.com/ReturnsAPI/ReturnsAPI/wiki/EndingType)
     - [EnvironmentLog](https://github.com/ReturnsAPI/ReturnsAPI/wiki/EnvironmentLog)
     - [Equipment](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Equipment)
+    - [GameMode](https://github.com/ReturnsAPI/ReturnsAPI/wiki/GameMode)
+    - [InteractableCard](https://github.com/ReturnsAPI/ReturnsAPI/wiki/InteractableCard)
     - [Item](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item)
     - [ItemLog](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ItemLog)
+    - [MonsterCard](https://github.com/ReturnsAPI/ReturnsAPI/wiki/MonsterCard)
+    - [MonsterLog](https://github.com/ReturnsAPI/ReturnsAPI/wiki/MonsterLog)
+    - [Skill](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Skill)
     - [Stage](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Stage)
+    - [Survivor](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor)
+    - [SurvivorLog](https://github.com/ReturnsAPI/ReturnsAPI/wiki/SurvivorLog)
 
     </details>
 
