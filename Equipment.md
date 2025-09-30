@@ -132,7 +132,7 @@ Parameter | Type | Description
 
 <a name="wrap"></a>
 ```lua
-Equipment.wrap(equip_id) -> Equipment  
+Equipment.wrap(id) -> Equipment  
 ```
 
 Returns an Equipment wrapper containing the provided equipment ID.  
@@ -140,7 +140,7 @@ Returns an Equipment wrapper containing the provided equipment ID.
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`equip_id` | number | The equipment ID to wrap.
+`id` | number | The equipment ID to wrap.
 
 <br><br>
 

@@ -1,0 +1,127 @@
+* [**Enums**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/MonsterCard#enums)  
+  * [`MonsterCard.Property`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/MonsterCard#Property)  
+
+* [**Properties**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/MonsterCard#properties)  
+
+* [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/MonsterCard#static-methods)  
+  * [`MonsterCard.find`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/MonsterCard#find)  
+  * [`MonsterCard.find_all`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/MonsterCard#find_all)  
+  * [`MonsterCard.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/MonsterCard#wrap)  
+
+* [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/MonsterCard#instance-methods)  
+  * [`monsterCard:print_properties`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/MonsterCard#print_properties)  
+
+<br><br>
+
+---
+
+## Enums  
+
+<a name="Property"></a>
+```lua
+MonsterCard.Property = {
+    NAMESPACE          = 0  
+    IDENTIFIER         = 1  
+    SPAWN_TYPE         = 2  
+    SPAWN_COST         = 3  
+    OBJECT_ID          = 4  
+    IS_BOSS            = 5  
+    IS_NEW_ENEMY       = 6  
+    ELITE_LIST         = 7  
+    CAN_BE_BLIGHTED    = 8  
+}
+```
+
+<br><br>
+
+---
+
+## Properties  
+
+**Wrapper**  
+Property | Type | Description  
+| - | - | -  
+`value` | number | *Read-only.* The monster card ID being wrapped.  
+`RAPI` | string | *Read-only.* The wrapper name.  
+  
+<br>  
+  
+Property | Type | Description  
+| - | - | -  
+`namespace` | string | The namespace the monster card is in.  
+`identifier` | string | The identifier for the monster card within the namespace.  
+`spawn_type` | number |  
+`spawn_cost` | number |  
+`object_id` | number |  
+`is_boss` | bool |  
+`is_new_enemy` | bool |  
+`elite_list` | |  
+`can_be_blighted` | bool |  
+
+<br><br>
+
+---
+
+## Static Methods  
+
+<a name="find"></a>
+```lua
+MonsterCard.find(identifier, [namespace]) -> MonsterCard or nil  
+```
+
+Searches for the specified monster card and returns it.  
+If no namespace is provided, searches in your mod's namespace first, and "ror" second.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`identifier` | string | The identifier to search for.
+`[namespace]` | string | *Optional.* The namespace to search in.
+
+<br><br>
+
+<a name="find_all"></a>
+```lua
+MonsterCard.find_all(filter, [property]) -> table  
+```
+
+Returns a table of interactable cards matching the specified filter and property.  
+  
+**NOTE:** Filtering by a non-namespace property is *very slow*!  
+Try not to do that too much.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`filter` |  | The filter to search by.
+`[property]` | number | *Optional.* The property to check. <br>[`MonsterCard.Property.NAMESPACE`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/MonsterCard#Property) by default.
+
+<br><br>
+
+<a name="wrap"></a>
+```lua
+MonsterCard.wrap(id) -> MonsterCard  
+```
+
+Returns an MonsterCard wrapper containing the provided monster card ID.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`id` | number | The monster card ID to wrap.
+
+<br><br>
+
+---
+
+## Instance Methods  
+
+<a name="print_properties"></a>
+```lua
+monsterCard:print_properties() -> nil  
+```
+
+Prints the monster card's properties.  
+
+**Parameters**  
+None

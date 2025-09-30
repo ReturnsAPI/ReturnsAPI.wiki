@@ -195,7 +195,7 @@ None
 
 <a name="wrap"></a>
 ```lua
-Stage.wrap(stage_id) -> Stage  
+Stage.wrap(id) -> Stage  
 ```
 
 Returns a Stage wrapper containing the provided stage ID.  
@@ -203,7 +203,7 @@ Returns a Stage wrapper containing the provided stage ID.
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`stage_id` | number | The stage ID to wrap.
+`id` | number | The stage ID to wrap.
 
 <br><br>
 
