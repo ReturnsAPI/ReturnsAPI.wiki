@@ -35,15 +35,15 @@ __template.Property = {
 **Wrapper**  
 Property | Type | Description  
 | - | - | -  
-`value` | number | *Read-only.* The <class_lower> ID being wrapped.  
+`value` | number | *Read-only.* The CLASS_LOWER ID being wrapped.  
 `RAPI` | string | *Read-only.* The wrapper name.  
   
 <br>  
   
 Property | Type | Description  
 | - | - | -  
-`namespace` | string | The namespace the <class_lower> is in.  
-`identifier` | string | The identifier for the <class_lower> within the namespace.  
+`namespace` | string | The namespace the CLASS_LOWER is in.  
+`identifier` | string | The identifier for the CLASS_LOWER within the namespace.  
 `` | |  
 
 <br><br>
@@ -54,10 +54,10 @@ Property | Type | Description
 
 <a name="find"></a>
 ```lua
-__template.find(identifier, [namespace]) -> <class_capital> or nil  
+__template.find(identifier, [namespace]) -> CLASS_CAPITAL or nil  
 ```
 
-Searches for the specified <class_lower> and returns it.  
+Searches for the specified CLASS_LOWER and returns it.  
 If no namespace is provided, searches in your mod's namespace first, and "ror" second.  
 
 **Parameters**  
@@ -73,7 +73,7 @@ Parameter | Type | Description
 __template.find_all(filter, [property]) -> table  
 ```
 
-Returns a table of <class_lower>s matching the specified filter and property.  
+Returns a table of CLASS_LOWERs matching the specified filter and property.  
   
 **NOTE:** Filtering by a non-namespace property is *very slow*!  
 Try not to do that too much.  
@@ -82,21 +82,21 @@ Try not to do that too much.
 Parameter | Type | Description
 | - | - | -
 `filter` |  | The filter to search by.
-`[property]` | number | *Optional.* The property to check. <br>[`<class_capital>.Property.NAMESPACE`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/<class_capital>#Property) by default.
+`[property]` | number | *Optional.* The property to check. <br>[`CLASS_CAPITAL.Property.NAMESPACE`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/CLASS_CAPITAL#Property) by default.
 
 <br><br>
 
 <a name="wrap"></a>
 ```lua
-__template.wrap(id) -> <class_capital>  
+__template.wrap(id) -> CLASS_CAPITAL  
 ```
 
-Returns an <class_capital> wrapper containing the provided <class_lower> ID.  
+Returns an CLASS_CAPITAL wrapper containing the provided CLASS_LOWER ID.  
 
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`id` | number | The <class_lower> ID to wrap.
+`id` | number | The CLASS_LOWER ID to wrap.
 
 <br><br>
 
@@ -109,7 +109,7 @@ Parameter | Type | Description
 __template:print_properties() -> nil  
 ```
 
-Prints the <class_lower>'s properties.  
+Prints the CLASS_LOWER's properties.  
 
 **Parameters**  
 None
