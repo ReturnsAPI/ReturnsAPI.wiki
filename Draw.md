@@ -130,7 +130,7 @@ Parameter | Type | Description
 
 <a name="sprite"></a>
 ```lua
-Draw.sprite(sprite, subimage, x, y, [properties]) -> nil  
+Draw.sprite(sprite, x, y, [properties]) -> nil  
 ```
 
 Draws a sprite.  
@@ -138,6 +138,7 @@ Draws a sprite.
 **Properties**  
 Property | Type | Description  
 | - | - | -  
+`subimage` | number | The subimage of the sprite to draw. <br>`0` by default.  
 `xscale` | number | The horizontal scaling factor. <br>`1` by default.  
 `yscale` | number | The vertical scaling factor. <br>`1` by default.  
 `rotation` | number | The rotation (in degrees). <br>`0` by default.  
@@ -149,7 +150,6 @@ Property | Type | Description
 Parameter | Type | Description
 | - | - | -
 `sprite` | sprite | The sprite to draw
-`subimage` | number | The subimage of the sprite to draw.
 `x` | number | The x coordinate.
 `y` | number | The y coordinate.
 `[properties]` | table | *Optional.* A key-value table of drawing modifiers.
