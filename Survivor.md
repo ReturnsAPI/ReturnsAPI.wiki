@@ -10,8 +10,6 @@
 
 * [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor#instance-methods)  
   * [`survivor:@nameprint_properties`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor#@nameprint_properties)  
-  * [`survivor:set_stats_base`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor#set_stats_base)  
-  * [`survivor:set_stats_level`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor#set_stats_level)  
 
 <br><br>
 
@@ -177,31 +175,3 @@ Prints the survivor's properties.
 
 **Parameters**  
 None
-
-<br><br>
-
-<a name="set_stats_base"></a>
-```lua
-survivor:set_stats_base(values) -> nil  
-```
-
-Sets the base stats of the survivor.  
-
-**Parameters**  
-Parameter | Type | Description
-| - | - | -
-`values` | table | A key-value pair table of stats.
-
-<br><br>
-
-<a name="set_stats_level"></a>
-```lua
-survivor:set_stats_level(values) -> nil  
-```
-
-Sets the stats gained per level up for the survivor.  
-
-**Parameters**  
-Parameter | Type | Description
-| - | - | -
-`values` | table | A key-value pair table of stats.
