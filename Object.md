@@ -90,7 +90,7 @@ Property | Type | Description
 | - | - | -  
 `base` | number | The `object_index` of the "base" object used to create this one. <br>Only exists for custom objects.  
 `obj_depth` | number | The object depth.  
-`obj_sprite` | sprite | The object sprite.  
+`obj_sprite` | sprite | The object sprite ID.  
 `identifier` | string | The identifier for the object within the namespace.  
 `namespace` | string | The namespace the object is in.  
 `on_create` | number | The ID of the callback that runs when an instance of the object is created. <br>Only exists for custom objects.  

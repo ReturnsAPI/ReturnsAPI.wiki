@@ -16,7 +16,6 @@
   * [`item:create`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#create)  
   * [`item:set_sprite`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#set_sprite)  
   * [`item:set_tier`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#set_tier)  
-  * [`item:set_loot_tags`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#set_loot_tags)  
   * [`item:get_holding_actors`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#get_holding_actors)  
 
 <br><br>
@@ -103,7 +102,7 @@ Property | Type | Description
 `is_hidden` | bool |  
 `effect_display` | EffectDisplay |  
 `actor_component` | |  
-`loot_tags` | number | The sum of all loot tags applied to the item.  
+`loot_tags` | number | The *sum* of all loot tags applied to the item. <br>(E.g., `Item.LootTag.CATEGORY_DAMAGE + Item.LootTag.CATEGORY_HEALING` will add the damage and healing tags.)  
 `is_new_item` | bool | `true` for new vanilla items added in *Returns*.  
 
 <br><br>
@@ -233,20 +232,6 @@ loot pool (will remove from all previous loot pools).
 Parameter | Type | Description
 | - | - | -
 `tier` | number | The [tier](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ItemTier#constants) to set.
-
-<br><br>
-
-<a name="set_loot_tags"></a>
-```lua
-item:set_loot_tags(...) -> nil  
-```
-
-Sets the loot tags of the item.  
-
-**Parameters**  
-Parameter | Type | Description
-| - | - | -
-`...` | number(s) | A variable number of [loot tags](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#LootTag) to add. <br>Alternatively, a table may be provided.
 
 <br><br>
 

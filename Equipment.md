@@ -14,7 +14,6 @@
   * [`equipment:create`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Equipment#create)  
   * [`equipment:set_sprite`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Equipment#set_sprite)  
   * [`equipment:set_tier`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Equipment#set_tier)  
-  * [`equipment:set_loot_tags`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Equipment#set_loot_tags)  
   * [`equipment:is_passive`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Equipment#is_passive)  
   * [`equipment:set_passive`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Equipment#set_passive)  
 
@@ -202,20 +201,6 @@ loot pool (will remove from all previous loot pools).
 Parameter | Type | Description
 | - | - | -
 `tier` | number | The [tier](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ItemTier#constants) to set.
-
-<br><br>
-
-<a name="set_loot_tags"></a>
-```lua
-equipment:set_loot_tags(...) -> nil  
-```
-
-Sets the loot tags of the equipment.  
-
-**Parameters**  
-Parameter | Type | Description
-| - | - | -
-`...` | number(s) | A variable number of [loot tags](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#LootTag) to add. <br>Alternatively, a table may be provided.
 
 <br><br>
 
