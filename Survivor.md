@@ -10,6 +10,8 @@
 
 * [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor#instance-methods)  
   * [`survivor:@nameprint_properties`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor#@nameprint_properties)  
+  * [`survivor:set_stats_base`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor#set_stats_base)  
+  * [`survivor:set_stats_level`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor#set_stats_level)  
 
 <br><br>
 
@@ -102,11 +104,11 @@ Property | Type | Description
 `milestone_kills_1` | |  
 `milestone_items_1` | |  
 `milestone_stages_1` | |  
-`on_init` | number |  
-`on_step` | number |  
-`on_remove` | number |  
+`on_init` | number | The ID of the callback that runs when an instance of the survivor is created. <br>The callback function should have the argument `actor`.  
+`on_step` | number | The ID of the callback that runs when . <br>The callback function should have the arguments ``.  
+`on_remove` | number | The ID of the callback that runs when . <br>The callback function should have the arguments ``.  
 `is_secret` | bool |  
-`cape_offset` | |  
+`cape_offset` | Array | Stores the drawing offset for Prophet's Cape. <br>Array order: `x_offset, y_offset, x_offset_climbing, y_offset_climbing`  
 
 <br><br>
 
@@ -175,3 +177,31 @@ Prints the survivor's properties.
 
 **Parameters**  
 None
+
+<br><br>
+
+<a name="set_stats_base"></a>
+```lua
+survivor:set_stats_base(values) -> nil  
+```
+
+Sets the base stats of the survivor.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`values` | table | A key-value pair table of stats.
+
+<br><br>
+
+<a name="set_stats_level"></a>
+```lua
+survivor:set_stats_level(values) -> nil  
+```
+
+Sets the stats gained per level up for the survivor.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`values` | table | A key-value pair table of stats.
