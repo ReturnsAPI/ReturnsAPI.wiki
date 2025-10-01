@@ -13,6 +13,7 @@
   * [`survivor:print_properties`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor#print_properties)  
   * [`survivor:add_skill`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor#add_skill)  
   * [`survivor:remove_skill`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor#remove_skill)  
+  * [`survivor:remove_skill_at_index`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor#remove_skill_at_index)  
   * [`survivor:get_skills`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor#get_skills)  
 
 <br><br>
@@ -227,6 +228,21 @@ Parameter | Type | Description
 | - | - | -
 `slot` | number | The [slot](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Skill#slot) to remove from.
 `skill` | Skill | The skill to remove.
+
+<br><br>
+
+<a name="remove_skill_at_index"></a>
+```lua
+survivor:remove_skill_at_index(slot, index) -> nil  
+```
+
+Removes the skill at the given index from the specified slot.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`slot` | number | The [slot](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Skill#slot) to remove from.
+`index` | number | The index at which to remove, starting at `1`.
 
 <br><br>
 
