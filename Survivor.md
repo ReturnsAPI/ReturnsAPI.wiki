@@ -5,9 +5,9 @@
 
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor#static-methods)  
   * [`Survivor.new`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor#new)  
-  * [`Survivor.@namefind`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor#@namefind)  
-  * [`Survivor.@namefind_all`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor#@namefind_all)  
-  * [`Survivor.@namewrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor#@namewrap)  
+  * [`Survivor.find`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor#find)  
+  * [`Survivor.find_all`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor#find_all)  
+  * [`Survivor.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor#wrap)  
 
 * [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor#instance-methods)  
   * [`survivor:@nameprint_properties`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor#@nameprint_properties)  
@@ -107,8 +107,8 @@ Property | Type | Description
 `milestone_items_1` | |  
 `milestone_stages_1` | |  
 `on_init` | number | The ID of the callback that runs when an instance of the survivor is created. <br>The callback function should have the argument `actor`.  
-`on_step` | number | The ID of the callback that runs when . <br>The callback function should have the arguments ``.  
-`on_remove` | number | The ID of the callback that runs when . <br>The callback function should have the arguments ``.  
+`on_step` | number | The ID of the callback that runs when . <br>The callback function should have the arguments `(TODO)`.  
+`on_remove` | number | The ID of the callback that runs when . <br>The callback function should have the arguments `(TODO)`.  
 `is_secret` | bool |  
 `cape_offset` | Array | Stores the drawing offset for Prophet's Cape. <br>Array order: `x_offset, y_offset, x_offset_climbing, y_offset_climbing`  
 
@@ -125,6 +125,9 @@ Survivor.new(identifier) -> Survivor
 
 Creates a new survivor with the given identifier if it does not already exist,  
 or returns the existing one if it does.  
+  
+The survivor will have a placeholder skill created for each slot.  
+You can call [`survivor:get_skills( slot )[1]`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor#get_skills) to access them.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -133,9 +136,9 @@ Parameter | Type | Description
 
 <br><br>
 
-<a name="@namefind"></a>
+<a name="find"></a>
 ```lua
-Survivor.@namefind(identifier, [namespace]) -> Survivor or nil  
+Survivor.find(identifier, [namespace]) -> Survivor or nil  
 ```
 
 Searches for the specified survivor and returns it.  
@@ -149,9 +152,9 @@ Parameter | Type | Description
 
 <br><br>
 
-<a name="@namefind_all"></a>
+<a name="find_all"></a>
 ```lua
-Survivor.@namefind_all(filter, [property]) -> table  
+Survivor.find_all(filter, [property]) -> table  
 ```
 
 Returns a table of survivors matching the specified filter and property.  
@@ -167,9 +170,9 @@ Parameter | Type | Description
 
 <br><br>
 
-<a name="@namewrap"></a>
+<a name="wrap"></a>
 ```lua
-Survivor.@namewrap(id) -> Survivor  
+Survivor.wrap(id) -> Survivor  
 ```
 
 Returns an Survivor wrapper containing the provided survivor ID.  
@@ -222,7 +225,7 @@ Removes a skill from the specified slot.
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`slot` | number | The [slot](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Skill#slot) to add to.
+`slot` | number | The [slot](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Skill#slot) to remove from.
 `skill` | Skill | The skill to remove.
 
 <br><br>
@@ -232,7 +235,7 @@ Parameter | Type | Description
 survivor:get_skills(slot) -> table  
 ```
 
-Returns a table containing a list of skills belonging to the specified slot.  
+Returns a table containing a list of Skills belonging to the specified slot.  
 *Technical:* Returns a table copy of `survivor.skill_family_<slot>.elements`.  
 
 **Parameters**  

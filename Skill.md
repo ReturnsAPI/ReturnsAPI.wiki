@@ -5,6 +5,7 @@
 * [**Properties**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Skill#properties)  
 
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Skill#static-methods)  
+  * [`Skill.new`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Skill#new)  
   * [`Skill.find`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Skill#find)  
   * [`Skill.find_all`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Skill#find_all)  
   * [`Skill.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Skill#wrap)  
@@ -86,8 +87,8 @@ Property | Type | Description
 `token_description` | string |  
 `sprite` | sprite |  
 `subimage` | number |  
-`cooldown` | number |  
-`damage` | number |  
+`cooldown` | number | The base cooldown of the skill (in frames).  
+`damage` | number | The damage of the skill; `1` is 100% damage. <br>Does nothing if the skill/states themselves do not refer to it. <br>Can also be gotten using `GM.skill_get_damage( skill )`.  
 `max_stock` | number |  
 `start_with_stock` | bool |  
 `auto_restock` | |  
@@ -106,16 +107,31 @@ Property | Type | Description
 `does_change_activity_state` | |  
 `on_can_activate` | number |  
 `on_activate` | number |  
-`on_step` | number |  
+`on_step` | number | The ID of the callback that runs every frame. <br>The callback function should have the arguments `(TODO)`.  
 `on_equipped` | number |  
 `on_unequipped` | number |  
-`upgrade_skill` | |  
+`upgrade_skill` | number | The ID of the skill to upgrade to when picking up Ancient Scepter.  
 
 <br><br>
 
 ---
 
 ## Static Methods  
+
+<a name="new"></a>
+```lua
+Skill.new(identifier) -> Skill  
+```
+
+Creates a new skill with the given identifier if it does not already exist,  
+or returns the existing one if it does.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`identifier` | string | The identifier for the skill.
+
+<br><br>
 
 <a name="find"></a>
 ```lua
