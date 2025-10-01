@@ -1,5 +1,6 @@
 * [**Enums**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Skill#enums)  
   * [`Skill.Property`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Skill#Property)  
+  * [`Skill.Slot`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Skill#Slot)  
 
 * [**Properties**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Skill#properties)  
 
@@ -50,6 +51,16 @@ Skill.Property = {
     ON_EQUIPPED                    = 27  
     ON_UNEQUIPPED                  = 28  
     UPGRADE_SKILL                  = 29  
+}
+```
+
+<a name="Slot"></a>
+```lua
+Skill.Slot = {
+    PRIMARY      = 0  
+    SECONDARY    = 1  
+    UTILITY      = 2  
+    SPECIAL      = 3  
 }
 ```
 

@@ -4,12 +4,16 @@
 * [**Properties**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor#properties)  
 
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor#static-methods)  
+  * [`Survivor.new`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor#new)  
   * [`Survivor.@namefind`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor#@namefind)  
   * [`Survivor.@namefind_all`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor#@namefind_all)  
   * [`Survivor.@namewrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor#@namewrap)  
 
 * [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor#instance-methods)  
   * [`survivor:@nameprint_properties`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor#@nameprint_properties)  
+  * [`survivor:add_skill`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor#add_skill)  
+  * [`survivor:remove_skill`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor#remove_skill)  
+  * [`survivor:get_skills`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor#get_skills)  
 
 <br><br>
 
@@ -114,6 +118,21 @@ Property | Type | Description
 
 ## Static Methods  
 
+<a name="new"></a>
+```lua
+Survivor.new(identifier) -> Survivor  
+```
+
+Creates a new survivor with the given identifier if it does not already exist,  
+or returns the existing one if it does.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`identifier` | string | The identifier for the survivor.
+
+<br><br>
+
 <a name="@namefind"></a>
 ```lua
 Survivor.@namefind(identifier, [namespace]) -> Survivor or nil  
@@ -175,3 +194,48 @@ Prints the survivor's properties.
 
 **Parameters**  
 None
+
+<br><br>
+
+<a name="add_skill"></a>
+```lua
+survivor:add_skill(slot, skill) -> nil  
+```
+
+Adds a skill to the specified slot.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`slot` | number | The [slot](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Skill#slot) to add to.
+`skill` | Skill | The skill to add.
+
+<br><br>
+
+<a name="remove_skill"></a>
+```lua
+survivor:remove_skill(slot, skill) -> nil  
+```
+
+Removes a skill from the specified slot.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`slot` | number | The [slot](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Skill#slot) to add to.
+`skill` | Skill | The skill to remove.
+
+<br><br>
+
+<a name="get_skills"></a>
+```lua
+survivor:get_skills(slot) -> table  
+```
+
+Returns a table containing a list of skills belonging to the specified slot.  
+*Technical:* Returns a table copy of `survivor.skill_family_<slot>.elements`.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`slot` | number | The [slot](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Skill#slot) to get from.
