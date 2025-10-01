@@ -118,16 +118,14 @@ Parameter | Type | Description
 sprite:set_collision_mask(bbox_left, bbox_top, bbox_right, bbox_bottom) -> nil  
 ```
 
-Sets the collision mask of the sprite, relative to the origin.  
+Sets the collision mask of the sprite, relative to the top-left corner (0, 0).  
   
-E.g.,  
-- A negative `bbox_left` value means to the left of the origin.  
-- `bbox_left = -5` and `bbox_right = 5` would give a total width of `10` pixels, centered on the origin.  
+E.g., For a 16x16 `mySprite`, `mySprite:set_collision_mask(1, 1, 15, 15)` would reduce the hitbox by 1px on each side.  
 
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`bbox_left` | number | The left side, relative to the origin.
-`bbox_top` | number | The top side, relative to the origin.
-`bbox_right` | number | The right side, relative to the origin.
-`bbox_bottom` | number | The bottom side, relative to the origin.
+`bbox_left` | number | The left x.
+`bbox_top` | number | The top y.
+`bbox_right` | number | The right x.
+`bbox_bottom` | number | The bottom y.
