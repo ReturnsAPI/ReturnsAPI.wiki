@@ -25,6 +25,7 @@ Actor wrappers are "children" of [`Instance`](https://github.com/ReturnsAPI/Retu
   * [`actor:buff_count`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#buff_count)  
   * [`actor:queue_recalculate_stats`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#queue_recalculate_stats)  
   * [`actor:equipment_get`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#equipment_get)  
+  * [`actor:enter_state`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#enter_state)  
 
 <br><br>
 
@@ -370,3 +371,17 @@ Always `nil` for non-player actors.
 
 **Parameters**  
 None
+
+<br><br>
+
+<a name="enter_state"></a>
+```lua
+actor:enter_state(state) -> nil  
+```
+
+Sets a new state for the actor.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`state` | ActorState | The state to enter.

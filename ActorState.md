@@ -1,9 +1,11 @@
 * [**Enums**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ActorState#enums)  
   * [`ActorState.Property`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ActorState#Property)  
+  * [`ActorState.InterruptPriority`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ActorState#InterruptPriority)  
 
 * [**Properties**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ActorState#properties)  
 
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ActorState#static-methods)  
+  * [`ActorState.new`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ActorState#new)  
   * [`ActorState.find`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ActorState#find)  
   * [`ActorState.find_all`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ActorState#find_all)  
   * [`ActorState.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ActorState#wrap)  
@@ -34,6 +36,25 @@ ActorState.Property = {
 }
 ```
 
+<a name="InterruptPriority"></a>
+```lua
+ActorState.InterruptPriority = {
+    ANY                       = 0  
+    SKILL_INTERRUPT_PERIOD    = 1  
+    SKILL                     = 2  
+    PRIORITY_SKILL            = 3  
+    LEGACY_ACTIVITY_STATE     = 4  
+    CLIMB                     = 5  
+    PAIN                      = 6  
+    FROZEN                    = 7  
+    CHARGE                    = 8  
+    VEHICLE                   = 9  
+    BURROWED                  = 10  
+    SPAWN                     = 11  
+    TELEPORT                  = 12  
+}
+```
+
 <br><br>
 
 ---
@@ -52,9 +73,9 @@ Property | Type | Description
 | - | - | -  
 `namespace` | string | The namespace the state is in.  
 `identifier` | string | The identifier for the state within the namespace.  
-`on_enter` | number |  
-`on_exit` | number |  
-`on_step` | number |  
+`on_enter` | number | The ID of the callback that runs when the state is entered. <br>The callback function should have the arguments `actor, data`. <br>`data` is a persistent Struct created by the game.  
+`on_exit` | number | The ID of the callback that runs when the state is exited. <br>The callback function should have the arguments `actor, data`. <br>`data` is a persistent Struct created by the game.  
+`on_step` | number | The ID of the callback that runs every frame while in the state. <br>The callback function should have the arguments `actor, data`. <br>`data` is a persistent Struct created by the game.  
 `on_get_interrupt_priority` | number |  
 `callable_serialize` | |  
 `callable_deserialize` | |  
@@ -67,6 +88,21 @@ Property | Type | Description
 ---
 
 ## Static Methods  
+
+<a name="new"></a>
+```lua
+ActorState.new(identifier) -> ActorState  
+```
+
+Creates a new state with the given identifier if it does not already exist,  
+or returns the existing one if it does.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`identifier` | string | The identifier for the state.
+
+<br><br>
 
 <a name="find"></a>
 ```lua
