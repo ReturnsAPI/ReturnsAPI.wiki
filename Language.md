@@ -34,12 +34,23 @@ return {
 }  
 ```  
   
+---  
+  
+`gm.translate(token, ...)` will return the actual text of the localization token in the current language.  
+If the token's actual text has instances of `%s`, they will be replaced with the variable arguments in order.  
+  
+E.g.,  
+```lua  
+-- "foo.bar.baz" maps to "Hello %s!" in the language file.  
+  
+gm.translate("foo.bar.baz", "world")    --> "Hello world!"  
+```  
+  
 <br><br>
 
 ---
 
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Language#static-methods)  
-  * [`Language.translate_token`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Language#translate_token)  
   * [`Language.register_autoload`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Language#register_autoload)  
 
 <br><br>
@@ -47,21 +58,6 @@ return {
 ---
 
 ## Static Methods  
-
-<a name="translate_token"></a>
-```lua
-Language.translate_token(token) -> string  
-```
-
-Returns the actual text of the localization token in the current language,  
-or `token` if none is found.  
-
-**Parameters**  
-Parameter | Type | Description
-| - | - | -
-`token` | string | The localization token (e.g., `item.barbedWire.name`)
-
-<br><br>
 
 <a name="register_autoload"></a>
 ```lua
