@@ -207,6 +207,7 @@ survivor:add_skill(slot, skill) -> nil
 ```
 
 Adds a skill to the specified slot.  
+Does nothing if the skill is already present in that slot.  
 
 **Parameters**  
 Parameter | Type | Description
