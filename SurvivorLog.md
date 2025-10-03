@@ -4,6 +4,8 @@
 * [**Properties**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/SurvivorLog#properties)  
 
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/SurvivorLog#static-methods)  
+  * [`SurvivorLog.new`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/SurvivorLog#new)  
+  * [`SurvivorLog.new_from_survivor`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/SurvivorLog#new_from_survivor)  
   * [`SurvivorLog.find`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/SurvivorLog#find)  
   * [`SurvivorLog.find_all`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/SurvivorLog#find_all)  
   * [`SurvivorLog.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/SurvivorLog#wrap)  
@@ -85,6 +87,37 @@ Property | Type | Description
 ---
 
 ## Static Methods  
+
+<a name="new"></a>
+```lua
+SurvivorLog.new(identifier) -> SurvivorLog  
+```
+
+Creates a new survivor log with the given identifier if it does not already exist,  
+or returns the existing one if it does.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`identifier` | string | The identifier for the survivor log.
+
+<br><br>
+
+<a name="new_from_survivor"></a>
+```lua
+SurvivorLog.new_from_survivor(survivor) -> SurvivorLog  
+```
+
+Creates a new survivor log using an survivor as a base,  
+automatically populating the log's properties and  
+setting the survivor's `log_id` property.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`survivor` | Survivor | The survivor to use as a base.
+
+<br><br>
 
 <a name="find"></a>
 ```lua
