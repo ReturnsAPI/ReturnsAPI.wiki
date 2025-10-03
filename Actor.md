@@ -23,8 +23,9 @@ Actor wrappers are "children" of [`Instance`](https://github.com/ReturnsAPI/Retu
   * [`actor:buff_apply`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#buff_apply)  
   * [`actor:buff_remove`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#buff_remove)  
   * [`actor:buff_count`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#buff_count)  
-  * [`actor:queue_recalculate_stats`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#queue_recalculate_stats)  
   * [`actor:equipment_get`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#equipment_get)  
+  * [`actor:equipment_set`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#equipment_set)  
+  * [`actor:queue_recalculate_stats`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#queue_recalculate_stats)  
   * [`actor:enter_state`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#enter_state)  
 
 <br><br>
@@ -348,6 +349,32 @@ Parameter | Type | Description
 
 <br><br>
 
+<a name="equipment_get"></a>
+```lua
+actor:equipment_get() -> Equipment or nil  
+```
+
+Returns the actor's current equipment.  
+
+**Parameters**  
+None
+
+<br><br>
+
+<a name="equipment_set"></a>
+```lua
+actor:equipment_set(equip) -> nil  
+```
+
+Sets the actor's equipment.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`equip` | Equipment | The equipment to set. <br>If `-1`, removes equipment.
+
+<br><br>
+
 <a name="queue_recalculate_stats"></a>
 ```lua
 actor:queue_recalculate_stats() -> nil  
@@ -355,19 +382,6 @@ actor:queue_recalculate_stats() -> nil
 
 Queues the actor's stats to be recalculated next frame.  
 Prevents running `recalculate_stats` more than once per frame, so it's preferable over calling `recalculate_stats` directly.  
-
-**Parameters**  
-None
-
-<br><br>
-
-<a name="equipment_get"></a>
-```lua
-actor:equipment_get() -> Equipment or nil  
-```
-
-Returns the player's current equipment.  
-Always `nil` for non-player actors.  
 
 **Parameters**  
 None
