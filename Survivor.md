@@ -11,6 +11,8 @@
 
 * [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor#instance-methods)  
   * [`survivor:print_properties`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor#print_properties)  
+  * [`survivor:set_stats_base`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor#set_stats_base)  
+  * [`survivor:set_stats_level`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor#set_stats_level)  
   * [`survivor:add_skill`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor#add_skill)  
   * [`survivor:remove_skill`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor#remove_skill)  
   * [`survivor:remove_skill_at_index`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor#remove_skill_at_index)  
@@ -198,6 +200,54 @@ Prints the survivor's properties.
 
 **Parameters**  
 None
+
+<br><br>
+
+<a name="set_stats_base"></a>
+```lua
+survivor:set_stats_base(table) -> nil  
+```
+
+Sets the base stats for the survivor.  
+  
+**Valid stats**  
+Property | Type | Description  
+| - | - | -  
+`health` | number | `110` by default.  
+`damage` | number | `12` by default.  
+`regen` | number | `0.01` by default.  
+`armor` | number | `0` by default.  
+`attack_speed` | number | `1` by default.  
+`critical_chance` | number | `1` by default.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`table` | table | A key-value pair table containing stats to set.
+
+<br><br>
+
+<a name="set_stats_level"></a>
+```lua
+survivor:set_stats_level(table) -> nil  
+```
+
+Sets the stats gained per level up for the survivor.  
+  
+**Valid stats**  
+Property | Type | Description  
+| - | - | -  
+`health` | number | `32` by default.  
+`damage` | number | `3` by default.  
+`regen` | number | `0.002` by default.  
+`armor` | number | `2` by default.  
+`attack_speed` | number | `0` by default.  
+`critical_chance` | number | `0` by default.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`table` | table | A key-value pair table containing stats to set.
 
 <br><br>
 
