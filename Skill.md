@@ -1,6 +1,7 @@
 * [**Enums**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Skill#enums)  
   * [`Skill.Property`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Skill#Property)  
   * [`Skill.Slot`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Skill#Slot)  
+  * [`Skill.OverridePriority`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Skill#OverridePriority)  
 
 * [**Properties**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Skill#properties)  
 
@@ -62,6 +63,16 @@ Skill.Slot = {
     SECONDARY    = 1  
     UTILITY      = 2  
     SPECIAL      = 3  
+}
+```
+
+<a name="OverridePriority"></a>
+```lua
+Skill.OverridePriority = {
+    UPGRADE    = 0  
+    BOOSTED    = 1  
+    RELOAD     = 2  
+    CANCEL     = 3  
 }
 ```
 

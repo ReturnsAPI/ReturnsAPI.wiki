@@ -1,5 +1,6 @@
 * [**Enums**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ActorState#enums)  
   * [`ActorState.Property`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ActorState#Property)  
+  * [`ActorState.ActivityFlag`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ActorState#ActivityFlag)  
   * [`ActorState.InterruptPriority`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ActorState#InterruptPriority)  
 
 * [**Properties**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ActorState#properties)  
@@ -33,6 +34,15 @@ ActorState.Property = {
     IS_SKILL_STATE               = 8  
     IS_CLIMB_STATE               = 9  
     ACTIVITY_FLAGS               = 10  
+}
+```
+
+<a name="ActivityFlag"></a>
+```lua
+ActorState.ActivityFlag = {
+    NONE                 = 0  
+    ALLOW_ROPE_CANCEL    = 1  
+    ALLOW_AIM_TURN       = 2  
 }
 ```
 
