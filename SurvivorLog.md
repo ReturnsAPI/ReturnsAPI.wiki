@@ -12,6 +12,8 @@
 
 * [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/SurvivorLog#instance-methods)  
   * [`survivorLog:print_properties`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/SurvivorLog#print_properties)  
+  * [`survivorLog:set_stats_base`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/SurvivorLog#set_stats_base)  
+  * [`survivorLog:set_stats_level`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/SurvivorLog#set_stats_level)  
 
 <br><br>
 
@@ -180,3 +182,37 @@ Prints the survivor log's properties.
 
 **Parameters**  
 None
+
+<br><br>
+
+<a name="set_stats_base"></a>
+```lua
+survivorLog:set_stats_base(health, damage, regen, armor) -> nil  
+```
+
+Sets the base stats.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`health` | number | 
+`damage` | number | 
+`regen` | number | 
+`armor` | number | 
+
+<br><br>
+
+<a name="set_stats_level"></a>
+```lua
+survivorLog:set_stats_level(health, damage, regen, armor) -> nil  
+```
+
+Sets the stats gained per level up.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`health` | number | 
+`damage` | number | 
+`regen` | number | 
+`armor` | number | 
