@@ -1,3 +1,9 @@
+**[!]** The functionality of this class is subject to change in the future once a more accurate system is established.  
+  
+<br><br>
+
+---
+
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/RecalculateStats#static-methods)  
   * [`RecalculateStats.add`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/RecalculateStats#add)  
   * [`RecalculateStats.remove`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/RecalculateStats#remove)  
