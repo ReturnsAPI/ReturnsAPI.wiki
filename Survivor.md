@@ -13,6 +13,8 @@
   * [`survivor:print_properties`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor#print_properties)  
   * [`survivor:set_stats_base`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor#set_stats_base)  
   * [`survivor:set_stats_level`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor#set_stats_level)  
+  * [`survivor:get_stats_base`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor#get_stats_base)  
+  * [`survivor:get_stats_level`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor#get_stats_level)  
   * [`survivor:add_skill`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor#add_skill)  
   * [`survivor:remove_skill`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor#remove_skill)  
   * [`survivor:remove_skill_at_index`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor#remove_skill_at_index)  
@@ -248,6 +250,32 @@ Property | Type | Description
 Parameter | Type | Description
 | - | - | -
 `table` | table | A key-value pair table containing stats to set.
+
+<br><br>
+
+<a name="get_stats_base"></a>
+```lua
+survivor:get_stats_base() -> table or nil  
+```
+
+Returns the base stats for the survivor; valid stats are listed in [`set_stats_base`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor#set_stats_base).  
+Returns `nil` if `set_stats_base` was never called for the survivor.  
+
+**Parameters**  
+None
+
+<br><br>
+
+<a name="get_stats_level"></a>
+```lua
+survivor:get_stats_level() -> table or nil  
+```
+
+Returns the stats gained per level up for the survivor; valid stats are listed in [`set_stats_level`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor#set_stats_level).  
+Returns `nil` if `set_stats_level` was never called for the survivor.  
+
+**Parameters**  
+None
 
 <br><br>
 

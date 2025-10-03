@@ -13,6 +13,7 @@
   * [`Util.table_merge`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#table_merge)  
   * [`Util.table_append`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#table_append)  
   * [`Util.table_insert`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#table_insert)  
+  * [`Util.table_shallow_copy`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#table_shallow_copy)  
   * [`Util.table_to_string`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#table_to_string)  
   * [`Util.string_to_table`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#string_to_table)  
   * [`Util.setmetatable_gc`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#setmetatable_gc)  
@@ -268,6 +269,20 @@ Parameter | Type | Description
 | - | - | -
 `dest` | table | The original table to append to.
 `src` | table | The table to append.
+
+<br><br>
+
+<a name="table_shallow_copy"></a>
+```lua
+Util.table_shallow_copy(src) -> nil  
+```
+
+Returns a shallow copy of the table.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`src` | table | The table to copy.
 
 <br><br>
 
