@@ -4,6 +4,7 @@
 * [**Properties**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/MonsterCard#properties)  
 
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/MonsterCard#static-methods)  
+  * [`MonsterCard.new`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/MonsterCard#new)  
   * [`MonsterCard.find`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/MonsterCard#find)  
   * [`MonsterCard.find_all`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/MonsterCard#find_all)  
   * [`MonsterCard.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/MonsterCard#wrap)  
@@ -64,6 +65,21 @@ Property | Type | Description
 
 ## Static Methods  
 
+<a name="new"></a>
+```lua
+MonsterCard.new(identifier) -> MonsterCard  
+```
+
+Creates a new card with the given identifier if it does not already exist,  
+or returns the existing one if it does.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`identifier` | string | The identifier for the card.
+
+<br><br>
+
 <a name="find"></a>
 ```lua
 MonsterCard.find(identifier, [namespace]) -> MonsterCard or nil  
@@ -85,7 +101,7 @@ Parameter | Type | Description
 MonsterCard.find_all(filter, [property]) -> table  
 ```
 
-Returns a table of interactable cards matching the specified filter and property.  
+Returns a table of monster cards matching the specified filter and property.  
   
 **NOTE:** Filtering by a non-namespace property is *very slow*!  
 Try not to do that too much.  
