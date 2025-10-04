@@ -1,6 +1,7 @@
 Allows for calling a function before/after a game function.  
   
 **Callback arguments**  
+Argument | Type | Description  
 | - | - | -  
 `self` | Instance, Struct, or nil | The calling instance.  
 `other` | Instance, Struct, or nil | The "other" instance.  
