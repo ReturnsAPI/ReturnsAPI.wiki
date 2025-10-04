@@ -4,6 +4,7 @@
 * [**Properties**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/InteractableCard#properties)  
 
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/InteractableCard#static-methods)  
+  * [`InteractableCard.new`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/InteractableCard#new)  
   * [`InteractableCard.find`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/InteractableCard#find)  
   * [`InteractableCard.find_all`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/InteractableCard#find_all)  
   * [`InteractableCard.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/InteractableCard#wrap)  
@@ -65,6 +66,21 @@ Property | Type | Description
 ---
 
 ## Static Methods  
+
+<a name="new"></a>
+```lua
+InteractableCard.new(identifier) -> InteractableCard  
+```
+
+Creates a new card with the given identifier if it does not already exist,  
+or returns the existing one if it does.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`identifier` | string | The identifier for the card.
+
+<br><br>
 
 <a name="find"></a>
 ```lua
