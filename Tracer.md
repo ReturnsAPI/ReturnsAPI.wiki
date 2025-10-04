@@ -146,7 +146,7 @@ None
 tracer:set_callback(func) -> nil  
 ```
 
-Sets the function that gets called whenever the tracer spawns.  
+Sets the function that gets called while the tracer is drawn.  
 
 **Parameters**  
 Parameter | Type | Description
