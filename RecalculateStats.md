@@ -44,10 +44,10 @@ Parameter | Type | Description
 
 <a name="remove"></a>
 ```lua
-RecalculateStats.remove(id) -> nil  
+RecalculateStats.remove(id) -> function  
 ```
 
-Removes a registered stat recalculation function.  
+Removes and returns a registered stat recalculation function.  
 The ID is the one from [`RecalculateStats.add`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/RecalculateStats#add).  
 
 **Parameters**  

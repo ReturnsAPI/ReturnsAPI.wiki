@@ -174,10 +174,10 @@ Callback | Parameters
 
 <a name="remove"></a>
 ```lua
-Callback.remove(id) -> nil  
+Callback.remove(id) -> function  
 ```
 
-Removes a registered callback function.  
+Removes and returns a registered callback function.  
 The ID is the one from [`Callback.add`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#add).  
 
 **Parameters**  

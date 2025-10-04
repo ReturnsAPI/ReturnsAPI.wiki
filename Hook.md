@@ -1,6 +1,21 @@
+Allows for calling a function before/after a game function.  
+  
+**Callback arguments**  
+| - | - | -  
+`self` | Instance, Struct, or nil | The calling instance.  
+`other` | Instance, Struct, or nil | The "other" instance.  
+`result` | | The post-hook return value (`nil` for pre-hooks). <br>Get/set using `result.value`. <br>Can only be set in post-hooks.  
+`args` | table | The called game function's arguments. <br>Get/set using `args[i]`. <br>Can only be set in pre-hooks.  
+  
+In a pre-hook, returning `false` will prevent normal execution of the game function (post-hooks will still run).  
+  
+<br><br>
+
+---
+
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Hook#static-methods)  
-  * [`Hook.pre`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Hook#pre)  
-  * [`Hook.post`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Hook#post)  
+  * [`Hook.add_pre`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Hook#add_pre)  
+  * [`Hook.add_post`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Hook#add_post)  
   * [`Hook.remove`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Hook#remove)  
   * [`Hook.remove_all`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Hook#remove_all)  
 
@@ -10,57 +25,63 @@
 
 ## Static Methods  
 
-<a name="pre"></a>
+<a name="add_pre"></a>
 ```lua
-Hook.pre(script, fn, [priority]) -> number  
+Hook.add_pre(script, fn) -> number  
+Hook.add_pre(script, priority, fn) -> number  
 ```
 
-Registers a function under a game function pre-hook.  
+Registers a function under a game function pre-hook  
 Returns the unique ID of the registered function.  
   
-**Priority Convention**  
-To allow for a decent amount of space between priorities,  
-use the enum values in [`Callback.Priority`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#Priority).  
-If you need to be more specific than that, try to keep a distance of at least `100`.  
+*Technical:* Uses `gm.pre_script_hook` internally, passing auto-wrapped values.  
 
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`script` | string | The game function to hook.
+`script` | number | The game function to hook. <br>(E.g., `gm.constants.instance_number`)
 `fn` | function | The function to register. <br>The parameters for it are `self, other, result, args`.
-`[priority]` | number | *Optional.* The priority of the function. <br>Higher values run before lower ones; can be negative. <br>`Callback.Priority.NORMAL` (`0`) by default.
+
+Parameter | Type | Description
+| - | - | -
+`script` | number | The game function to hook. <br>(E.g., `gm.constants.instance_number`)
+`priority` | number | The priority of the function. <br>Higher values run before lower ones; can be negative. <br>`Callback.Priority.NORMAL` (`0`) by default.
+`fn` | function | The function to register. <br>The parameters for it are `self, other, result, args`.
 
 <br><br>
 
-<a name="post"></a>
+<a name="add_post"></a>
 ```lua
-Hook.post(script, fn, [priority]) -> number  
+Hook.add_post(script, fn) -> number  
+Hook.add_post(script, priority, fn) -> number  
 ```
 
-Registers a function under a game function post-hook.  
+Registers a function under a game function post-hook  
 Returns the unique ID of the registered function.  
   
-**Priority Convention**  
-To allow for a decent amount of space between priorities,  
-use the enum values in [`Callback.Priority`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#Priority).  
-If you need to be more specific than that, try to keep a distance of at least `100`.  
+*Technical:* Uses `gm.post_script_hook` internally, passing auto-wrapped values.  
 
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`script` | string | The game function to hook.
+`script` | number | The game function to hook. <br>(E.g., `gm.constants.instance_number`)
 `fn` | function | The function to register. <br>The parameters for it are `self, other, result, args`.
-`[priority]` | number | *Optional.* The priority of the function. <br>Higher values run before lower ones; can be negative. <br>`Callback.Priority.NORMAL` (`0`) by default.
+
+Parameter | Type | Description
+| - | - | -
+`script` | number | The game function to hook. <br>(E.g., `gm.constants.instance_number`)
+`priority` | number | The priority of the function. <br>Higher values run before lower ones; can be negative. <br>`Callback.Priority.NORMAL` (`0`) by default.
+`fn` | function | The function to register. <br>The parameters for it are `self, other, result, args`.
 
 <br><br>
 
 <a name="remove"></a>
 ```lua
-Hook.remove(id) -> nil  
+Hook.remove(id) -> function  
 ```
 
-Removes a registered hook function.  
-The ID is the one from [`Hook.pre`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Hook#pre) / [`Hook.post`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Hook#post).  
+Removes and returns a registered hook function.  
+The ID is the one from [`Hook.add_pre`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Hook#add_pre) / [`Hook.add_post`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Hook#add_post).  
 
 **Parameters**  
 Parameter | Type | Description

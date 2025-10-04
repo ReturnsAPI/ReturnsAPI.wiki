@@ -58,10 +58,10 @@ Parameter | Type | Description
 
 <a name="remove"></a>
 ```lua
-DamageDodge.remove(id) -> nil  
+DamageDodge.remove(id) -> function  
 ```
 
-Removes a registered DamageDodge function.  
+Removes and returns a registered DamageDodge function.  
 The ID is the one from [`DamageDodge.add`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/DamageDodge#add).  
 
 **Parameters**  

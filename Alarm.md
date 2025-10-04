@@ -36,10 +36,10 @@ Parameter | Type | Description
 
 <a name="remove"></a>
 ```lua
-Alarm.remove(id) -> nil  
+Alarm.remove(id) -> function  
 ```
 
-Removes an existing alarm.  
+Removes and returns an existing alarm.  
 The ID is the one from [`Alarm.add`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Alarm#add).  
 
 **Parameters**  

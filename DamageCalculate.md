@@ -40,10 +40,10 @@ Parameter | Type | Description
 
 <a name="remove"></a>
 ```lua
-DamageCalculate.remove(id) -> nil  
+DamageCalculate.remove(id) -> function  
 ```
 
-Removes a registered damage calculation function.  
+Removes and returns a registered damage calculation function.  
 The ID is the one from [`DamageCalculate.add`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/DamageCalculate#add).  
 
 **Parameters**  
