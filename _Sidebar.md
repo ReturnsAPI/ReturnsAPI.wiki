@@ -15,6 +15,7 @@
     - [Global](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Global)
     - [GM](https://github.com/ReturnsAPI/ReturnsAPI/wiki/GM)
     - [HitInfo](https://github.com/ReturnsAPI/ReturnsAPI/wiki/HitInfo)
+    - [Hook](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Hook)
     - [Initialize](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Initialize)
     - [Language](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Language)
     - [RecalculateStats](https://github.com/ReturnsAPI/ReturnsAPI/wiki/RecalculateStats)
