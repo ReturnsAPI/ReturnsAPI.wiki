@@ -87,6 +87,8 @@ Equipment.new(identifier) -> Equipment
 
 Creates a new equipment with the given identifier if it does not already exist,  
 or returns the existing one if it does.  
+  
+The equipment is automatically added to the loot pool `LootPool.EQUIPMENT`.  
 
 **Parameters**  
 Parameter | Type | Description
