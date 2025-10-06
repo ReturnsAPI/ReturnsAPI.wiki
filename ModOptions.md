@@ -8,6 +8,7 @@
 * [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ModOptions#instance-methods)  
   * [`modOptions:add_button`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ModOptions#add_button)  
   * [`modOptions:add_checkbox`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ModOptions#add_checkbox)  
+  * [`modOptions:add_dropdown`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ModOptions#add_dropdown)  
   * [`modOptions:find`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ModOptions#find)  
   * [`modOptions:find_all`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ModOptions#find_all)  
   * [`modOptions:remove`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ModOptions#remove)  
@@ -96,6 +97,20 @@ modOptions:add_checkbox(identifier) -> ModOptionsCheckbox
 ```
 
 Adds a [checkbox](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ModOptionsCheckbox) to the ModOptions.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`identifier` | string | The identifier for the element.
+
+<br><br>
+
+<a name="add_dropdown"></a>
+```lua
+modOptions:add_dropdown(identifier) -> ModOptionsDropdown  
+```
+
+Adds a [dropdown](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ModOptionsDropdown) to the ModOptions.  
 
 **Parameters**  
 Parameter | Type | Description
