@@ -2,6 +2,8 @@
   * [`Particle.System`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Particle#System)  
   * [`Particle.Shape`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Particle#Shape)  
 
+* [**Properties**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Particle#properties)  
+
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Particle#static-methods)  
   * [`Particle.new`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Particle#new)  
   * [`Particle.find`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Particle#find)  
@@ -51,6 +53,19 @@ Particle.Shape = {
     SNOW         = 13  
 }
 ```
+
+<br><br>
+
+---
+
+## Properties  
+
+**Wrapper**  
+Property | Type | Description  
+| - | - | -  
+`value` | number | *Read-only.* The particle ID being wrapped.  
+`namespace` | string | *Read-only.* The namespace the particle is in.  
+`identifier` | string | *Read-only.* The identifier for the particle within the namespace.  
 
 <br><br>
 

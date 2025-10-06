@@ -1,3 +1,5 @@
+* [**Properties**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Sound#properties)  
+
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Sound#static-methods)  
   * [`Sound.new`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Sound#new)  
   * [`Sound.find`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Sound#find)  
@@ -6,6 +8,19 @@
 
 * [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Sound#instance-methods)  
   * [`sound:play`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Sound#play)  
+
+<br><br>
+
+---
+
+## Properties  
+
+**Wrapper**  
+Property | Type | Description  
+| - | - | -  
+`value` | number | *Read-only.* The sound ID being wrapped.  
+`namespace` | string | *Read-only.* The namespace the sound is in.  
+`identifier` | string | *Read-only.* The identifier for the sound within the namespace.  
 
 <br><br>
 

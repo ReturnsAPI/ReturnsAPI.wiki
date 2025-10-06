@@ -1,3 +1,5 @@
+* [**Properties**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Sprite#properties)  
+
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Sprite#static-methods)  
   * [`Sprite.new`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Sprite#new)  
   * [`Sprite.find`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Sprite#find)  
@@ -8,6 +10,19 @@
   * [`sprite:set_origin`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Sprite#set_origin)  
   * [`sprite:set_speed`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Sprite#set_speed)  
   * [`sprite:set_collision_mask`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Sprite#set_collision_mask)  
+
+<br><br>
+
+---
+
+## Properties  
+
+**Wrapper**  
+Property | Type | Description  
+| - | - | -  
+`value` | number | *Read-only.* The sprite ID being wrapped.  
+`namespace` | string | *Read-only.* The namespace the sprite is in.  
+`identifier` | string | *Read-only.* The identifier for the sprite within the namespace.  
 
 <br><br>
 
