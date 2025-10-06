@@ -14,6 +14,9 @@
   * [`particle:create`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Particle#create)  
   * [`particle:create_color`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Particle#create_color)  
   * [`particle:get_identifier`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Particle#get_identifier)  
+  * [`particle:}`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Particle#})  
+
+* [**Particle Property Setters**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Particle#particle-property-setters)  
 
 <br><br>
 
@@ -191,3 +194,59 @@ Returns the identifier of the particle.
 
 **Parameters**  
 None
+
+<br><br>
+
+<a name="}"></a>
+```lua
+particle:}(x, y, [count], [system]) -> nil  
+```
+
+Spawns particles at the specified location.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`x` | number | The x coordinate to spawn at.
+`y` | number | The y coordinate to spawn at.
+`[count]` | number | *Optional.* The number of particles to spawn. <br>`1` by default.
+`[system]` | number | *Optional.* The [particle system](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Particle#System) to use. <br>`Particle.System.ABOVE` by default.
+
+<br><br>
+
+---
+
+## Particle Property Setters  
+
+See the relevant [GameMaker documentation page](https://manual.gamemaker.io/lts/en/GameMaker_Language/GML_Reference/Drawing/Particles/Particle_Types/Particle_Types.htm) for more info.  
+  
+```lua  
+particle:set_shape  
+particle:set_sprite  
+particle:set_subimage  
+  
+particle:set_size  
+particle:set_size_x  
+particle:set_size_y  
+particle:set_scale  
+  
+particle:set_speed  
+particle:set_direction  
+particle:set_gravity  
+particle:set_orientation  
+  
+particle:set_color_mix  
+particle:set_color_rgb  
+particle:set_color_hsv  
+particle:set_color1  
+particle:set_color2  
+particle:set_color3  
+particle:set_alpha1  
+particle:set_alpha2  
+particle:set_alpha3  
+particle:set_blend  
+  
+particle:set_life  
+particle:set_step  
+particle:set_death  
+```  
