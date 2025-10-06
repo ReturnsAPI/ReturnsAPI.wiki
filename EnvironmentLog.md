@@ -198,6 +198,7 @@ environmentLog:set_hidden(bool) -> nil
 ```
 
 Sets whether or not the log is hidden in Logbook until acquired.  
+  
 *Technical:* Toggles `is_secret` and moves the log position.  
 
 **Parameters**  

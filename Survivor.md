@@ -331,6 +331,7 @@ survivor:get_skills(slot) -> table
 ```
 
 Returns a table containing a list of Skills belonging to the specified slot.  
+  
 *Technical:* Returns a table copy of `survivor.skill_family_<slot>.elements`.  
 
 **Parameters**  

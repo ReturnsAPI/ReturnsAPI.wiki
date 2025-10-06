@@ -17,6 +17,10 @@
   * [`item:set_sprite`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#set_sprite)  
   * [`item:set_tier`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#set_tier)  
   * [`item:get_holding_actors`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#get_holding_actors)  
+  * [`item:is_loot`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#is_loot)  
+  * [`item:toggle_loot`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#toggle_loot)  
+  * [`item:get_loot_pools`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#get_loot_pools)  
+  * [`item:get_available_loot_pools`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#get_available_loot_pools)  
 
 <br><br>
 
@@ -241,6 +245,59 @@ item:get_holding_actors() -> table
 ```
 
 Returns a table of all actors that currently hold at least 1 stack of the item.  
+
+**Parameters**  
+None
+
+<br><br>
+
+<a name="is_loot"></a>
+```lua
+item:is_loot() -> bool  
+```
+
+Returns `true` if the item is available as a drop in at least one loot pool.  
+
+**Parameters**  
+None
+
+<br><br>
+
+<a name="toggle_loot"></a>
+```lua
+item:toggle_loot(bool) -> nil  
+```
+
+Toggles whether or not the item is available to drop from the loot pools it's in.  
+  
+*Technical:* When `gm.run_update_available_loot` is called, the item is removed  
+from all `available_drop_pool`s if toggled off; `drop_pool` is *not* modified.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`bool` | bool | `true` - The item can drop as loot. <br>`false` - The item cannot drop as loot.
+
+<br><br>
+
+<a name="get_loot_pools"></a>
+```lua
+item:get_loot_pools() -> table  
+```
+
+Returns a table of all [LootPools](https://github.com/ReturnsAPI/ReturnsAPI/wiki/LootPools) the item is in, ignoring [`toggle_loot`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#toggle_loot).  
+
+**Parameters**  
+None
+
+<br><br>
+
+<a name="get_available_loot_pools"></a>
+```lua
+item:get_available_loot_pools() -> table  
+```
+
+Returns a table of all [LootPools](https://github.com/ReturnsAPI/ReturnsAPI/wiki/LootPools) the item is available to drop from.  
 
 **Parameters**  
 None

@@ -16,6 +16,10 @@
   * [`equipment:set_tier`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Equipment#set_tier)  
   * [`equipment:is_passive`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Equipment#is_passive)  
   * [`equipment:set_passive`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Equipment#set_passive)  
+  * [`equipment:is_loot`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Equipment#is_loot)  
+  * [`equipment:toggle_loot`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Equipment#toggle_loot)  
+  * [`equipment:get_loot_pools`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Equipment#get_loot_pools)  
+  * [`equipment:get_available_loot_pools`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Equipment#get_available_loot_pools)  
 
 <br><br>
 
@@ -229,3 +233,56 @@ Sets whether or not the equipment is passive (i.e., cannot be activated).
 Parameter | Type | Description
 | - | - | -
 `bool` | bool | `true` (passive) or `false` (active)
+
+<br><br>
+
+<a name="is_loot"></a>
+```lua
+equipment:is_loot() -> bool  
+```
+
+Returns `true` if the equipment is available as a drop in at least one loot pool.  
+
+**Parameters**  
+None
+
+<br><br>
+
+<a name="toggle_loot"></a>
+```lua
+equipment:toggle_loot(bool) -> nil  
+```
+
+Toggles whether or not the equipment is available to drop from the loot pools it's in.  
+  
+*Technical:* When `gm.run_update_available_loot` is called, the equipment is removed  
+from all `available_drop_pool`s if toggled off; `drop_pool` is *not* modified.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`bool` | bool | `true` - The equipment can drop as loot. <br>`false` - The equipment cannot drop as loot.
+
+<br><br>
+
+<a name="get_loot_pools"></a>
+```lua
+equipment:get_loot_pools() -> table  
+```
+
+Returns a table of all [LootPools](https://github.com/ReturnsAPI/ReturnsAPI/wiki/LootPools) the equipment is in, ignoring [`toggle_loot`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Equipment#toggle_loot).  
+
+**Parameters**  
+None
+
+<br><br>
+
+<a name="get_available_loot_pools"></a>
+```lua
+equipment:get_available_loot_pools() -> table  
+```
+
+Returns a table of all [LootPools](https://github.com/ReturnsAPI/ReturnsAPI/wiki/LootPools) the equipment is available to drop from.  
+
+**Parameters**  
+None

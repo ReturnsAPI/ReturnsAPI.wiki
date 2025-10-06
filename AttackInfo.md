@@ -61,6 +61,7 @@ attackInfo:use_raw_damage() -> nil
 
 If called, treats the attack's damage as a raw value,  
 instead of having been multiplied as a damage coefficient.  
+  
 *Technical:* Divides `damage` by `parent.damage`.  
 
 **Parameters**  
@@ -100,6 +101,7 @@ attackInfo:set_critical(bool) -> nil
 ```
 
 Sets whether or not this attack is a critical hit.  
+  
 *Technical:* Multiplies/divides `damage` by 2 alongside setting `critical`.  
 
 **Parameters**  
