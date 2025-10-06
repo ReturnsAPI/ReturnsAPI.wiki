@@ -44,6 +44,31 @@ Property | Type | Description
 | - | - | -  
 `value` | number | *Read-only.* The ID of the loot pool.  
 `RAPI` | string | *Read-only.* The wrapper name.  
+  
+<br>  
+  
+Property | Type | Description  
+| - | - | -  
+`namespace` | string | The namespace the loot pool is in.  
+`identifier` | string | The identifier for the loot pool within the namespace.  
+`drop_pool` | number | List containing item/equipment `object_id`s that may appear as drops.  
+`available_drop_pool` | number | List containing item/equipment `object_id`s that may appear as drops. <br>Populated on run creation from `drop_pool` and is what's actually used.  
+`item_tier` | number | The associated item tier.  
+`is_equipment_pool` | bool | Whether or not this pool is marked as dropping equipment. <br>`false` by default.  
+  
+<br>  
+  
+The following modify the generated command crate.  
+(Not available for vanilla LootPools.)  
+  
+Property | Type | Description  
+| - | - | -  
+`crate_sprite` | sprite | The sprite ID of the crate.  
+`crate_sprite_death` | sprite | The sprite ID of the crate after use.  
+`crate_outline_index_inactive` | number |  
+`crate_outline_index_active` | number |  
+`crate_sprite_ping` | sprite |  
+`crate_col_index` | number |  
 
 <br><br>
 
@@ -207,7 +232,7 @@ Parameter | Type | Description
 lootPool:get_crate() -> Object  
 ```
 
-Returns the command crate associated with this loot pool.  
+Returns the command crate that was generated alongside this loot pool.  
 
 **Parameters**  
 None
