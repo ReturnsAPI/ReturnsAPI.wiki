@@ -14,7 +14,6 @@
   * [`particle:create`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Particle#create)  
   * [`particle:create_color`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Particle#create_color)  
   * [`particle:get_identifier`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Particle#get_identifier)  
-  * [`particle:}`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Particle#})  
 
 * [**Particle Property Setters**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Particle#particle-property-setters)  
 
@@ -194,23 +193,6 @@ Returns the identifier of the particle.
 
 **Parameters**  
 None
-
-<br><br>
-
-<a name="}"></a>
-```lua
-particle:}(x, y, [count], [system]) -> nil  
-```
-
-Spawns particles at the specified location.  
-
-**Parameters**  
-Parameter | Type | Description
-| - | - | -
-`x` | number | The x coordinate to spawn at.
-`y` | number | The y coordinate to spawn at.
-`[count]` | number | *Optional.* The number of particles to spawn. <br>`1` by default.
-`[system]` | number | *Optional.* The [particle system](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Particle#System) to use. <br>`Particle.System.ABOVE` by default.
 
 <br><br>
 
