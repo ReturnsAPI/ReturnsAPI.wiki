@@ -53,10 +53,11 @@ Parameter | Type | Description
 
 <a name="read"></a>
 ```lua
-file:read() -> table  
+file:read() -> table or nil  
 ```
 
 Loads the stored data from the file.  
+Returns `nil` if the file does not exist.  
 
 **Parameters**  
 None
