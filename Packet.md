@@ -69,7 +69,7 @@ packet:send_to_all([...]) -> nil
 
 Sends a packet message to all clients.  
   
-**Must be called as host.**  
+**Can be called as host or client.**  
 
 **Parameters**  
 Parameter | Type | Description
