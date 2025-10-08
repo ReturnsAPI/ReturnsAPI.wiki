@@ -68,7 +68,8 @@ packet:send_to_all([...]) -> nil
 ```
 
 Sends a packet message to all clients.  
-Must be called as host.  
+  
+**Must be called as host.**  
 
 **Parameters**  
 Parameter | Type | Description
@@ -83,7 +84,8 @@ packet:send_direct(target, [...]) -> nil
 ```
 
 Sends a packet message to a specific client.  
-Must be called as host.  
+  
+**Must be called as host.**  
 
 **Parameters**  
 Parameter | Type | Description
@@ -99,7 +101,9 @@ packet:send_exclude(target, [...]) -> nil
 ```
 
 Sends a packet message all clients *except* a specific one.  
-Must be called as host.  
+Usually called by the host in the deserializer by passing `player` as `target`.  
+  
+**Must be called as host.**  
 
 **Parameters**  
 Parameter | Type | Description
@@ -115,7 +119,8 @@ packet:send_to_host([...]) -> nil
 ```
 
 Sends a packet message to the host.  
-Must be called as client.  
+  
+**Must be called as client.**  
 
 **Parameters**  
 Parameter | Type | Description
