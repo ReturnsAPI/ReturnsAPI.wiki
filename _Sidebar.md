@@ -12,7 +12,6 @@
     - [DamageCalculate](https://github.com/ReturnsAPI/ReturnsAPI/wiki/DamageCalculate)
     - [DamageDodge](https://github.com/ReturnsAPI/ReturnsAPI/wiki/DamageDodge)
     - [EffectDisplay](https://github.com/ReturnsAPI/ReturnsAPI/wiki/EffectDisplay)
-    - [File](https://github.com/ReturnsAPI/ReturnsAPI/wiki/File)
     - [Global](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Global)
     - [GM](https://github.com/ReturnsAPI/ReturnsAPI/wiki/GM)
     - [HitInfo](https://github.com/ReturnsAPI/ReturnsAPI/wiki/HitInfo)
@@ -21,6 +20,7 @@
     - [Language](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Language)
     - [RecalculateStats](https://github.com/ReturnsAPI/ReturnsAPI/wiki/RecalculateStats)
     - [Script](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Script)
+    - [TOML](https://github.com/ReturnsAPI/ReturnsAPI/wiki/TOML)
     - [Wrap](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Wrap)
 
     </details>
