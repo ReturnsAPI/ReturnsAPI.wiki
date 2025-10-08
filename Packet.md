@@ -52,7 +52,7 @@ packet:set_serializers(serializer, deserializer) -> nil
 
 Set the serialization and deserialization functions for the packet.  
 The arguments for the serializer are `buffer, <variable number of arguments>`.  
-The arguments for the deserializer are `buffer, player` (i.e., the game client who send the packet).  
+The arguments for the deserializer are `buffer, player` (i.e., the game client who sent the packet).  
 
 **Parameters**  
 Parameter | Type | Description
