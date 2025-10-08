@@ -113,5 +113,6 @@
     - [ModOptions](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ModOptions)
     - [ModOptionsButton](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ModOptionsButton)
     - [ModOptionsCheckbox](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ModOptionsCheckbox)
+    - [ModOptionsDropdown](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ModOptionsDropdown)
 
     </details>
