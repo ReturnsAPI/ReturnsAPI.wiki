@@ -40,17 +40,17 @@ To allow for a decent amount of space between priorities,
 use the enum values in [`Callback.Priority`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#Priority).  
 If you need to be more specific than that, try to keep a distance of at least `100`.  
   
-*Technical:* Uses `gm.pre_script_hook` internally, passing auto-wrapped values.  
+*Technical:* Uses `gm.pre_script_hook` (script) or `gm.pre_code_execute` (object) internally, passing auto-wrapped values.  
 
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`script` | number | The game function to hook. <br>(E.g., `gm.constants.instance_number`)
-`fn` | function | The function to register. <br>The parameters for it are `self, other, result, args`.
+`script` | number or string | The game function to hook. <br>(E.g., `gm.constants.instance_number`, `"gml_Object_oOptionsMenu_Create_0"`, etc.)
+`fn` | function | The function to register. <br>The parameters for it are `self, other, result, args` for script hooks, <br>and `self, other` for object hooks.
 
 Parameter | Type | Description
 | - | - | -
-`script` | number | The game function to hook. <br>(E.g., `gm.constants.instance_number`)
+`script` | number or string | The game function to hook. <br>(E.g., `gm.constants.instance_number`, `"gml_Object_oOptionsMenu_Create_0"`, etc.)
 `priority` | number | The priority of the function. <br>Higher values run before lower ones; can be negative. <br>`Callback.Priority.NORMAL` (`0`) by default.
 `fn` | function | The function to register. <br>The parameters for it are `self, other, result, args`.
 
@@ -70,17 +70,17 @@ To allow for a decent amount of space between priorities,
 use the enum values in [`Callback.Priority`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#Priority).  
 If you need to be more specific than that, try to keep a distance of at least `100`.  
   
-*Technical:* Uses `gm.post_script_hook` internally, passing auto-wrapped values.  
+*Technical:* Uses `gm.post_script_hook` (script) or `gm.post_code_execute` (object) internally, passing auto-wrapped values.  
 
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`script` | number | The game function to hook. <br>(E.g., `gm.constants.instance_number`)
-`fn` | function | The function to register. <br>The parameters for it are `self, other, result, args`.
+`script` | number or string | The game function to hook. <br>(E.g., `gm.constants.instance_number`, `"gml_Object_oOptionsMenu_Create_0"`, etc.)
+`fn` | function | The function to register. <br>The parameters for it are `self, other, result, args` for script hooks, <br>and `self, other` for object hooks.
 
 Parameter | Type | Description
 | - | - | -
-`script` | number | The game function to hook. <br>(E.g., `gm.constants.instance_number`)
+`script` | number or string | The game function to hook. <br>(E.g., `gm.constants.instance_number`, `"gml_Object_oOptionsMenu_Create_0"`, etc.)
 `priority` | number | The priority of the function. <br>Higher values run before lower ones; can be negative. <br>`Callback.Priority.NORMAL` (`0`) by default.
 `fn` | function | The function to register. <br>The parameters for it are `self, other, result, args`.
 
