@@ -62,7 +62,7 @@ Alarm.remove(id) -> function
 ```
 
 Removes and returns an existing alarm.  
-The ID is the one from [`Alarm.add`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Alarm#add).  
+The ID is the one from [`Alarm.add`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Alarm#add) /@link {`Alarm.add_nopause` | Alarm#add_nopause}.  
 
 **Parameters**  
 Parameter | Type | Description
