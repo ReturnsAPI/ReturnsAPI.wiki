@@ -21,6 +21,7 @@
   * [`item:toggle_loot`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#toggle_loot)  
   * [`item:get_loot_pools`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#get_loot_pools)  
   * [`item:get_available_loot_pools`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#get_available_loot_pools)  
+  * [`item:get_achievement`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#get_achievement)  
 
 <br><br>
 
@@ -298,6 +299,19 @@ item:get_available_loot_pools() -> table
 ```
 
 Returns a table of all [LootPools](https://github.com/ReturnsAPI/ReturnsAPI/wiki/LootPools) the item is available to drop from.  
+
+**Parameters**  
+None
+
+<br><br>
+
+<a name="get_achievement"></a>
+```lua
+item:get_achievement() -> Achievement  
+```
+
+Returns the associated [Achievement](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Achievement) if it exists,  
+or an invalid Achievement if it does not.  
 
 **Parameters**  
 None

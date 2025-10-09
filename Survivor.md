@@ -19,6 +19,7 @@
   * [`survivor:remove_skill`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor#remove_skill)  
   * [`survivor:remove_skill_at_index`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor#remove_skill_at_index)  
   * [`survivor:get_skills`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor#get_skills)  
+  * [`survivor:get_achievement`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor#get_achievement)  
 
 <br><br>
 
@@ -338,3 +339,16 @@ Returns a table containing a list of Skills belonging to the specified slot.
 Parameter | Type | Description
 | - | - | -
 `slot` | number | The [slot](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Skill#slot) to get from.
+
+<br><br>
+
+<a name="get_achievement"></a>
+```lua
+survivor:get_achievement() -> Achievement  
+```
+
+Returns the associated [Achievement](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Achievement) if it exists,  
+or an invalid Achievement if it does not.  
+
+**Parameters**  
+None

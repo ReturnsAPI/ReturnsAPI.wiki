@@ -16,6 +16,8 @@
   * [`achievement:set_unlock_item`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Achievement#set_unlock_item)  
   * [`achievement:set_unlock_skill`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Achievement#set_unlock_skill)  
   * [`achievement:set_unlock_survivor`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Achievement#set_unlock_survivor)  
+  * [`achievement:is_unlocked`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Achievement#is_unlocked)  
+  * [`achievement:is_unlocked_any`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Achievement#is_unlocked_any)  
   * [`achievement:add_progress`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Achievement#add_progress)  
 
 <br><br>
@@ -253,6 +255,30 @@ Associates the achievement with a survivor.
 Parameter | Type | Description
 | - | - | -
 `survivor` | Survivor | The survivor to associate with.
+
+<br><br>
+
+<a name="is_unlocked"></a>
+```lua
+achievement:is_unlocked() -> bool  
+```
+
+Returns `true` if the achievement is unlocked for this player.  
+
+**Parameters**  
+None
+
+<br><br>
+
+<a name="is_unlocked_any"></a>
+```lua
+achievement:is_unlocked_any() -> bool  
+```
+
+Returns `true` if the achievement is unlocked for any player in multiplayer.  
+
+**Parameters**  
+None
 
 <br><br>
 

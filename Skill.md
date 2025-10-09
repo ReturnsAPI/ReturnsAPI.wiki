@@ -13,6 +13,7 @@
 
 * [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Skill#instance-methods)  
   * [`skill:print_properties`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Skill#print_properties)  
+  * [`skill:get_achievement`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Skill#get_achievement)  
 
 <br><br>
 
@@ -202,6 +203,21 @@ skill:print_properties() -> nil
 ```
 
 Prints the skill's properties.  
+
+**Parameters**  
+None
+
+<br><br>
+
+<a name="get_achievement"></a>
+```lua
+skill:get_achievement() -> Achievement  
+```
+
+(TODO)  
+  
+Returns the associated [Achievement](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Achievement) if it exists,  
+or an invalid Achievement if it does not.  
 
 **Parameters**  
 None

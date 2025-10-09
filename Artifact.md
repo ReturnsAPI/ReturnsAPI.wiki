@@ -10,6 +10,7 @@
 
 * [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Artifact#instance-methods)  
   * [`artifact:print_properties`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Artifact#print_properties)  
+  * [`artifact:get_achievement`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Artifact#get_achievement)  
 
 <br><br>
 
@@ -124,6 +125,19 @@ artifact:print_properties() -> nil
 ```
 
 Prints the artifact's properties.  
+
+**Parameters**  
+None
+
+<br><br>
+
+<a name="get_achievement"></a>
+```lua
+artifact:get_achievement() -> Achievement  
+```
+
+Returns the associated [Achievement](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Achievement) if it exists,  
+or an invalid Achievement if it does not.  
 
 **Parameters**  
 None

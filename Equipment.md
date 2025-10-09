@@ -20,6 +20,7 @@
   * [`equipment:toggle_loot`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Equipment#toggle_loot)  
   * [`equipment:get_loot_pools`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Equipment#get_loot_pools)  
   * [`equipment:get_available_loot_pools`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Equipment#get_available_loot_pools)  
+  * [`equipment:get_achievement`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Equipment#get_achievement)  
 
 <br><br>
 
@@ -283,6 +284,19 @@ equipment:get_available_loot_pools() -> table
 ```
 
 Returns a table of all [LootPools](https://github.com/ReturnsAPI/ReturnsAPI/wiki/LootPools) the equipment is available to drop from.  
+
+**Parameters**  
+None
+
+<br><br>
+
+<a name="get_achievement"></a>
+```lua
+equipment:get_achievement() -> Achievement  
+```
+
+Returns the associated [Achievement](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Achievement) if it exists,  
+or an invalid Achievement if it does not.  
 
 **Parameters**  
 None
