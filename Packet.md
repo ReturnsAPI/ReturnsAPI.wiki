@@ -1,5 +1,8 @@
+* [**Properties**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Packet#properties)  
+
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Packet#static-methods)  
   * [`Packet.new`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Packet#new)  
+  * [`Packet.find`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Packet#find)  
   * [`Packet.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Packet#wrap)  
 
 * [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Packet#instance-methods)  
@@ -8,6 +11,19 @@
   * [`packet:send_direct`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Packet#send_direct)  
   * [`packet:send_exclude`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Packet#send_exclude)  
   * [`packet:send_to_host`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Packet#send_to_host)  
+
+<br><br>
+
+---
+
+## Properties  
+
+**Wrapper**  
+Property | Type | Description  
+| - | - | -  
+`value`/`nsid` | string | *Read-only.* The namespace-identifier of the packet.  
+`RAPI` | string | *Read-only.* The wrapper name.  
+`id` | number | *Read-only.* The numerical ID of the packet.  
 
 <br><br>
 
@@ -24,6 +40,22 @@ Creates a new Packet and returns it.
 
 **Parameters**  
 None
+
+<br><br>
+
+<a name="find"></a>
+```lua
+Packet.find(identifier, [namespace]) -> Packet or nil  
+```
+
+Searches for the specified packet and returns it.  
+If no namespace is provided, searches in your mod's namespace first, and vanilla tiers second.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`identifier` | string | The identifier to search for.
+`[namespace]` | string | *Optional.* The namespace to search in.
 
 <br><br>
 
