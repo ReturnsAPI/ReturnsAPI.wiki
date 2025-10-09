@@ -4,12 +4,19 @@
 * [**Properties**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Achievement#properties)  
 
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Achievement#static-methods)  
+  * [`Achievement.new`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Achievement#new)  
   * [`Achievement.find`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Achievement#find)  
   * [`Achievement.find_all`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Achievement#find_all)  
   * [`Achievement.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Achievement#wrap)  
 
 * [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Achievement#instance-methods)  
   * [`achievement:print_properties`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Achievement#print_properties)  
+  * [`achievement:set_unlock_artifact`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Achievement#set_unlock_artifact)  
+  * [`achievement:set_unlock_equipment`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Achievement#set_unlock_equipment)  
+  * [`achievement:set_unlock_item`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Achievement#set_unlock_item)  
+  * [`achievement:set_unlock_skill`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Achievement#set_unlock_skill)  
+  * [`achievement:set_unlock_survivor`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Achievement#set_unlock_survivor)  
+  * [`achievement:add_progress`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Achievement#add_progress)  
 
 <br><br>
 
@@ -65,11 +72,11 @@ Property | Type | Description
 | - | - | -  
 `namespace` | string | The namespace the achievement is in.  
 `identifier` | string | The identifier for the achievement within the namespace.  
-`token_name` | string |  
+`token_name` | string | The localization token for the achievement's name.  
 `token_desc` | string |  
 `token_desc2` | string |  
-`token_unlock_name` | string |  
-`unlock_kind` | |  
+`token_unlock_name` | string | The localization token for the name of the associated content.  
+`unlock_kind` | number |  
 `unlock_id` | number |  
 `sprite_id` | number |  
 `sprite_subimage` | number |  
@@ -83,16 +90,34 @@ Property | Type | Description
 `progress` | number |  
 `unlocked` | |  
 `parent_id` | number |  
-`progress_needed` | |  
-`death_reset` | |  
+`progress_needed` | number | The amount of progress required to unlock the achievement. <br>`1` by default.  
+`death_reset` | bool | If `true`, progress will be reset on death. <br>`false` by default.  
 `group` | number |  
-`on_completed` | |  
+`on_completed` | number | The ID of the callback that runs when the achievement is unlocked. <br>The callback function should have no arguments.  
 
 <br><br>
 
 ---
 
 ## Static Methods  
+
+<a name="new"></a>
+```lua
+Achievement.new(identifier) -> Achievement  
+```
+
+Creates a new achievement with the given identifier if it does not already exist,  
+or returns the existing one if it does.  
+  
+The achievement can be associated with a *single*  
+piece of content using the `set_unlock_*` instance methods below.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`identifier` | string | The identifier for the achievement.
+
+<br><br>
 
 <a name="find"></a>
 ```lua
@@ -155,3 +180,91 @@ Prints the achievement's properties.
 
 **Parameters**  
 None
+
+<br><br>
+
+<a name="set_unlock_artifact"></a>
+```lua
+achievement:set_unlock_artifact(artifact) -> nil  
+```
+
+Associates the achievement with an artifact.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`artifact` | Artifact | The artifact to associate with.
+
+<br><br>
+
+<a name="set_unlock_equipment"></a>
+```lua
+achievement:set_unlock_equipment(equipment) -> nil  
+```
+
+Associates the achievement with an equipment.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`equipment` | Equipment | The equipment to associate with.
+
+<br><br>
+
+<a name="set_unlock_item"></a>
+```lua
+achievement:set_unlock_item(item) -> nil  
+```
+
+Associates the achievement with an item.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`item` | Item | The item to associate with.
+
+<br><br>
+
+<a name="set_unlock_skill"></a>
+```lua
+achievement:set_unlock_skill(skill) -> nil  
+```
+
+Associates the achievement with a skill.  
+  
+More specifically, it associates with all `SurvivorSkillLoadoutUnlockable`s  
+that are of the skill, so the skill must be added to the survivor(s) first.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`skill` | Skill | The skill to associate with.
+
+<br><br>
+
+<a name="set_unlock_survivor"></a>
+```lua
+achievement:set_unlock_survivor(survivor) -> nil  
+```
+
+Associates the achievement with a survivor.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`survivor` | Survivor | The survivor to associate with.
+
+<br><br>
+
+<a name="add_progress"></a>
+```lua
+achievement:add_progress(amount) -> nil  
+```
+
+Adds progress towards unlocking the achievement.  
+The achievement will be unlocked once progress reaches `progress_needed`.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`amount` | number | The amount of progress to add. <br>`1` by default.
