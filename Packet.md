@@ -35,13 +35,15 @@ Property | Type | Description
 
 <a name="new"></a>
 ```lua
-Packet.new() -> Packet  
+Packet.new(identifier) -> Packet  
 ```
 
 Creates a new Packet and returns it.  
 
 **Parameters**  
-None
+Parameter | Type | Description
+| - | - | -
+`identifier` | string | The identifier for the packet.
 
 <br><br>
 
