@@ -1,5 +1,4 @@
 Custom alarm system separate from GameMaker's alarms.  
-These alarms will automatically pause if the game is paused while in a run.  
   
 <br><br>
 
@@ -7,6 +6,7 @@ These alarms will automatically pause if the game is paused while in a run.
 
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Alarm#static-methods)  
   * [`Alarm.add`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Alarm#add)  
+  * [`Alarm.add_nopause`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Alarm#add_nopause)  
   * [`Alarm.remove`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Alarm#remove)  
   * [`Alarm.remove_all`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Alarm#remove_all)  
 
@@ -24,6 +24,28 @@ Alarm.add(time, fn, [...]) -> number
 Adds a new alarm which calls the provided function  
 with passed args after the specified amount of time.  
 Returns the unique ID of the alarm.  
+  
+The alarms will automatically pause if the game is paused while in a run.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`time` | number | The number of frames before the function is called.
+`fn` | function | The function to call.
+`[...]` |  | *Optional.* A variable number of arguments to pass to the function.
+
+<br><br>
+
+<a name="add_nopause"></a>
+```lua
+Alarm.add_nopause(time, fn, [...]) -> number  
+```
+
+Adds a new alarm which calls the provided function  
+with passed args after the specified amount of time.  
+Returns the unique ID of the alarm.  
+  
+The alarms will *not* pause at any point.  
 
 **Parameters**  
 Parameter | Type | Description
