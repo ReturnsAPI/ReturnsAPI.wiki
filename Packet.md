@@ -65,10 +65,11 @@ Parameter | Type | Description
 
 <a name="wrap"></a>
 ```lua
-Packet.wrap(packet_id) -> Packet  
+Packet.wrap(packet_id) -> Packet or nil  
 ```
 
-Returns a Packet wrapper containing the provided packet ID.  
+Returns a Packet wrapper containing the provided packet ID,  
+or `nil` if the packet ID is not in use.  
 
 **Parameters**  
 Parameter | Type | Description
