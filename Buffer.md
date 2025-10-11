@@ -16,6 +16,7 @@ Buffer wrappers are used internally by [Packet](https://github.com/ReturnsAPI/Re
 -- Each take a single argument corresponding  
 -- to the type of value they write  
 buffer:write_instance  
+buffer:write_bool  
 buffer:write_byte  
 buffer:write_int  
 buffer:write_uint  
@@ -30,6 +31,7 @@ buffer:write_color
   
 -- These take no arguments  
 buffer:read_instance  
+buffer:read_bool  
 buffer:read_byte  
 buffer:read_int  
 buffer:read_uint  

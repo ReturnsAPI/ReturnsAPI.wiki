@@ -35,9 +35,9 @@ as well as allowing GM function calls with the instance passed in as `self`/`oth
 **Wrapper**  
 Property | Type | Description  
 | - | - | -  
-`value`/`id` | number | *Read-only.* The instance ID of the Instance.  
+`value`/`cinstance` | CInstance | *Read-only.* The `sol.CInstance*` of the Instance.  
 `RAPI` | string | *Read-only.* The wrapper name.  
-`cinstance` | CInstance | *Read-only.* The `sol.CInstance*` of the Instance.  
+`id` | number | *Read-only.* The instance ID of the Instance.  
 `attack_info` | AttackInfo | The attack_info struct of *attack instances*. <br>Comes automatically wrapped.  
   
 <br>  
@@ -104,7 +104,7 @@ Instance.find(object, n) -> Instance
 ```
 
 Returns the first (or *n*-th) instance of the specified object,  
-or an invalid instance (value of `-4`).  
+or an invalid instance (value `nil` and id `-4`).  
 
 **Parameters**  
 Parameter | Type | Description
@@ -168,7 +168,7 @@ Parameter | Type | Description
 
 <a name="wrap"></a>
 ```lua
-Instance.wrap(id) -> Instance  
+Instance.wrap(inst) -> Instance  
 ```
 
 Returns an Instance wrapper containing the provided instance.  
@@ -176,7 +176,7 @@ Returns an Instance wrapper containing the provided instance.
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`id` | number | The instance ID to wrap.
+`inst` | CInstance or number | The CInstance or instance ID to wrap.
 
 <br><br>
 

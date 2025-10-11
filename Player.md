@@ -18,9 +18,9 @@ Player wrappers are "children" of both [`Instance`](https://github.com/ReturnsAP
 **Wrapper**  
 Property | Type | Description  
 | - | - | -  
-`value`/`id` | number | *Read-only.* The instance ID of the Player.  
+`value`/`cinstance` | CInstance | *Read-only.* The `sol.CInstance*` of the Actor.  
 `RAPI` | string | *Read-only.* The wrapper name.  
-`cinstance` | CInstance | *Read-only.* The `sol.CInstance*` of the Player.  
+`id` | number | *Read-only.* The instance ID of the Actor.  
 
 <br><br>
 
@@ -35,6 +35,9 @@ Player.get_local() -> Player or Instance
 
 Returns the Player instance of this game client,  
 or an invalid Instance if they do not exist.  
+  
+On the character select screen in online multiplayer,  
+this will return the local `oPrePlayer`.  
 
 **Parameters**  
 None

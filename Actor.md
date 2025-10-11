@@ -9,14 +9,13 @@ Actor wrappers are "children" of [`Instance`](https://github.com/ReturnsAPI/Retu
 
 * [**Properties**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#properties)  
 
-* [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#instance-methods)  
-  * [`actor:is_grounded`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#is_grounded)  
-  * [`actor:is_climbing`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#is_climbing)  
+* [**Instance Methods (`fire_*`)**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#instance-methods-fire_*)  
   * [`actor:fire_bullet`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#fire_bullet)  
   * [`actor:fire_explosion`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#fire_explosion)  
   * [`actor:fire_explosion_local`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#fire_explosion_local)  
   * [`actor:fire_direct`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#fire_direct)  
-  * [`actor:apply_knockback`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#apply_knockback)  
+
+* [**Instance Methods (Item and Buff)**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#instance-methods-item-and-buff)  
   * [`actor:item_give`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#item_give)  
   * [`actor:item_take`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#item_take)  
   * [`actor:item_count`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#item_count)  
@@ -25,8 +24,23 @@ Actor wrappers are "children" of [`Instance`](https://github.com/ReturnsAPI/Retu
   * [`actor:buff_count`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#buff_count)  
   * [`actor:equipment_get`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#equipment_get)  
   * [`actor:equipment_set`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#equipment_set)  
+
+* [**Instance Methods (Misc.)**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#instance-methods-misc.)  
+  * [`actor:is_grounded`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#is_grounded)  
+  * [`actor:is_climbing`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#is_climbing)  
+  * [`actor:kill`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#kill)  
+  * [`actor:apply_knockback`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#apply_knockback)  
+  * [`actor:heal`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#heal)  
+  * [`actor:heal_networked`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#heal_networked)  
   * [`actor:queue_recalculate_stats`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#queue_recalculate_stats)  
-  * [`actor:enter_state`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#enter_state)  
+  * [`actor:set_state`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#set_state)  
+  * [`actor:set_state_networked`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#set_state_networked)  
+  * [`actor:set_activity`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#set_activity)  
+
+* [**Skill/State-related game functions for actors**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#skill/state-related-game-functions-for-actors)  
+  * [`actor:skill_util_fix_hspeed`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#skill_util_fix_hspeed)  
+  * [`actor:skill_util_apply_friction`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#skill_util_apply_friction)  
+  * [`actor:skill_util_exit_state_on_anim_end`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#skill_util_exit_state_on_anim_end)  
 
 <br><br>
 
@@ -54,9 +68,9 @@ Actor.KnockbackKind = {
 **Wrapper**  
 Property | Type | Description  
 | - | - | -  
-`value`/`id` | number | *Read-only.* The instance ID of the Actor.  
+`value`/`cinstance` | CInstance | *Read-only.* The `sol.CInstance*` of the Actor.  
 `RAPI` | string | *Read-only.* The wrapper name.  
-`cinstance` | CInstance | *Read-only.* The `sol.CInstance*` of the Actor.  
+`id` | number | *Read-only.* The instance ID of the Actor.  
   
 <br>  
   
@@ -104,36 +118,22 @@ Variable | Type | Description
 `invincible` | number | If more than `0`, the actor is "IMMUNE". <br>If more than `1000`, the actor is "INVINCIBLE". <br>Ticks down by `1` per frame. <br><br>This is a bool value when set by <br>Commando's roll for some reason.  
 `still_timer` | number | The amount of time the actor has been still (in frames) <br>(i.e., no moving, attacking, etc.) <br>Resets to `0` on acting.  
 `stunned` | bool | `true` if the actor is stunned.  
+  
+<br>  
+  
+Notable `gm` functions for actors.  
+TODO populate with more  
+  
+Function | Arguments | Description  
+| - | - | -  
+`skill_util_fix_hspeed()` | |  
+  
 
 <br><br>
 
 ---
 
-## Instance Methods  
-
-<a name="is_grounded"></a>
-```lua
-actor:is_grounded() -> bool  
-```
-
-Returns `true` if the actor is on the ground.  
-
-**Parameters**  
-None
-
-<br><br>
-
-<a name="is_climbing"></a>
-```lua
-actor:is_climbing() -> bool  
-```
-
-Returns `true` if the actor is climbing on a rope.  
-
-**Parameters**  
-None
-
-<br><br>
+## Instance Methods (`fire_*`)  
 
 <a name="fire_bullet"></a>
 ```lua
@@ -235,27 +235,9 @@ Parameter | Type | Description
 
 <br><br>
 
-<a name="apply_knockback"></a>
-```lua
-actor:apply_knockback(direction, [duration], [force], [kind]) -> nil  
-```
+---
 
-Applies knockback (stun) to the actor.  
-This can only be called from host, but automatically syncs.  
-  
-**Additional note**  
-Seems to stack effects when called multiple times with different `kind`s.  
-(Although they must be called in numerical order? Some combinations seem to not work either.)  
-
-**Parameters**  
-Parameter | Type | Description
-| - | - | -
-`direction` | number | The direction of knockback. <br>`-1` is left, and `1` is right. <br>Other values will stretch/compress the sprite horizontally.
-`[duration]` | number | *Optional.* The duration of knockback (in frames). <br>`20` by default.
-`[force]` | number | *Optional.* The force of knockback (in some unknown metric). <br>`3` by default.
-`[kind]` | number | *Optional.* The [kind](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#KnockbackKind) of knockback. <br>`Actor.KnockbackKind.STANDARD` (`1`) by default.
-
-<br><br>
+## Instance Methods (Item and Buff)  
 
 <a name="item_give"></a>
 ```lua
@@ -375,6 +357,101 @@ Parameter | Type | Description
 
 <br><br>
 
+---
+
+## Instance Methods (Misc.)  
+
+<a name="is_grounded"></a>
+```lua
+actor:is_grounded() -> bool  
+```
+
+Returns `true` if the actor is on the ground.  
+
+**Parameters**  
+None
+
+<br><br>
+
+<a name="is_climbing"></a>
+```lua
+actor:is_climbing() -> bool  
+```
+
+Returns `true` if the actor is climbing on a rope.  
+
+**Parameters**  
+None
+
+<br><br>
+
+<a name="kill"></a>
+```lua
+actor:kill() -> nil  
+```
+
+Kills the actor (synced).  
+  
+**Must be called offline or as host.**  
+
+**Parameters**  
+None
+
+<br><br>
+
+<a name="apply_knockback"></a>
+```lua
+actor:apply_knockback(direction, [duration], [force], [kind]) -> nil  
+```
+
+Applies knockback/stun to the actor (synced).  
+  
+**Must be called offline or as host.**  
+  
+**Additional note**  
+Seems to stack effects when called multiple times with different `kind`s.  
+(Although they must be called in numerical order? Some combinations seem to not work either.)  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`direction` | number | The direction of knockback. <br>A negative value is left, and a positive value is right.
+`[duration]` | number | *Optional.* The duration of knockback (in frames). <br>`20` by default.
+`[force]` | number | *Optional.* The force of knockback (in some unknown metric). <br>`3` by default.
+`[kind]` | number | *Optional.* The [kind](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#KnockbackKind) of knockback. <br>`Actor.KnockbackKind.STANDARD` (`1`) by default.
+
+<br><br>
+
+<a name="heal"></a>
+```lua
+actor:heal(amount) -> nil  
+```
+
+Heals the actor.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`amount` | number | The amount to heal.
+
+<br><br>
+
+<a name="heal_networked"></a>
+```lua
+actor:heal_networked(amount) -> nil  
+```
+
+Heals the actor (synced).  
+  
+**Must be called offline or as host.**  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`amount` | number | The amount to heal.
+
+<br><br>
+
 <a name="queue_recalculate_stats"></a>
 ```lua
 actor:queue_recalculate_stats() -> nil  
@@ -388,9 +465,9 @@ None
 
 <br><br>
 
-<a name="enter_state"></a>
+<a name="set_state"></a>
 ```lua
-actor:enter_state(state) -> nil  
+actor:set_state(state) -> nil  
 ```
 
 Sets a new state for the actor.  
@@ -399,3 +476,78 @@ Sets a new state for the actor.
 Parameter | Type | Description
 | - | - | -
 `state` | ActorState | The state to enter.
+
+<br><br>
+
+<a name="set_state_networked"></a>
+```lua
+actor:set_state_networked(state) -> nil  
+```
+
+Sets a new state for the actor (synced).  
+  
+**Must be called as the [local player](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Player#get_local) .**  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`state` | ActorState | The state to enter.
+
+<br><br>
+
+<a name="set_activity"></a>
+```lua
+actor:set_activity(activity, activity_type) -> nil  
+```
+
+Sets activity values for the actor.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`activity` | number | The activity to set.
+`activity_type` | number | `0` by default.
+
+<br><br>
+
+---
+
+## Skill/State-related game functions for actors  
+
+TODO desc.  
+
+<br><br>
+
+<a name="skill_util_fix_hspeed"></a>
+```lua
+actor:skill_util_fix_hspeed() -> nil  
+```
+
+desc.  
+
+**Parameters**  
+None
+
+<br><br>
+
+<a name="skill_util_apply_friction"></a>
+```lua
+actor:skill_util_apply_friction() -> nil  
+```
+
+desc.  
+
+**Parameters**  
+None
+
+<br><br>
+
+<a name="skill_util_exit_state_on_anim_end"></a>
+```lua
+actor:skill_util_exit_state_on_anim_end() -> nil  
+```
+
+Exits the current state once `image_index` reaches the last frame of the current animation.  
+
+**Parameters**  
+None
