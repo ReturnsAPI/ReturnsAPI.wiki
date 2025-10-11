@@ -118,16 +118,6 @@ Variable | Type | Description
 `invincible` | number | If more than `0`, the actor is "IMMUNE". <br>If more than `1000`, the actor is "INVINCIBLE". <br>Ticks down by `1` per frame. <br><br>This is a bool value when set by <br>Commando's roll for some reason.  
 `still_timer` | number | The amount of time the actor has been still (in frames) <br>(i.e., no moving, attacking, etc.) <br>Resets to `0` on acting.  
 `stunned` | bool | `true` if the actor is stunned.  
-  
-<br>  
-  
-Notable `gm` functions for actors.  
-TODO populate with more  
-  
-Function | Arguments | Description  
-| - | - | -  
-`skill_util_fix_hspeed()` | |  
-  
 
 <br><br>
 
