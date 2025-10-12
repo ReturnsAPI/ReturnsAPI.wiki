@@ -9,6 +9,9 @@ Player wrappers are "children" of both [`Instance`](https://github.com/ReturnsAP
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Player#static-methods)  
   * [`Player.get_local`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Player#get_local)  
 
+* [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Player#instance-methods)  
+  * [`player:control`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Player#control)  
+
 <br><br>
 
 ---
@@ -41,3 +44,23 @@ this will return the local `oPrePlayer`.
 
 **Parameters**  
 None
+
+<br><br>
+
+---
+
+## Instance Methods  
+
+<a name="control"></a>
+```lua
+player:control(verb, [type]) -> bool  
+```
+
+Returns the input status for a verb.  
+Only returns `true` for the local player.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`verb` | string | The verb to check.
+`[type]` | number | *Optional.* `0` - Returns `true` if input is being held. <br>`1` - Returns `true` if input was just pressed. <br>`2` - Returns `true` if input was just released. <br><br>`0` by default.

@@ -9,6 +9,18 @@ Actor wrappers are "children" of [`Instance`](https://github.com/ReturnsAPI/Retu
 
 * [**Properties**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#properties)  
 
+* [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#instance-methods)  
+  * [`actor:is_grounded`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#is_grounded)  
+  * [`actor:is_climbing`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#is_climbing)  
+  * [`actor:kill`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#kill)  
+  * [`actor:apply_knockback`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#apply_knockback)  
+  * [`actor:heal`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#heal)  
+  * [`actor:heal_networked`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#heal_networked)  
+  * [`actor:queue_recalculate_stats`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#queue_recalculate_stats)  
+  * [`actor:set_state`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#set_state)  
+  * [`actor:set_state_networked`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#set_state_networked)  
+  * [`actor:set_activity`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#set_activity)  
+
 * [**Instance Methods (`fire_*`)**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#instance-methods-fire_*)  
   * [`actor:fire_bullet`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#fire_bullet)  
   * [`actor:fire_explosion`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#fire_explosion)  
@@ -25,17 +37,13 @@ Actor wrappers are "children" of [`Instance`](https://github.com/ReturnsAPI/Retu
   * [`actor:equipment_get`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#equipment_get)  
   * [`actor:equipment_set`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#equipment_set)  
 
-* [**Instance Methods (Misc.)**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#instance-methods-misc.)  
-  * [`actor:is_grounded`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#is_grounded)  
-  * [`actor:is_climbing`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#is_climbing)  
-  * [`actor:kill`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#kill)  
-  * [`actor:apply_knockback`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#apply_knockback)  
-  * [`actor:heal`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#heal)  
-  * [`actor:heal_networked`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#heal_networked)  
-  * [`actor:queue_recalculate_stats`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#queue_recalculate_stats)  
-  * [`actor:set_state`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#set_state)  
-  * [`actor:set_state_networked`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#set_state_networked)  
-  * [`actor:set_activity`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#set_activity)  
+* [**Instance Methods (ActorSkill)**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#instance-methods-actorskill)  
+  * [`actor:get_active_skill`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#get_active_skill)  
+  * [`actor:get_default_skill`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#get_default_skill)  
+  * [`actor:set_default_skill`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#set_default_skill)  
+  * [`actor:add_skill_override`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#add_skill_override)  
+  * [`actor:remove_skill_override`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#remove_skill_override)  
+  * [`actor:get_all_skills`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#get_all_skills)  
 
 * [**Skill/State-related game functions for actors**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#skill/state-related-game-functions-for-actors)  
   * [`actor:skill_util_fix_hspeed`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#skill_util_fix_hspeed)  
@@ -118,6 +126,159 @@ Variable | Type | Description
 `invincible` | number | If more than `0`, the actor is "IMMUNE". <br>If more than `1000`, the actor is "INVINCIBLE". <br>Ticks down by `1` per frame. <br><br>This is a bool value when set by <br>Commando's roll for some reason.  
 `still_timer` | number | The amount of time the actor has been still (in frames) <br>(i.e., no moving, attacking, etc.) <br>Resets to `0` on acting.  
 `stunned` | bool | `true` if the actor is stunned.  
+
+<br><br>
+
+---
+
+## Instance Methods  
+
+<a name="is_grounded"></a>
+```lua
+actor:is_grounded() -> bool  
+```
+
+Returns `true` if the actor is on the ground.  
+
+**Parameters**  
+None
+
+<br><br>
+
+<a name="is_climbing"></a>
+```lua
+actor:is_climbing() -> bool  
+```
+
+Returns `true` if the actor is climbing on a rope.  
+
+**Parameters**  
+None
+
+<br><br>
+
+<a name="kill"></a>
+```lua
+actor:kill() -> nil  
+```
+
+Kills the actor (synced).  
+  
+**Must be called offline or as host.**  
+
+**Parameters**  
+None
+
+<br><br>
+
+<a name="apply_knockback"></a>
+```lua
+actor:apply_knockback(direction, [duration], [force], [kind]) -> nil  
+```
+
+Applies knockback/stun to the actor (synced).  
+  
+**Must be called offline or as host.**  
+  
+**Additional note**  
+Seems to stack effects when called multiple times with different `kind`s.  
+(Although they must be called in numerical order? Some combinations seem to not work either.)  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`direction` | number | The direction of knockback. <br>A negative value is left, and a positive value is right.
+`[duration]` | number | *Optional.* The duration of knockback (in frames). <br>`20` by default.
+`[force]` | number | *Optional.* The force of knockback (in some unknown metric). <br>`3` by default.
+`[kind]` | number | *Optional.* The [kind](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#KnockbackKind) of knockback. <br>`Actor.KnockbackKind.STANDARD` (`1`) by default.
+
+<br><br>
+
+<a name="heal"></a>
+```lua
+actor:heal(amount) -> nil  
+```
+
+Heals the actor.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`amount` | number | The amount to heal.
+
+<br><br>
+
+<a name="heal_networked"></a>
+```lua
+actor:heal_networked(amount) -> nil  
+```
+
+Heals the actor (synced).  
+  
+**Must be called offline or as host.**  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`amount` | number | The amount to heal.
+
+<br><br>
+
+<a name="queue_recalculate_stats"></a>
+```lua
+actor:queue_recalculate_stats() -> nil  
+```
+
+Queues the actor's stats to be recalculated next frame.  
+Prevents running `recalculate_stats` more than once per frame, so it's preferable over calling `recalculate_stats` directly.  
+
+**Parameters**  
+None
+
+<br><br>
+
+<a name="set_state"></a>
+```lua
+actor:set_state(state) -> nil  
+```
+
+Sets a new state for the actor.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`state` | ActorState | The state to enter.
+
+<br><br>
+
+<a name="set_state_networked"></a>
+```lua
+actor:set_state_networked(state) -> nil  
+```
+
+Sets a new state for the actor (synced).  
+  
+**Must be called as the [local player](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Player#get_local) .**  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`state` | ActorState | The state to enter.
+
+<br><br>
+
+<a name="set_activity"></a>
+```lua
+actor:set_activity(activity, activity_type) -> nil  
+```
+
+Sets activity values for the actor.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`activity` | number | The activity to set.
+`activity_type` | number | `0` by default.
 
 <br><br>
 
@@ -349,154 +510,99 @@ Parameter | Type | Description
 
 ---
 
-## Instance Methods (Misc.)  
+## Instance Methods (ActorSkill)  
 
-<a name="is_grounded"></a>
+<a name="get_active_skill"></a>
 ```lua
-actor:is_grounded() -> bool  
+actor:get_active_skill(slot) -> ActorSkill  
 ```
 
-Returns `true` if the actor is on the ground.  
+Returns the active ActorSkill in the specified slot.  
+This will be the same as `get_default_skill` if there are currently no overrides.  
 
 **Parameters**  
-None
+Parameter | Type | Description
+| - | - | -
+`slot` | number | The [slot](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Skill#slot) to get from.
 
 <br><br>
 
-<a name="is_climbing"></a>
+<a name="get_default_skill"></a>
 ```lua
-actor:is_climbing() -> bool  
+actor:get_default_skill(slot) -> ActorSkill  
 ```
 
-Returns `true` if the actor is climbing on a rope.  
+Returns the default ActorSkill in the specified slot.  
 
 **Parameters**  
-None
+Parameter | Type | Description
+| - | - | -
+`slot` | number | The [slot](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Skill#slot) to get from.
 
 <br><br>
 
-<a name="kill"></a>
+<a name="set_default_skill"></a>
 ```lua
-actor:kill() -> nil  
+actor:set_default_skill(slot, skill) -> nil  
 ```
 
-Kills the actor (synced).  
+Sets the default skill for the specified slot.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`slot` | number | The [slot](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Skill#slot) to set to.
+`skill` | Skill | The skill to set.
+
+<br><br>
+
+<a name="add_skill_override"></a>
+```lua
+actor:add_skill_override(slot, skill, [priority]) -> nil  
+```
+
+Adds an overriding ActorSkill with the Skill `skill` to the specified slot.  
   
-**Must be called offline or as host.**  
-
-**Parameters**  
-None
-
-<br><br>
-
-<a name="apply_knockback"></a>
-```lua
-actor:apply_knockback(direction, [duration], [force], [kind]) -> nil  
-```
-
-Applies knockback/stun to the actor (synced).  
-  
-**Must be called offline or as host.**  
-  
-**Additional note**  
-Seems to stack effects when called multiple times with different `kind`s.  
-(Although they must be called in numerical order? Some combinations seem to not work either.)  
+If there are multiple active overrides, the one with the highest  
+priority (and most recently added) will become the new active skill.  
 
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`direction` | number | The direction of knockback. <br>A negative value is left, and a positive value is right.
-`[duration]` | number | *Optional.* The duration of knockback (in frames). <br>`20` by default.
-`[force]` | number | *Optional.* The force of knockback (in some unknown metric). <br>`3` by default.
-`[kind]` | number | *Optional.* The [kind](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#KnockbackKind) of knockback. <br>`Actor.KnockbackKind.STANDARD` (`1`) by default.
+`slot` | number | The [slot](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Skill#slot) to add to.
+`skill` | Skill | The skill to add.
+`[priority]` | number | *Optional.* The priority value of the override. <br>`-1` by default.
 
 <br><br>
 
-<a name="heal"></a>
+<a name="remove_skill_override"></a>
 ```lua
-actor:heal(amount) -> nil  
+actor:remove_skill_override(slot, skill, [priority]) -> nil  
 ```
 
-Heals the actor.  
+Removes an overriding ActorSkill with the Skill `skill` from the specified slot.  
 
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`amount` | number | The amount to heal.
+`slot` | number | The [slot](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Skill#slot) to remove from.
+`skill` | Skill | The skill to remove.
+`[priority]` | number | *Optional.* The priority value of the override. <br>If given, the ActorSkill must have the same priority to be removed.
 
 <br><br>
 
-<a name="heal_networked"></a>
+<a name="get_all_skills"></a>
 ```lua
-actor:heal_networked(amount) -> nil  
+actor:get_all_skills(slot) -> table  
 ```
 
-Heals the actor (synced).  
-  
-**Must be called offline or as host.**  
+Returns a table of all ActorSkills in the specified slot.  
+The first element will always be `default_skill`.  
 
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`amount` | number | The amount to heal.
-
-<br><br>
-
-<a name="queue_recalculate_stats"></a>
-```lua
-actor:queue_recalculate_stats() -> nil  
-```
-
-Queues the actor's stats to be recalculated next frame.  
-Prevents running `recalculate_stats` more than once per frame, so it's preferable over calling `recalculate_stats` directly.  
-
-**Parameters**  
-None
-
-<br><br>
-
-<a name="set_state"></a>
-```lua
-actor:set_state(state) -> nil  
-```
-
-Sets a new state for the actor.  
-
-**Parameters**  
-Parameter | Type | Description
-| - | - | -
-`state` | ActorState | The state to enter.
-
-<br><br>
-
-<a name="set_state_networked"></a>
-```lua
-actor:set_state_networked(state) -> nil  
-```
-
-Sets a new state for the actor (synced).  
-  
-**Must be called as the [local player](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Player#get_local) .**  
-
-**Parameters**  
-Parameter | Type | Description
-| - | - | -
-`state` | ActorState | The state to enter.
-
-<br><br>
-
-<a name="set_activity"></a>
-```lua
-actor:set_activity(activity, activity_type) -> nil  
-```
-
-Sets activity values for the actor.  
-
-**Parameters**  
-Parameter | Type | Description
-| - | - | -
-`activity` | number | The activity to set.
-`activity_type` | number | `0` by default.
+`slot` | number | The [slot](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Skill#slot) to remove from.
 
 <br><br>
 

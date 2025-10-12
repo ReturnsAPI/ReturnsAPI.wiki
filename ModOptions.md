@@ -9,6 +9,7 @@
   * [`modOptions:add_button`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ModOptions#add_button)  
   * [`modOptions:add_checkbox`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ModOptions#add_checkbox)  
   * [`modOptions:add_dropdown`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ModOptions#add_dropdown)  
+  * [`modOptions:add_keybind`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ModOptions#add_keybind)  
   * [`modOptions:find`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ModOptions#find)  
   * [`modOptions:find_all`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ModOptions#find_all)  
   * [`modOptions:remove`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ModOptions#remove)  
@@ -116,6 +117,21 @@ Adds a [dropdown](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ModOptionsDropdo
 Parameter | Type | Description
 | - | - | -
 `identifier` | string | The identifier for the element.
+
+<br><br>
+
+<a name="add_keybind"></a>
+```lua
+modOptions:add_keybind(identifier, [default]) -> ModOptionsKeybind  
+```
+
+Adds a [dropdown](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ModOptionsKeybind) to the ModOptions.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`identifier` | string | The identifier for the element.
+`[default]` | number | *Optional.* The [keycode](https://manual.gamemaker.io/lts/en/GameMaker_Language/GML_Reference/Game_Input/Keyboard_Input/Keyboard_Input.htm) of the default bind. <br>If not provided, key will be unbinded by default.
 
 <br><br>
 
