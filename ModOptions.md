@@ -125,7 +125,7 @@ Parameter | Type | Description
 modOptions:add_keybind(identifier, [default]) -> ModOptionsKeybind  
 ```
 
-Adds a [dropdown](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ModOptionsKeybind) to the ModOptions.  
+Adds a [keybind](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ModOptionsKeybind) to the ModOptions.  
 
 **Parameters**  
 Parameter | Type | Description
