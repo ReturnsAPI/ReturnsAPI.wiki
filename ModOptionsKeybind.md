@@ -1,4 +1,11 @@
-Use [`player:control`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Player#control) to check for in-game input (i.e., while not paused).  
+**Input Checking**  
+Function | Description  
+| - | -  
+`gm.input_check( verb )` | Returns `true` if the verb input is being held.  
+`gm.input_check_pressed( verb )` | Returns `true` if the verb input was just pressed.  
+`gm.input_check_released( verb )` | Returns `true` if the verb input was just released.  
+  
+Player also has a {`control` | Player#control} instance method, which is more restricted.  
   
 <br><br>
 
