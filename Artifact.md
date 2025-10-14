@@ -4,6 +4,7 @@
 * [**Properties**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Artifact#properties)  
 
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Artifact#static-methods)  
+  * [`Artifact.new`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Artifact#new)  
   * [`Artifact.find`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Artifact#find)  
   * [`Artifact.find_all`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Artifact#find_all)  
   * [`Artifact.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Artifact#wrap)  
@@ -52,20 +53,35 @@ Property | Type | Description
 | - | - | -  
 `namespace` | string | The namespace the artifact is in.  
 `identifier` | string | The identifier for the artifact within the namespace.  
-`token_name` | string |  
+`token_name` | string | The localization token for the artifact's name.  
 `token_pickup_name` | string |  
 `token_description` | string |  
 `loadout_sprite_id` | sprite |  
 `pickup_sprite_id` | sprite |  
-`on_set_active` | number |  
-`active` | |  
-`achievement_id` | number |  
+`on_set_active` | number | The ID of the callback that runs when entering *and* exiting a run with the artifact enabled. <br>The callback function should have the argument `state` (`true` when entering and `false` when exiting).  
+`active` | bool | `true` while in a run with the artifact enabled.  
+`achievement_id` | number | The achievement ID of the artifact. <br>If *not* `-1`, the artifact will be locked until the achievement is unlocked.  
 
 <br><br>
 
 ---
 
 ## Static Methods  
+
+<a name="new"></a>
+```lua
+Artifact.new(identifier) -> Artifact  
+```
+
+Creates a new artifact with the given identifier if it does not already exist,  
+or returns the existing one if it does.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`identifier` | string | The identifier for the artifact.
+
+<br><br>
 
 <a name="find"></a>
 ```lua
