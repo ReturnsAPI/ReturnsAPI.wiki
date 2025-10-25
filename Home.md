@@ -12,6 +12,10 @@ mods["ReturnsAPI-ReturnsAPI"].auto()
 local RAPI = mods["ReturnsAPI-ReturnsAPI"].setup()
 ```
 
+See [Importing](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Importing) for additional properties you can pass.
+
+<br>
+
 **For new modders:**  
 Download and import both [GlobalExtensions and ObjectBrowser](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/tree/main/_ObjectBrowser) (by [AndreLouisIssa](https://github.com/AndreLouisIssa)) if you want to see variables, vanilla functions, etc.  
 
