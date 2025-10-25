@@ -10,9 +10,10 @@ mods["ReturnsAPI-ReturnsAPI"].auto()
 
 -- Stores class references in a variable
 local RAPI = mods["ReturnsAPI-ReturnsAPI"].setup()
-```
 
-See [Importing](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Importing) for additional properties you can pass.
+-- See the Importing page for additional properties you can pass:
+-- https://github.com/ReturnsAPI/ReturnsAPI/wiki/Importing
+```
 
 <br>
 
