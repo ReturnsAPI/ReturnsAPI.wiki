@@ -1,6 +1,6 @@
 - ### [Home](https://github.com/ReturnsAPI/ReturnsAPI/wiki)
 
-    - [Importing](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Importing)
+    [Importing](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Importing)
 
     <details open>
     <summary>General (need to sort)</summary>
