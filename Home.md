@@ -1,6 +1,21 @@
-Welcome to the ReturnsAPI wiki!
+Documentation for ReturnsAPI.  
 
-All pages are WIP.
+Include `ReturnsAPI-ReturnsAPI-1.0.0` as a dependency in `manifest.json`, and import it with:  
+```lua
+-- Automatically adds class references directly to your mod,
+-- and performs other actions (such as autoregistering for language loading)
+mods["ReturnsAPI-ReturnsAPI"].auto()
+
+-- or
+
+-- Stores class references in a variable
+local RAPI = mods["ReturnsAPI-ReturnsAPI"].setup()
+```
+
+**For new modders:**  
+Download and import both [GlobalExtensions and ObjectBrowser](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/tree/main/_ObjectBrowser) (by [AndreLouisIssa](https://github.com/AndreLouisIssa)) if you want to see variables, vanilla functions, etc.  
+
+---
 
 Pages are generated using a custom docs parser, so do not edit them on GitHub manually; your changes will be replaced.  
 (The exception of course are pages that don't have a Lua file, such as a general help page.)
