@@ -1,0 +1,13 @@
+`.auto()` and `.setup()` have optional properties you can pass in a table.
+
+### `.auto()`
+mods["ReturnsAPI-ReturnsAPI"].auto{
+    namespace   = "myNamespace",  -- Use a custom namespace instead of "<modAuthor>-<modName>"
+    mp          = true            -- Mark your mod as safe to use online
+}
+
+### `.setup(env, namespace)`
+Property | Description
+- | -
+`env` | table | The ENV table of your mod. <br>Used to get and store `"!guid"` and `"!plugins_mod_folder_path"` values.
+`namespace` | string | Use a custom namespace instead of "<modAuthor>-<modName>"
