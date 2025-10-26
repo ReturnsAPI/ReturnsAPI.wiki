@@ -23,6 +23,8 @@ as well as allowing GM function calls with the instance passed in as `self`/`oth
   * [`instance:get_object_index`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#get_object_index)  
   * [`instance:is_colliding`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#is_colliding)  
   * [`instance:get_collisions`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#get_collisions)  
+  * [`instance:get_collisions_rectangle`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#get_collisions_rectangle)  
+  * [`instance:get_collisions_circle`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#get_collisions_circle)  
   * [`instance:has_tag`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#has_tag)  
   * [`instance:print_variables`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#print_variables)  
 
@@ -259,6 +261,55 @@ Parameter | Type | Description
 `object` | Object | The object to check.
 `[x]` | number | *Optional.* The x position to check at. <br>Uses this instance's current position by default.
 `[y]` | number | *Optional.* The y position to check at. <br>Uses this instance's current position by default.
+
+<br><br>
+
+<a name="get_collisions_rectangle"></a>
+```lua
+instance:get_collisions_rectangle(object, x1, y1, x2, y2) -> table  
+```
+
+Returns a table of all instances of the specified object that  
+this instance can collide with in the given rectangular area.  
+  
+**NOTE:** The execution time scales with the number of  
+instances found, and can be somewhat expensive at high numbers.  
+Be mindful of this.  
+  
+*Technical:* Calls `gm.collision_rectangle_list`.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`object` | Object | The object to check.
+`x1` | number | The left side of the rectangle.
+`y1` | number | The top side of the rectangle.
+`x2` | number | The right side of the rectangle.
+`y2` | number | The bottom side of the rectangle.
+
+<br><br>
+
+<a name="get_collisions_circle"></a>
+```lua
+instance:get_collisions_circle(object, radius, [x], [y]) -> table  
+```
+
+Returns a table of all instances of the specified object that  
+this instance can collide with in the given circular area.  
+  
+**NOTE:** The execution time scales with the number of  
+instances found, and can be somewhat expensive at high numbers.  
+Be mindful of this.  
+  
+*Technical:* Calls `gm.collision_circle_list`.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`object` | Object | The object to check.
+`radius` | number | The radius of the circle.
+`[x]` | number | *Optional.* The central x position of the circle. <br>Uses this instance's current position by default.
+`[y]` | number | *Optional.* The central y position of the circle. <br>Uses this instance's current position by default.
 
 <br><br>
 
