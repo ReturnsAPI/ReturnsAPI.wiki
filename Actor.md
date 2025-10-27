@@ -38,7 +38,7 @@ Actor wrappers are "children" of [`Instance`](https://github.com/ReturnsAPI/Retu
   * [`actor:equipment_get`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#equipment_get)  
   * [`actor:equipment_set`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#equipment_set)  
 
-* [**Instance Methods (ActorSkill)**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#instance-methods-actorskill)  
+* [**Instance Methods ([ActorSkill](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ActorSkill))**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#instance-methods-[actorskill](https://github.com/returnsapi/returnsapi/wiki/actorskill)  
   * [`actor:get_active_skill`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#get_active_skill)  
   * [`actor:get_default_skill`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#get_default_skill)  
   * [`actor:set_default_skill`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#set_default_skill)  
@@ -535,7 +535,7 @@ Parameter | Type | Description
 
 ---
 
-## Instance Methods (ActorSkill)  
+## Instance Methods ([ActorSkill](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ActorSkill))  
 
 <a name="get_active_skill"></a>
 ```lua
