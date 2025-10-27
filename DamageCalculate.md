@@ -1,3 +1,9 @@
+This class provides a way to modify `attack_info` structs on-hit *before* they are applied to the target.  
+  
+<br><br>
+
+---
+
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/DamageCalculate#static-methods)  
   * [`DamageCalculate.add`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/DamageCalculate#add)  
   * [`DamageCalculate.remove`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/DamageCalculate#remove)  
