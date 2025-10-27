@@ -14,8 +14,9 @@ Actor wrappers are "children" of [`Instance`](https://github.com/ReturnsAPI/Retu
   * [`actor:is_climbing`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#is_climbing)  
   * [`actor:kill`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#kill)  
   * [`actor:apply_knockback`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#apply_knockback)  
+  * [`actor:apply_dot`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#apply_dot)  
   * [`actor:heal`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#heal)  
-  * [`actor:heal_networked`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#heal_networked)  
+  * [`actor:heal_barrier`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#heal_barrier)  
   * [`actor:queue_recalculate_stats`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#queue_recalculate_stats)  
   * [`actor:set_state`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#set_state)  
   * [`actor:set_state_networked`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#set_state_networked)  
@@ -194,12 +195,36 @@ Parameter | Type | Description
 
 <br><br>
 
+<a name="apply_dot"></a>
+```lua
+actor:apply_dot(damage, ticks, rate, [source], [color], [use_raw_damage]) -> Instance  
+```
+
+Applies DoT (damage over time) to the actor (synced).  
+Returns the DoT instance.  
+  
+**Must be called offline or as host.**  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`damage` | number | The damage dealt per tick. <br>This parameter will be treated as a damage coefficient if `source` is provided.
+`ticks` | number | The total number of damage ticks.
+`rate` | number | The number of frames between ticks. <br>(E.g., `6` = 10 ticks per second)
+`[source]` | Actor | *Optional.* The inflictor of the damage.
+`[color]` | color | *Optional.* The color of the damage number. <br>`Color.WHITE` by default.
+`[use_raw_damage]` | bool | *Optional.* If `true`, damage will *not* be treated as a damage coefficient if `source` is provided. <br>`false` by default.
+
+<br><br>
+
 <a name="heal"></a>
 ```lua
 actor:heal(amount) -> nil  
 ```
 
-Heals the actor.  
+Heals the actor (synced).  
+  
+**Must be called offline or as host.**  
 
 **Parameters**  
 Parameter | Type | Description
@@ -208,12 +233,12 @@ Parameter | Type | Description
 
 <br><br>
 
-<a name="heal_networked"></a>
+<a name="heal_barrier"></a>
 ```lua
-actor:heal_networked(amount) -> nil  
+actor:heal_barrier(amount) -> nil  
 ```
 
-Heals the actor (synced).  
+Heals the actor's barrier (synced).  
   
 **Must be called offline or as host.**  
 
