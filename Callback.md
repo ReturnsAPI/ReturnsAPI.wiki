@@ -6,8 +6,13 @@
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#static-methods)  
   * [`Callback.get_type_name`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#get_type_name)  
   * [`Callback.add`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#add)  
-  * [`Callback.remove`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#remove)  
   * [`Callback.remove_all`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#remove_all)  
+  * [`Callback.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#wrap)  
+
+* [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#instance-methods)  
+  * [`callback:remove`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#remove)  
+  * [`callback:is_enabled`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#is_enabled)  
+  * [`callback:toggle`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#toggle)  
 
 <br><br>
 
@@ -98,12 +103,12 @@ Parameter | Type | Description
 
 <a name="add"></a>
 ```lua
-Callback.add(callback, fn) -> number  
-Callback.add(callback, priority, fn) -> number  
+Callback.add(callback, fn) -> Callback  
+Callback.add(callback, priority, fn) -> Callback  
 ```
 
 Registers a function under a callback type.  
-Returns the unique ID of the registered function.  
+Returns a Callback wrapper of the unique ID of the registered function.  
   
 **Priority Convention**  
 To allow for a decent amount of space between priorities,  
@@ -172,21 +177,6 @@ Callback | Parameters
 
 <br><br>
 
-<a name="remove"></a>
-```lua
-Callback.remove(id) -> function  
-```
-
-Removes and returns a registered callback function.  
-The ID is the one from [`Callback.add`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#add).  
-
-**Parameters**  
-Parameter | Type | Description
-| - | - | -
-`id` | number | The unique ID of the registered function to remove.
-
-<br><br>
-
 <a name="remove_all"></a>
 ```lua
 Callback.remove_all() -> nil  
@@ -198,3 +188,59 @@ Automatically called when you hotload your mod.
 
 **Parameters**  
 None
+
+<br><br>
+
+<a name="wrap"></a>
+```lua
+Callback.wrap(id) -> Callback  
+```
+
+Returns a Callback wrapper containing the provided callback function ID.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`id` | number | The callback function ID to wrap.
+
+<br><br>
+
+---
+
+## Instance Methods  
+
+<a name="remove"></a>
+```lua
+callback:remove() -> function  
+```
+
+Removes and returns the registered callback function.  
+
+**Parameters**  
+None
+
+<br><br>
+
+<a name="is_enabled"></a>
+```lua
+callback:is_enabled() -> bool  
+```
+
+Returns `true` if the callback function is enabled.  
+
+**Parameters**  
+None
+
+<br><br>
+
+<a name="toggle"></a>
+```lua
+callback:toggle(bool) -> nil  
+```
+
+Toggles the enabled status of the registered callback function.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`bool` | bool | `true` - Enable function <br>`false` - Disable function
