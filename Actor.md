@@ -38,7 +38,7 @@ Actor wrappers are "children" of [`Instance`](https://github.com/ReturnsAPI/Retu
   * [`actor:equipment_get`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#equipment_get)  
   * [`actor:equipment_set`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#equipment_set)  
 
-* [**Instance Methods ([ActorSkill](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ActorSkill))**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#instance-methods-[actorskill](https://github.com/returnsapi/returnsapi/wiki/actorskill)  
+* [**Instance Methods (ActorSkill)**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#instance-methods-actorskill)  
   * [`actor:get_active_skill`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#get_active_skill)  
   * [`actor:get_default_skill`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#get_default_skill)  
   * [`actor:set_default_skill`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#set_default_skill)  
@@ -535,14 +535,14 @@ Parameter | Type | Description
 
 ---
 
-## Instance Methods ([ActorSkill](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ActorSkill))  
+## Instance Methods (ActorSkill)  
 
 <a name="get_active_skill"></a>
 ```lua
 actor:get_active_skill(slot) -> ActorSkill  
 ```
 
-Returns the active ActorSkill in the specified slot.  
+Returns the active [ActorSkill](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ActorSkill) in the specified slot.  
 This will be the same as `get_default_skill` if there are currently no overrides.  
 
 **Parameters**  
