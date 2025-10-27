@@ -23,6 +23,7 @@ they are no longer in use to free up memory.
   * [`map:delete`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Map#delete)  
   * [`map:delete_rvalue`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Map#delete_rvalue)  
   * [`map:clear`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Map#clear)  
+  * [`map:print`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Map#print)  
 
 <br><br>
 
@@ -191,6 +192,18 @@ map:clear() -> nil
 ```
 
 Deletes all key-value pairs in the map.  
+
+**Parameters**  
+None
+
+<br><br>
+
+<a name="print"></a>
+```lua
+map:print() -> nil  
+```
+
+Prints the map.  
 
 **Parameters**  
 None
