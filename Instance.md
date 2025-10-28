@@ -226,16 +226,23 @@ None
 
 <a name="is_colliding"></a>
 ```lua
+instance:is_colliding(instance, [x], [y]) -> bool  
 instance:is_colliding(object, [x], [y]) -> bool  
 ```
 
-Returns `true` if this instance is colliding with *any* instance of the specified object.  
+Returns `true` if this instance is colliding with a specified instance,  
+or *any* instance of a specified object.  
   
-**NOTE:** Checking for custom object collision  
-is *much* slower than a vanilla object.  
+**NOTE:** Checking for the latter with custom objects is *much* slower than with vanilla objects.  
 Be mindful of this.  
 
 **Parameters**  
+Parameter | Type | Description
+| - | - | -
+`instance` | Instance | The instance to check.
+`[x]` | number | *Optional.* The x position to check at. <br>Uses this instance's current position by default.
+`[y]` | number | *Optional.* The y position to check at. <br>Uses this instance's current position by default.
+
 Parameter | Type | Description
 | - | - | -
 `object` | Object | The object to check.
