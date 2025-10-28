@@ -15,6 +15,8 @@ local RAPI = mods["ReturnsAPI-ReturnsAPI"].setup()
 -- https://github.com/ReturnsAPI/ReturnsAPI/wiki/Importing
 ```
 
+Changelog can be found [here](https://github.com/ReturnsAPI/ReturnsAPI/blob/main/CHANGELOG.md).
+
 <br>
 
 **For new modders:**  
