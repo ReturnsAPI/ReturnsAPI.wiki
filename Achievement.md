@@ -259,7 +259,7 @@ achievement:set_unlock_skill(skill) -> nil
 Associates the achievement with a skill.  
   
 More specifically, it associates with all `SurvivorSkillLoadoutUnlockable`s  
-that are of the skill, so the skill must be added to the survivor(s) first.  
+that are of the skill, so the skill must be added to the survivor first.  
 
 **Parameters**  
 Parameter | Type | Description
