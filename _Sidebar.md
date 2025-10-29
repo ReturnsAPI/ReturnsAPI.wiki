@@ -24,6 +24,7 @@
     - [RecalculateStats](https://github.com/ReturnsAPI/ReturnsAPI/wiki/RecalculateStats)
     - [Script](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Script)
     - [TOML](https://github.com/ReturnsAPI/ReturnsAPI/wiki/TOML)
+    - [Tracer](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Tracer)
     - [Wrap](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Wrap)
 
     </details>
