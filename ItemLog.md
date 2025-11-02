@@ -84,7 +84,7 @@ Property | Type | Description
 `pickup_object_id` | number | The ID of the item's pickup object.  
 `sprite_id` | sprite | The sprite ID of the log.  
 `group` | number | The ordering "group" the log is placed in.  
-`achievement_id` | number | The achievement ID of the log. <br>If *not* `-1`, the log will be locked until the achievement is unlocked.  
+`achievement_id` | number | The achievement ID of the log. <br>If *not* `nil` or `-1`, the log will be locked until the achievement is unlocked.  
 
 <br><br>
 
