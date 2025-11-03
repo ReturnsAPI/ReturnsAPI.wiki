@@ -41,7 +41,7 @@ or returns the existing one if it does.
 Parameter | Type | Description
 | - | - | -
 `identifier` | string | The identifier for the sound.
-`path` | string | The file path to the sound. <br>`~` expands to your mod folder (without a trailing slash).
+`path` | string | The file path to the sound. <br>`~` expands to your mod folder.
 
 <br><br>
 
