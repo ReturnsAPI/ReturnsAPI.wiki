@@ -219,7 +219,7 @@ Parameter | Type | Description
 
 <a name="heal"></a>
 ```lua
-actor:heal(amount) -> nil  
+actor:heal(amount, [raw]) -> nil  
 ```
 
 Heals the actor (synced).  
@@ -230,6 +230,7 @@ Heals the actor (synced).
 Parameter | Type | Description
 | - | - | -
 `amount` | number | The amount to heal.
+`[raw]` | bool | *Optional.* If `true`, no HUD health bar flash appears (if healing the local <br>player), and Aegis does not proc on overheal. <br>`false` by default.
 
 <br><br>
 
