@@ -188,7 +188,7 @@ Seems to stack effects when called multiple times with different `kind`s.
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`direction` | number | The direction of knockback. <br>A negative value is left, and a positive value is right.
+`direction` | number | The direction of knockback. <br>A negative value is left, and a positive value is right <br>(actual value doesn't matter; just use `-1` and `1`).
 `[duration]` | number | *Optional.* The duration of knockback (in frames). <br>`20` by default.
 `[force]` | number | *Optional.* The force of knockback (in some unknown metric). <br>`3` by default.
 `[kind]` | number | *Optional.* The [kind](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#KnockbackKind) of knockback. <br>`Actor.KnockbackKind.STANDARD` (`1`) by default.

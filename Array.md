@@ -95,7 +95,7 @@ You can also use Lua syntax (e.g., `array[4]`), which starts at `1`.
 Parameter | Type | Description
 | - | - | -
 `index` | number | The index to get from.
-`[size]` | number | *Optional.* The size of the array, if it already known (this skips a `:size` call).
+`[size]` | number | *Optional.* The size of the array, if it already known (this skips a `:size()` call).
 
 <br><br>
 
@@ -236,16 +236,16 @@ Parameter | Type | Description
 | - | - | -
 `value` |  | The value to check.
 `[offset]` | number | *Optional.* The starting index of a subset to search in (`0`-based). <br>`0` by default.
-`[length]` | number | *Optional.* The length of the subset. <br>`#array` by default.
+`[length]` | number | *Optional.* The length of the subset. <br>`array:size()` by default.
 
 <br><br>
 
 <a name="find"></a>
 ```lua
-array:find(value) -> number  
+array:find(value) -> number or nil  
 ```
 
-Returns the index of the first occurence of the specified value.  
+Returns the index (starting at `0`) of the first occurence of the specified value, or `nil` if not found.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -259,7 +259,7 @@ Parameter | Type | Description
 array:sort([descending]) -> nil  
 ```
 
-Returns the index of the first occurence of the specified value.  
+Sorts the array in ascending or descending order.  
 
 **Parameters**  
 Parameter | Type | Description

@@ -233,10 +233,10 @@ Parameter | Type | Description
 
 <a name="find"></a>
 ```lua
-list:find(value) -> number  
+list:find(value) -> number or nil  
 ```
 
-Returns the index of the first occurence of the specified value.  
+Returns the index (starting at `0`) of the first occurence of the specified value, or `nil` if not found.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -250,7 +250,7 @@ Parameter | Type | Description
 list:sort([descending]) -> nil  
 ```
 
-Returns the index of the first occurence of the specified value.  
+Sorts the list in ascending or descending order.  
 
 **Parameters**  
 Parameter | Type | Description

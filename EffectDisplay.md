@@ -51,7 +51,7 @@ Returns a EffectDisplaySprite struct.
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`sprite` | sprite | The sprite ID.
+`sprite` | sprite | The sprite.
 `[priority]` | number | *Optional.* The [draw priority](https://github.com/ReturnsAPI/ReturnsAPI/wiki/EffectDisplay#DrawPriority). <br>`EffectDisplay.DrawPriority.ABOVE` by default.
 `[anim_speed]` | number | *Optional.* The animation speed. <br>`0` by default.
 `[x_origin]` | number | *Optional.* The x coordinate of the origin (offset). <br>`0` by default.

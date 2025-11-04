@@ -14,6 +14,11 @@
   * [`callback:is_enabled`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#is_enabled)  
   * [`callback:toggle`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#toggle)  
 
+* [**Static Methods (Custom Callbacks)**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#static-methods-custom-callbacks)  
+  * [`Callback.new`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#new)  
+  * [`Callback.find`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#find)  
+  * [`Callback.call`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#call)  
+
 <br><br>
 
 ---
@@ -64,6 +69,18 @@ Callback.ON_DAMAGED_PROC                      = 39
 Callback.ON_KILL_PROC                         = 40  
 Callback.NET_MESSAGE_ON_RECEIVED              = 41  
 Callback.CONSOLE_ON_COMMAND                   = 42  
+```
+
+<br><br>
+
+The following are custom callbacks added by ReturnsAPI.  
+
+```lua
+Callback.CUSTOM_START    = 10000  
+```
+
+```lua
+Callback.ON_HEAL    = 10000  
 ```
 
 <br><br>
@@ -148,32 +165,38 @@ Callback | Parameters
 `ON_STAGE_START` | None  
 `ON_SECOND` | `minute` (number) - Current minute on the timer <br>`second` (number) - Current second on the timer  
 `ON_MINUTE` | `minute` (number) - Current minute on the timer <br>`second` (number) - Current second on the timer  
-`ON_ATTACK_CREATE` |  
+`ON_ATTACK_CREATE` | `attack_info` (AttackInfo)  
 `ON_ATTACK_HIT` | `hit_info` (HitInfo)  
-`ON_ATTACK_HANDLE_START` |  
-`ON_ATTACK_HANDLE_END` |  
-`ON_DAMAGE_BLOCKED` |  
-`ON_ENEMY_INIT` |  
-`ON_ELITE_INIT` |  
+`ON_ATTACK_HANDLE_START` | `attack_info` (AttackInfo)  
+`ON_ATTACK_HANDLE_END` | `attack_info` (AttackInfo)  
+`ON_DAMAGE_BLOCKED` | `actor` (Actor) <br>`?` (?) <br>`?` (number)  
+`ON_ENEMY_INIT` | `actor` (Actor)  
+`ON_ELITE_INIT` | `actor` (Actor)  
 `ON_DEATH` | `actor` (Actor) - The actor that died <br>`out_of_bounds` (bool) - `true` if the actor died by falling out of bounds  
-`ON_PLAYER_INIT` |  
-`ON_PLAYER_STEP` |  
-`PRE_PLAYER_HUD_DRAW` |  
-`ON_PLAYER_HUD_DRAW` |  
-`ON_PLAYER_INVENTORY_UPDATE` |  
-`ON_PLAYER_DEATH` |  
-`ON_CHECKPOINT_RESPAWN` |  
-`ON_INPUT_PLAYER_DEVICE_UPDATE` |  
-`ON_PICKUP_COLLECTED` |  
-`ON_PICKUP_ROLL` |  
-`ON_EQUIPMENT_USE` |  
-`POST_EQUIPMENT_USE` |  
-`ON_INTERACTABLE_ACTIVATE` |  
-`ON_HIT_PROC` |  
-`ON_DAMAGED_PROC` |  
-`ON_KILL_PROC` |  
-`NET_MESSAGE_ON_RECEIVED` |  
-`CONSOLE_ON_COMMAND` | 
+`ON_PLAYER_INIT` | `player` (Player)  
+`ON_PLAYER_STEP` | `player` (Player)  
+`PRE_PLAYER_HUD_DRAW` | `player` (Player) <br>`x` (number) <br>`y` (number)  
+`ON_PLAYER_HUD_DRAW` | `player` (Player) <br>`x` (number) <br>`y` (number)  
+`ON_PLAYER_INVENTORY_UPDATE` | `player` (Player)  
+`ON_PLAYER_DEATH` | `player` (Player)  
+`ON_CHECKPOINT_RESPAWN` | `player` (Player)  
+`ON_INPUT_PLAYER_DEVICE_UPDATE` | `?` (number)  
+`ON_PICKUP_COLLECTED` | `pickup` (Instance) <br>`actor` (Actor)  
+`ON_PICKUP_ROLL` | `?` (?)  
+`ON_EQUIPMENT_USE` | `player` (Player) <br>`equipment` (Equipment) <br>`?` (bool) <br>`?` (number)  
+`POST_EQUIPMENT_USE` | `player` (Player) <br>`equipment` (Equipment) <br>`?` (bool) <br>`?` (number)  
+`ON_INTERACTABLE_ACTIVATE` | `interactable` (Instance) <br>`player` (Player)  
+`ON_HIT_PROC` | `attacker` (Actor) <br>`target` (Actor) <br>`hit_info` (HitInfo)  
+`ON_DAMAGED_PROC` | `actor` (Actor) <br>`hit_info` (HitInfo)  
+`ON_KILL_PROC` | `target` (Actor) <br>`attacker` (Actor)  
+`NET_MESSAGE_ON_RECEIVED` | `packet` (Packet) <br>`buffer` (Buffer) <br>`buffer_tell` (number) <br>`player` (Player)  
+`CONSOLE_ON_COMMAND` | `command` (string)  
+  
+**ReturnsAPI Custom Callbacks**  
+The following are custom callbacks added by ReturnsAPI.  
+Callback | Parameters  
+| --------------------------------- | ----------  
+`ON_HEAL` | `actor` (Actor) - The actor that is being healed. <br>`amount` (table) - The heal value; access with `.value`. <br><br>Set `amount.value` to change the heal value. <br>This is called *before* healing is applied, and does <br>*not* cover passive health regeneration or Sprouting Egg. 
 
 <br><br>
 
@@ -244,3 +267,54 @@ Toggles the enabled status of the registered callback function.
 Parameter | Type | Description
 | - | - | -
 `bool` | bool | `true` - Enable function <br>`false` - Disable function
+
+<br><br>
+
+---
+
+## Static Methods (Custom Callbacks)  
+
+<a name="new"></a>
+```lua
+Callback.new(identifier) -> number  
+```
+
+Creates a new custom callback with the given identifier if it does not already exist,  
+or returns the existing one if it does.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`identifier` | string | The identifier for the custom callback.
+
+<br><br>
+
+<a name="find"></a>
+```lua
+Callback.find(identifier, [namespace]) -> number or nil  
+```
+
+Searches for the specified custom callback and returns it.  
+If no namespace is provided, searches in your mod's namespace.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`identifier` | string | The identifier to search for.
+`[namespace]` | string | *Optional.* The namespace to search in.
+
+<br><br>
+
+<a name="call"></a>
+```lua
+Callback.call(callback, [...]) -> Any or nil  
+```
+
+Call a custom callback.  
+The return value is whatever the most recent return value of a callback function was.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`callback` | number | The custom callback to call.
+`[...]` |  | *Optional.* Optional values to pass to callback functions.
