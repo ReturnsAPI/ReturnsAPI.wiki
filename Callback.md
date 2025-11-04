@@ -8,16 +8,14 @@
   * [`Callback.add`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#add)  
   * [`Callback.remove_all`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#remove_all)  
   * [`Callback.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#wrap)  
+  * [`Callback.new`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#new)  
+  * [`Callback.find`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#find)  
+  * [`Callback.call`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#call)  
 
 * [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#instance-methods)  
   * [`callback:remove`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#remove)  
   * [`callback:is_enabled`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#is_enabled)  
   * [`callback:toggle`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#toggle)  
-
-* [**Static Methods (Custom Callbacks)**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#static-methods-custom-callbacks)  
-  * [`Callback.new`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#new)  
-  * [`Callback.find`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#find)  
-  * [`Callback.call`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#call)  
 
 <br><br>
 
@@ -228,51 +226,13 @@ Parameter | Type | Description
 
 <br><br>
 
----
-
-## Instance Methods  
-
-<a name="remove"></a>
-```lua
-callback:remove() -> function  
-```
-
-Removes and returns the registered callback function.  
-
-**Parameters**  
-None
-
-<br><br>
-
-<a name="is_enabled"></a>
-```lua
-callback:is_enabled() -> bool  
-```
-
-Returns `true` if the callback function is enabled.  
-
-**Parameters**  
-None
-
-<br><br>
-
-<a name="toggle"></a>
-```lua
-callback:toggle(bool) -> nil  
-```
-
-Toggles the enabled status of the registered callback function.  
-
-**Parameters**  
-Parameter | Type | Description
-| - | - | -
-`bool` | bool | `true` - Enable function <br>`false` - Disable function
-
-<br><br>
-
----
-
+<br><br>  
+  
+---  
+  
 ## Static Methods (Custom Callbacks)  
+
+<br><br>
 
 <a name="new"></a>
 ```lua
@@ -318,3 +278,45 @@ Parameter | Type | Description
 | - | - | -
 `callback` | number | The custom callback to call.
 `[...]` |  | *Optional.* Optional values to pass to callback functions.
+
+<br><br>
+
+---
+
+## Instance Methods  
+
+<a name="remove"></a>
+```lua
+callback:remove() -> function  
+```
+
+Removes and returns the registered callback function.  
+
+**Parameters**  
+None
+
+<br><br>
+
+<a name="is_enabled"></a>
+```lua
+callback:is_enabled() -> bool  
+```
+
+Returns `true` if the callback function is enabled.  
+
+**Parameters**  
+None
+
+<br><br>
+
+<a name="toggle"></a>
+```lua
+callback:toggle(bool) -> nil  
+```
+
+Toggles the enabled status of the registered callback function.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`bool` | bool | `true` - Enable function <br>`false` - Disable function
