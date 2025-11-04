@@ -78,7 +78,10 @@ Callback.CUSTOM_START    = 10000
 ```
 
 ```lua
-Callback.ON_HEAL    = 10000  
+Callback.ON_HEAL              = 10000  
+Callback.ON_SHIELD_BREAK      = 10001  
+Callback.ON_SKILL_ACTIVATE    = 10002  
+Callback.ON_EQUIPMENT_SWAP    = 10003  
 ```
 
 <br><br>
@@ -194,7 +197,10 @@ Callback | Parameters
 The following are custom callbacks added by ReturnsAPI.  
 Callback | Parameters  
 | --------------------------------- | ----------  
-`ON_HEAL` | `actor` (Actor) - The actor that is being healed. <br>`amount` (table) - The heal value; access with `.value`. <br><br>Set `amount.value` to change the heal value. <br>This is called *before* healing is applied, and does <br>*not* cover passive health regeneration or Sprouting Egg. 
+`ON_HEAL` | `actor` (Actor) - The actor that is being healed. <br>`amount` (table) - The heal value; access with `.value`. <br><br>Set `amount.value` to change the heal value (cannot be done as net client). <br>This is called *before* healing is applied, and does <br>*not* cover passive health regeneration or Sprouting Egg.  
+`ON_SHIELD_BREAK` | `actor` (Actor) <br>`hit_info` (HitInfo) <br><br>This only runs when the actor loses shield <br>from taking damage, not when setting `shield`.  
+`ON_SKILL_ACTIVATE` | `actor` (Actor) <br>`slot` (number)  
+`ON_EQUIPMENT_SWAP` | `actor` (Actor) <br>`new` (Equipment) <br>`old` (Equipment) <br><br>Runs *before* the equipment is actually set for the actor. 
 
 <br><br>
 
@@ -268,14 +274,14 @@ Parameter | Type | Description
 Callback.call(callback, [...]) -> Any or nil  
 ```
 
-Call a custom callback.  
+Call a custom callback; this should generally only be done by the custom callback creator.  
 The return value is whatever the most recent return value of a callback function was.  
 
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
 `callback` | number | The custom callback to call.
-`[...]` |  | *Optional.* Optional values to pass to callback functions.
+`[...]` |  | *Optional.* Optional values to pass to callback functions. <br>No wrapping/unwrapping is done on these <br>since this system is entirely Lua-sided.
 
 <br><br>
 
