@@ -226,8 +226,6 @@ Parameter | Type | Description
 
 <br><br>
 
-<br><br>  
-  
 ---  
   
 ## Static Methods (Custom Callbacks)  
