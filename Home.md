@@ -1,6 +1,6 @@
 Documentation for ReturnsAPI.  
 
-Include `ReturnsAPI-ReturnsAPI-0.1.35` as a dependency in `manifest.json`, and import it with:  
+Include `ReturnsAPI-ReturnsAPI-0.1.36` as a dependency in `manifest.json`, and import it with:  
 ```lua
 -- Automatically adds class references directly to your mod,
 -- and performs other actions (such as autoregistering for language loading)
