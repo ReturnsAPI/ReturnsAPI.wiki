@@ -41,7 +41,7 @@ Property | Type | Description
 | - | - | -  
 `value`/`cscriptref`| CScriptRef | *Read-only.* The `sol.CScriptRef*` being wrapped  
 `RAPI` | string | *Read-only.* The wrapper name.  
-`name` | string | *Read-only.* The script name.  
+`name`/`script_name`| string | *Read-only.* The script name.  
 `self` | Struct or Instance | The struct/instance binded as `self`; used when calling.  
 `other` | Struct or Instance | The struct/instance binded as `other`; used when calling.  
 

@@ -1,4 +1,5 @@
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#static-methods)  
+  * [`Util.get_namespace`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#get_namespace)  
   * [`Util.print`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#print)  
   * [`Util.type`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#type)  
   * [`Util.tostring`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#tostring)  
@@ -27,6 +28,20 @@
 ---
 
 ## Static Methods  
+
+<a name="get_namespace"></a>
+```lua
+Util.get_namespace(guid) -> string or nil  
+```
+
+Returns the namespace used by a mod.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`guid` | string | The guid of the mod.
+
+<br><br>
 
 <a name="print"></a>
 ```lua
