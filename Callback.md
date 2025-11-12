@@ -11,6 +11,7 @@
   * [`Callback.new`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#new)  
   * [`Callback.find`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#find)  
   * [`Callback.call`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#call)  
+  * [`Callback.has_any`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#has_any)  
 
 * [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#instance-methods)  
   * [`callback:remove`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#remove)  
@@ -197,7 +198,7 @@ Callback | Parameters
 The following are custom callbacks added by ReturnsAPI.  
 Callback | Parameters  
 | --------------------------------- | ----------  
-`ON_HEAL` | `actor` (Actor) - The actor that is being healed. <br>`amount` (table) - The heal value; access with `.value`. <br><br>Set `amount.value` to change the heal value (cannot be done as net client). <br>This is called *before* healing is applied, and does <br>*not* cover passive health regeneration or Sprouting Egg.  
+`ON_HEAL` | `actor` (Actor) - The actor that is being healed. <br>`amount` (table) - The heal value; access with `.value`. <br><br>Set `amount.value` to change the heal value. <br>This is called *before* healing is applied, and does <br>*not* cover passive health regeneration or Sprouting Egg.  
 `ON_SHIELD_BREAK` | `actor` (Actor) <br>`hit_info` (HitInfo) <br><br>This only runs when the actor loses shield <br>from taking damage, not when setting `shield`.  
 `ON_SKILL_ACTIVATE` | `actor` (Actor) <br>`slot` (number)  
 `ON_EQUIPMENT_SWAP` | `actor` (Actor) <br>`new` (Equipment) <br>`old` (Equipment) <br><br>Runs *before* the equipment is actually set for the actor. 
@@ -282,6 +283,21 @@ Parameter | Type | Description
 | - | - | -
 `callback` | number | The custom callback to call.
 `[...]` |  | *Optional.* Optional values to pass to callback functions. <br>No wrapping/unwrapping is done on these <br>since this system is entirely Lua-sided.
+
+<br><br>
+
+<a name="has_any"></a>
+```lua
+Callback.has_any(callback) -> bool  
+```
+
+Returns `true` if there are any callback functions present for the specified type.  
+You can use this as a check before running any logic for `Callback.call`.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`callback` | number | The callback to check.
 
 <br><br>
 
