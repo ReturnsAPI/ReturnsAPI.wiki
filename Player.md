@@ -65,4 +65,4 @@ For more general uses, use [`gm.input_check_*`](https://github.com/ReturnsAPI/Re
 Parameter | Type | Description
 | - | - | -
 `verb` | string | The verb to check.
-`[type]` | number | *Optional.* <br>`0` - Returns `true` if the verb input is being held. <br>`1` - Returns `true` if the verb input was just pressed. <br>`2` - Returns `true` if the verb input was just released. <br><br>`0` by default.
+`[type]` | number | *Optional.* <br>`0` - Returns `true` if the verb input is being held. <br>`1` - Returns `true` if the verb input was just pressed. <br>`-1` - Returns `true` if the verb input was just released. <br><br>`0` by default.

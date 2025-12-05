@@ -35,6 +35,7 @@ Actor wrappers are "children" of [`Instance`](https://github.com/ReturnsAPI/Retu
   * [`actor:buff_apply`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#buff_apply)  
   * [`actor:buff_remove`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#buff_remove)  
   * [`actor:buff_count`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#buff_count)  
+  * [`actor:buff_time`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#buff_time)  
   * [`actor:equipment_get`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#equipment_get)  
   * [`actor:equipment_set`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#equipment_set)  
 
@@ -500,6 +501,20 @@ actor:buff_count(buff) -> number
 ```
 
 Returns the number of stacks of the specified buff the actor has.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`buff` | Buff | The buff to check.
+
+<br><br>
+
+<a name="buff_time"></a>
+```lua
+actor:buff_time(buff) -> number  
+```
+
+Returns the remaining duration (in frames) of the specified buff the actor has.  
 
 **Parameters**  
 Parameter | Type | Description

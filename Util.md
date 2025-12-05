@@ -18,6 +18,8 @@
   * [`Util.table_to_string`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#table_to_string)  
   * [`Util.string_to_table`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#string_to_table)  
   * [`Util.setmetatable_gc`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#setmetatable_gc)  
+  * [`Util.set`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#set)  
+  * [`Util.enum`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#enum)  
   * [`Util.mixed_hyperbolic`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#mixed_hyperbolic)  
   * [`Util.benchmark`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#benchmark)  
   * [`Util.pad_string_left`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#pad_string_left)  
@@ -349,6 +351,37 @@ Parameter | Type | Description
 | - | - | -
 `table` | table | 
 `metatable` | table | The metatable to assign to the table.
+
+<br><br>
+
+<a name="set"></a>
+```lua
+Util.set(list) -> table  
+```
+
+Returns a set from a list of keys (i.e., table where `k = true` for all `k` in the list)  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`list` | table | The list of keys.
+
+<br><br>
+
+<a name="enum"></a>
+```lua
+Util.enum(list, [start], [add], [mult]) -> table  
+```
+
+Returns an enum from a list of keys (i.e., table where `k = <number>` for all `k` in the list)  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`list` | table | The list of keys.
+`[start]` | number | *Optional.* The starting value for the first element. <br>`1` by default.
+`[add]` | number | *Optional.* Increment for each key. <br>`1` by default.
+`[mult]` | number | *Optional.* Multiplier for each key (applied *after* `add`). <br>`1` by default.
 
 <br><br>
 
