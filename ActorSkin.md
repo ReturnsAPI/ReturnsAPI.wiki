@@ -4,8 +4,10 @@
 * [**Properties**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ActorSkin#properties)  
 
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ActorSkin#static-methods)  
+  * [`ActorSkin.new`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ActorSkin#new)  
   * [`ActorSkin.find`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ActorSkin#find)  
   * [`ActorSkin.find_all`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ActorSkin#find_all)  
+  * [`actorSkin:add_from_palette`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ActorSkin#add_from_palette)  
   * [`ActorSkin.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ActorSkin#wrap)  
 
 * [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ActorSkin#instance-methods)  
@@ -60,6 +62,23 @@ Property | Type | Description
 
 ## Static Methods  
 
+<a name="new"></a>
+```lua
+ActorSkin.new(identifier) -> ActorSkin  
+```
+
+Creates a new skin with the given identifier if it does not already exist,  
+or returns the existing one if it does.  
+  
+This should generally not be called; use [`add_from_palette`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ActorSkin#add_from_palette) instead.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`identifier` | string | The identifier for the skin.
+
+<br><br>
+
 <a name="find"></a>
 ```lua
 ActorSkin.find(identifier, [namespace]) -> ActorSkin or nil  
@@ -91,6 +110,30 @@ Parameter | Type | Description
 | - | - | -
 `filter` |  | The filter to search by.
 `[property]` | number | *Optional.* The property to check. <br>[`ActorSkin.Property.NAMESPACE`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ActorSkin#Property) by default.
+
+<br><br>
+
+<a name="add_from_palette"></a>
+```lua
+actorSkin:add_from_palette(survivor, identifiers, palette, [palette_portrait], [palette_loadout]) -> table  
+```
+
+Adds new skins from a palette sprite.  
+Returns a table of ActorSkins.  
+  
+If adding skins to a survivor without an existing `palette` (i.e., in the  
+case of new survivors), the first column should be the original colors.  
+  
+WIP  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`survivor` | Survivor | The survivor to add skins to.
+`identifiers` | table | A table of string identifiers for the skins (in order).
+`palette` | sprite | A sprite containing palette data for in-game sprites. <br>Each new skin should be in a single column, and the <br> width of the sprite is the amount of new skins to add.
+`[palette_portrait]` | sprite | *Optional.* A sprite containing palette data for the mini portrait. <br>Uses `palette` by default.
+`[palette_loadout]` | sprite | *Optional.* A sprite containing palette data for the select animation. <br>Uses `palette` by default.
 
 <br><br>
 
