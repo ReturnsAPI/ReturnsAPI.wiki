@@ -101,9 +101,9 @@ Property | Type | Description
 `sprite_idle` | sprite |  
 `sprite_portrait` | sprite |  
 `sprite_portrait_small` | sprite |  
-`sprite_palette` | sprite | **This should not be manually set.**  
-`sprite_portrait_palette` | sprite | Unused in vanilla, but used by ReturnsAPI. **This should not be manually set.**  
-`sprite_loadout_palette` | sprite | Unused in vanilla, but used by ReturnsAPI. **This should not be manually set.**  
+`sprite_palette` | |  
+`sprite_portrait_palette` | |  
+`sprite_loadout_palette` | |  
 `sprite_credits` | sprite |  
 `primary_color` | color |  
 `select_sound_id` | sound |  
@@ -113,8 +113,8 @@ Property | Type | Description
 `milestone_items_1` | |  
 `milestone_stages_1` | |  
 `on_init` | number | The ID of the callback that runs when an instance of the survivor is created. <br>The callback function should have the argument `actor`.  
-`on_step` | number | The ID of the callback that runs when (TODO). <br>The callback function should have the arguments `(TODO)`.  
-`on_remove` | number | The ID of the callback that runs when (TODO). <br>The callback function should have the arguments `(TODO)`.  
+`on_step` | number | The ID of the callback that runs when . <br>The callback function should have the arguments `(TODO)`.  
+`on_remove` | number | The ID of the callback that runs when . <br>The callback function should have the arguments `(TODO)`.  
 `is_secret` | bool |  
 `cape_offset` | Array | Stores the drawing offset for Prophet's Cape. <br>Array order: `x_offset, y_offset, x_offset_climbing, y_offset_climbing`  
 
