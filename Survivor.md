@@ -20,7 +20,6 @@
   * [`survivor:remove_skill_at_index`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor#remove_skill_at_index)  
   * [`survivor:get_skills`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor#get_skills)  
   * [`survivor:add_skin`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor#add_skin)  
-  * [`survivor:remove_skin`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor#remove_skin)  
   * [`survivor:get_achievement`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor#get_achievement)  
 
 <br><br>
@@ -67,6 +66,10 @@ Survivor.Property = {
     IS_SECRET                  = 32  
     CAPE_OFFSET                = 33  
 }
+```
+
+```lua
+Survivor.CUSTOM_START    = 16  
 ```
 
 <br><br>
@@ -346,30 +349,21 @@ Parameter | Type | Description
 
 <a name="add_skin"></a>
 ```lua
-survivor:add_skin(skin) -> nil  
+survivor:add_skin(identifiers, palette, palette_portrait, palette_loadout) -> nil  
 ```
 
-Adds a skin.  
-Does nothing if the skin is already present.  
+Adds a skin(s).  
+Existing identifiers will be overwritten with the new palette.  
+  
+For modded survivors, the **first skin added should be the default palette**.  
 
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`skin` | ActorSkin | The skin to add.
-
-<br><br>
-
-<a name="remove_skin"></a>
-```lua
-survivor:remove_skin(skin) -> nil  
-```
-
-Removes a skin.  
-
-**Parameters**  
-Parameter | Type | Description
-| - | - | -
-`skin` | ActorSkin | The skin to remove.
+`identifiers` | string or table | The identifier(s) for the skin(s); consider prefixing with your mod's namespace.. <br>If multiple skins are in the given sprites, pass a table of identifiers (one for each).
+`palette` | sprite | The palette sprite used in-run.
+`palette_portrait` | sprite | The palette sprite used in the character portrait. <br>Skin count (width) should be equal to `palette`.
+`palette_loadout` | sprite | The palette sprite used in the character select animation. <br>Skin count (width) should be equal to `palette`.
 
 <br><br>
 
