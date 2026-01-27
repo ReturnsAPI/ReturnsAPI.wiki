@@ -26,6 +26,7 @@ Property | Type | Description
 `identifier` | string | *Read-only.* The identifier for the sprite within the namespace.  
 `width` | number | *Read-only.* The width of the sprite (in pixels).  
 `height` | number | *Read-only.* The height of the sprite (in pixels).  
+`subimages` | number | *Read-only.* The number of subimages of the sprite.  
 
 <br><br>
 
