@@ -19,6 +19,8 @@
   * [`survivor:remove_skill`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor#remove_skill)  
   * [`survivor:remove_skill_at_index`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor#remove_skill_at_index)  
   * [`survivor:get_skills`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor#get_skills)  
+  * [`survivor:add_skin`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor#add_skin)  
+  * [`survivor:remove_skin`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor#remove_skin)  
   * [`survivor:get_achievement`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor#get_achievement)  
 
 <br><br>
@@ -101,9 +103,9 @@ Property | Type | Description
 `sprite_idle` | sprite |  
 `sprite_portrait` | sprite |  
 `sprite_portrait_small` | sprite |  
-`sprite_palette` | |  
-`sprite_portrait_palette` | |  
-`sprite_loadout_palette` | |  
+`sprite_palette` | sprite | **This should not be manually set.**  
+`sprite_portrait_palette` | sprite | Unused in vanilla, but used by ReturnsAPI. **This should not be manually set.**  
+`sprite_loadout_palette` | sprite | Unused in vanilla, but used by ReturnsAPI. **This should not be manually set.**  
 `sprite_credits` | sprite |  
 `primary_color` | color |  
 `select_sound_id` | sound |  
@@ -113,8 +115,8 @@ Property | Type | Description
 `milestone_items_1` | |  
 `milestone_stages_1` | |  
 `on_init` | number | The ID of the callback that runs when an instance of the survivor is created. <br>The callback function should have the argument `actor`.  
-`on_step` | number | The ID of the callback that runs when . <br>The callback function should have the arguments `(TODO)`.  
-`on_remove` | number | The ID of the callback that runs when . <br>The callback function should have the arguments `(TODO)`.  
+`on_step` | number | The ID of the callback that runs when (TODO). <br>The callback function should have the arguments `(TODO)`.  
+`on_remove` | number | The ID of the callback that runs when (TODO). <br>The callback function should have the arguments `(TODO)`.  
 `is_secret` | bool |  
 `cape_offset` | Array | Stores the drawing offset for Prophet's Cape. <br>Array order: `x_offset, y_offset, x_offset_climbing, y_offset_climbing`  
 
@@ -339,6 +341,35 @@ Returns a table containing a list of Skills belonging to the specified slot.
 Parameter | Type | Description
 | - | - | -
 `slot` | number | The [slot](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Skill#slot) to get from.
+
+<br><br>
+
+<a name="add_skin"></a>
+```lua
+survivor:add_skin(skin) -> nil  
+```
+
+Adds a skin.  
+Does nothing if the skin is already present.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`skin` | ActorSkin | The skin to add.
+
+<br><br>
+
+<a name="remove_skin"></a>
+```lua
+survivor:remove_skin(skin) -> nil  
+```
+
+Removes a skin.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`skin` | ActorSkin | The skin to remove.
 
 <br><br>
 

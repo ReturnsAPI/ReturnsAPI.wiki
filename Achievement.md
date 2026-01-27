@@ -17,6 +17,7 @@
   * [`achievement:set_unlock_equipment`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Achievement#set_unlock_equipment)  
   * [`achievement:set_unlock_item`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Achievement#set_unlock_item)  
   * [`achievement:set_unlock_skill`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Achievement#set_unlock_skill)  
+  * [`achievement:set_unlock_skin`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Achievement#set_unlock_skin)  
   * [`achievement:set_unlock_survivor`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Achievement#set_unlock_survivor)  
   * [`achievement:is_unlocked`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Achievement#is_unlocked)  
   * [`achievement:is_unlocked_any`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Achievement#is_unlocked_any)  
@@ -259,12 +260,29 @@ achievement:set_unlock_skill(skill) -> nil
 Associates the achievement with a skill.  
   
 More specifically, it associates with all `SurvivorSkillLoadoutUnlockable`s  
-that are of the skill, so the skill must be added to the survivor first.  
+that are of the skill, so the **skill must be added to the survivor first**.  
 
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
 `skill` | Skill | The skill to associate with.
+
+<br><br>
+
+<a name="set_unlock_skin"></a>
+```lua
+achievement:set_unlock_skin(skin) -> nil  
+```
+
+Associates the achievement with a skin.  
+  
+More specifically, it associates with all `SurvivorSkinLoadoutUnlockable`s  
+that are of the skin, so the **skin must be added to the survivor first**.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`skin` | ActorSkin | The skin to associate with.
 
 <br><br>
 
