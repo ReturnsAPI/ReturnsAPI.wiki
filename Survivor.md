@@ -1,5 +1,6 @@
 * [**Enums**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor#enums)  
   * [`Survivor.Property`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor#Property)  
+  * [`Survivor.Class`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor#Class)  
 
 * [**Properties**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor#properties)  
 
@@ -65,6 +66,28 @@ Survivor.Property = {
     ON_REMOVE                  = 31  
     IS_SECRET                  = 32  
     CAPE_OFFSET                = 33  
+}
+```
+
+<a name="Class"></a>
+```lua
+Survivor.Class = {
+    COMMANDO     = 0  
+    HUNTRESS     = 1  
+    ENFORCER     = 2  
+    BANDIT       = 3  
+    HAND         = 4  
+    ENGINEER     = 5  
+    MINER        = 6  
+    SNIPER       = 7  
+    ACRID        = 8  
+    MERCENARY    = 9  
+    LOADER       = 10  
+    CHEF         = 11  
+    PILOT        = 12  
+    ARTIFICER    = 13  
+    DRIFTER      = 14  
+    ROBOMANDO    = 15  
 }
 ```
 
