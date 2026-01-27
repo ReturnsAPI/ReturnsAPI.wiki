@@ -376,6 +376,7 @@ survivor:add_skin(identifiers, palette, palette_portrait, palette_loadout) -> ni
 ```
 
 Adds a skin(s).  
+New skins are added just before the Judgement skin.  
 Existing identifiers will be overwritten with the new palette.  
   
 For modded survivors, the **first skin added should be the default palette**.  
@@ -383,7 +384,7 @@ For modded survivors, the **first skin added should be the default palette**.
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`identifiers` | string or table | The identifier(s) for the skin(s); consider prefixing with your mod's namespace.. <br>If multiple skins are in the given sprites, pass a table of identifiers (one for each).
+`identifiers` | string or table | The identifier(s) for the skin(s); consider prefixing with your mod's namespace. <br>If multiple skins are in the given sprites, pass a table of identifiers (one for each).
 `palette` | sprite | The palette sprite used in-run.
 `palette_portrait` | sprite | The palette sprite used in the character portrait. <br>Skin count (width) should be equal to `palette`.
 `palette_loadout` | sprite | The palette sprite used in the character select animation. <br>Skin count (width) should be equal to `palette`.
