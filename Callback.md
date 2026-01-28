@@ -6,6 +6,7 @@
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#static-methods)  
   * [`Callback.get_type_name`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#get_type_name)  
   * [`Callback.add`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#add)  
+  * [`Callback.add_SO`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#add_SO)  
   * [`Callback.remove_all`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#remove_all)  
   * [`Callback.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#wrap)  
   * [`Callback.new`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#new)  
@@ -202,6 +203,30 @@ Callback | Parameters
 `ON_SHIELD_BREAK` | `actor` (Actor) <br>`hit_info` (HitInfo) <br><br>This only runs when the actor loses shield <br>from taking damage, not when setting `shield`.  
 `ON_SKILL_ACTIVATE` | `actor` (Actor) <br>`slot` (number)  
 `ON_EQUIPMENT_SWAP` | `actor` (Actor) <br>`new` (Equipment) <br>`old` (Equipment) <br><br>Runs *before* the equipment is actually set for the actor. 
+
+<br><br>
+
+<a name="add_SO"></a>
+```lua
+Callback.add_SO(callback, fn) -> Callback  
+Callback.add_SO(callback, priority, fn) -> Callback  
+```
+
+Variant of [`Callback.add`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#add) that passes `self, other`  
+as the first two arguments to the callback function,  
+which may have useful context for some callback types.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`callback` | number | The [callback type](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#constants) to register under.
+`fn` | function | The function to register. <br>The parameters for it are `self, other`, followed <br>by parameters of the callback type (see above).
+
+Parameter | Type | Description
+| - | - | -
+`callback` | number | The [callback type](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#constants) to register under.
+`priority` | number | The priority of the function. <br>Higher values run before lower ones; can be negative. <br>`Callback.Priority.NORMAL` (`0`) by default.
+`fn` | function | The function to register. <br>The parameters for it are `self, other`, followed <br>by parameters of the callback type (see above).
 
 <br><br>
 

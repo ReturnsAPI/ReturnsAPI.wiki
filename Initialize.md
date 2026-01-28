@@ -42,7 +42,7 @@ Initialize.add_hotloadable(fn) -> nil
 Initialize.add_hotloadable(priority, fn) -> nil  
 ```
 
-Version of [`add`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Initialize#add) that automatically calls the function  
+Variant of [`Initialize.add`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Initialize#add) that automatically calls the function  
 again when your mod is hotloaded after ReturnsAPI's initialization loop.  
 
 **Parameters**  
