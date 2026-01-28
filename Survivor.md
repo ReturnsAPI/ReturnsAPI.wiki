@@ -376,7 +376,6 @@ survivor:add_skin(identifiers, palette, palette_portrait, palette_loadout) -> ni
 ```
 
 Adds a skin(s).  
-New skins are added just before the Judgement skin.  
 Existing identifiers will be overwritten with the new palette.  
   
 For modded survivors, the **first skin added should be the default palette**.  
