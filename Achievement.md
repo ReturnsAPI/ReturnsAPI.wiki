@@ -274,6 +274,8 @@ Parameter | Type | Description
 achievement:set_unlock_skin(skin) -> nil  
 ```
 
+(TODO)  
+  
 Associates the achievement with a skin.  
   
 More specifically, it associates with all `SurvivorSkinLoadoutUnlockable`s  
