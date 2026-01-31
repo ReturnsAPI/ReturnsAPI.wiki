@@ -1,5 +1,9 @@
 * [**Constants**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/AttackFlag#constants)  
 
+* [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/AttackFlag#static-methods)  
+  * [`AttackFlag.new`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/AttackFlag#new)  
+  * [`AttackFlag.find`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/AttackFlag#find)  
+
 <br><br>
 
 ---
@@ -40,3 +44,42 @@ AttackFlag.INFLICT_ARTI_FLAME_DOT      = 27
 AttackFlag.SAWMERANG                   = 28  
 AttackFlag.FORCE_PROC                  = 29  
 ```
+
+```lua
+AttackFlag.CUSTOM_START    = 32  
+```
+
+<br><br>
+
+---
+
+## Static Methods  
+
+<a name="new"></a>
+```lua
+AttackFlag.new(identifier) -> number  
+```
+
+Allocates a new attack flag value for the given identifier if it does not already exist,  
+or returns the existing one if it does.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`identifier` | string | The identifier for the item tier.
+
+<br><br>
+
+<a name="find"></a>
+```lua
+AttackFlag.find(identifier, [namespace]) -> number  
+```
+
+Searches for the specified attack flag value and returns it.  
+If no namespace is provided, searches in your mod's namespace.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`identifier` | string | The identifier to search for.
+`[namespace]` | string | *Optional.* The namespace to search in.
