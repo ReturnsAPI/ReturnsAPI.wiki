@@ -66,7 +66,7 @@ or returns the existing one if it does.
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`identifier` | string | The identifier for the item tier.
+`identifier` | string | The identifier for the attack flag.
 
 <br><br>
 
