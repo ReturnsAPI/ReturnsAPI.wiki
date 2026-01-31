@@ -6,7 +6,7 @@
 
 ## Constants  
 
-The actual values used in-game are $2^n$ (i.e., bitwise).  
+The actual values used by the game are $2^n$ (i.e., bitwise).  
 
 ```lua
 AttackFlag.CD_RESET_ON_KILL            = 0  
