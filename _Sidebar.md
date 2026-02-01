@@ -6,26 +6,25 @@
     <summary>General (need to sort)</summary>
 
     - [ActorSkill](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ActorSkill)
-    - [Alarm](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Alarm)
-    - [AttackFlag](https://github.com/ReturnsAPI/ReturnsAPI/wiki/AttackFlag)
-    - [AttackInfo](https://github.com/ReturnsAPI/ReturnsAPI/wiki/AttackInfo)
-    - [Callback](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback)
     - [Class](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Class)
     - [Color](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Color)
-    - [DamageCalculate](https://github.com/ReturnsAPI/ReturnsAPI/wiki/DamageCalculate)
-    - [DamageDodge](https://github.com/ReturnsAPI/ReturnsAPI/wiki/DamageDodge)
     - [EffectDisplay](https://github.com/ReturnsAPI/ReturnsAPI/wiki/EffectDisplay)
     - [Global](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Global)
     - [GM](https://github.com/ReturnsAPI/ReturnsAPI/wiki/GM)
-    - [HitInfo](https://github.com/ReturnsAPI/ReturnsAPI/wiki/HitInfo)
-    - [Hook](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Hook)
     - [Initialize](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Initialize)
     - [Language](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Language)
     - [RecalculateStats](https://github.com/ReturnsAPI/ReturnsAPI/wiki/RecalculateStats)
     - [Script](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Script)
     - [TOML](https://github.com/ReturnsAPI/ReturnsAPI/wiki/TOML)
-    - [Tracer](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Tracer)
     - [Wrap](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Wrap)
+
+    </details>
+
+    <details open>
+    <summary>Callbacks</summary>
+
+    - [Callback](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback)
+    - [Hook](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Hook)
 
     </details>
 
@@ -36,6 +35,7 @@
     - [Math](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Math)
     - [Vector](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Vector)
     - [ReadOnly](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ReadOnly)
+    - [Alarm](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Alarm)
 
     </details>
 
@@ -90,6 +90,18 @@
 
     - [ItemTier](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ItemTier)
     - [LootPool](https://github.com/ReturnsAPI/ReturnsAPI/wiki/LootPool)
+
+    </details>
+
+    <details open>
+    <summary>Attack and Damage-related</summary>
+
+    - [AttackInfo](https://github.com/ReturnsAPI/ReturnsAPI/wiki/AttackInfo)
+    - [HitInfo](https://github.com/ReturnsAPI/ReturnsAPI/wiki/HitInfo)
+    - [AttackFlag](https://github.com/ReturnsAPI/ReturnsAPI/wiki/AttackFlag)
+    - [Tracer](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Tracer)
+    - [DamageCalculate](https://github.com/ReturnsAPI/ReturnsAPI/wiki/DamageCalculate)
+    - [DamageDodge](https://github.com/ReturnsAPI/ReturnsAPI/wiki/DamageDodge)
 
     </details>
 
