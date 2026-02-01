@@ -124,7 +124,7 @@
     </details>
 
     <details open>
-    <summary>ModOptions</summary>
+    <summary>Custom Settings</summary>
 
     - [ModOptions](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ModOptions)
     - [ModOptionsButton](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ModOptionsButton)
