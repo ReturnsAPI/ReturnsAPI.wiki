@@ -6,6 +6,7 @@
     <summary>General (need to sort)</summary>
 
     - [ActorSkill](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ActorSkill)
+    - [Alarm](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Alarm)
     - [Class](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Class)
     - [Color](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Color)
     - [EffectDisplay](https://github.com/ReturnsAPI/ReturnsAPI/wiki/EffectDisplay)
@@ -35,7 +36,6 @@
     - [Math](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Math)
     - [Vector](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Vector)
     - [ReadOnly](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ReadOnly)
-    - [Alarm](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Alarm)
 
     </details>
 
