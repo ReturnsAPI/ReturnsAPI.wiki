@@ -16,7 +16,6 @@
     - [Language](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Language)
     - [RecalculateStats](https://github.com/ReturnsAPI/ReturnsAPI/wiki/RecalculateStats)
     - [Script](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Script)
-    - [TOML](https://github.com/ReturnsAPI/ReturnsAPI/wiki/TOML)
     - [Wrap](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Wrap)
 
     </details>
@@ -36,6 +35,7 @@
     - [Math](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Math)
     - [Vector](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Vector)
     - [ReadOnly](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ReadOnly)
+    - [TOML](https://github.com/ReturnsAPI/ReturnsAPI/wiki/TOML)
 
     </details>
 
