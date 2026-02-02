@@ -3,6 +3,7 @@
   * [`Util.print`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#print)  
   * [`Util.type`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#type)  
   * [`Util.tostring`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#tostring)  
+  * [`Util.print_table`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#print_table)  
   * [`Util.log_hook`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#log_hook)  
   * [`Util.gm_trace`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#gm_trace)  
   * [`Util.bool`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#bool)  
@@ -101,6 +102,40 @@ the original is saved as `lua_tostring()`.
 Parameter | Type | Description
 | - | - | -
 `value` |  | The value to make a string representation of.
+
+<br><br>
+
+<a name="print_table"></a>
+```lua
+Util.print_table(t) -> nil  
+```
+
+Prints a table recursively.  
+  
+E.g.,  
+```lua  
+local t = {[1] = "abc", [2] = 123, [3] = {[1] = "def", [2] = "what", bruh = {baz = "qux"}}, foo = "bar", vec = Vector.ZERO, quux = {okay = Instance.wrap(-4)}}  
+Util.print_table(t)  
+```  
+```  
+From '...<file.lua>' (line <line>)  
+1 = "abc"  
+2 = 123  
+3:  
+    1 = "def"  
+    2 = "what"  
+    bruh:  
+        baz = "qux"  
+vec = <0, 0>  
+quux:  
+    okay = Instance: 00000242806A2388  
+foo = "bar"  
+```  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`t` | table | The table to print.
 
 <br><br>
 
