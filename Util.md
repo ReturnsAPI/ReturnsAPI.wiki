@@ -3,11 +3,11 @@
   * [`Util.print`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#print)  
   * [`Util.type`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#type)  
   * [`Util.tostring`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#tostring)  
-  * [`Util.print_table`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#print_table)  
   * [`Util.log_hook`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#log_hook)  
   * [`Util.gm_trace`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#gm_trace)  
   * [`Util.bool`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#bool)  
   * [`Util.chance`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#chance)  
+  * [`Util.table_print`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#table_print)  
   * [`Util.table_has`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#table_has)  
   * [`Util.table_find`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#table_find)  
   * [`Util.table_remove_value`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#table_remove_value)  
@@ -105,40 +105,6 @@ Parameter | Type | Description
 
 <br><br>
 
-<a name="print_table"></a>
-```lua
-Util.print_table(t) -> nil  
-```
-
-Prints a table recursively.  
-  
-E.g.,  
-```lua  
-local t = {[1] = "abc", [2] = 123, [3] = {[1] = "def", [2] = "what", bruh = {baz = "qux"}}, foo = "bar", vec = Vector.ZERO, quux = {okay = Instance.wrap(-4)}}  
-Util.print_table(t)  
-```  
-```  
-From '...<file.lua>' (line <line>)  
-1 = "abc"  
-2 = 123  
-3:  
-    1 = "def"  
-    2 = "what"  
-    bruh:  
-        baz = "qux"  
-vec = <0, 0>  
-quux:  
-    okay = Instance: 00000242806A2388  
-foo = "bar"  
-```  
-
-**Parameters**  
-Parameter | Type | Description
-| - | - | -
-`t` | table | The table to print.
-
-<br><br>
-
 <a name="log_hook"></a>
 ```lua
 Util.log_hook(self, other, result, args) -> nil  
@@ -213,6 +179,40 @@ Returns `true` on success, and `false` otherwise.
 Parameter | Type | Description
 | - | - | -
 `n` | number | The chance to succeed, between `0` and `1`.
+
+<br><br>
+
+<a name="table_print"></a>
+```lua
+Util.table_print(t) -> nil  
+```
+
+Prints a table recursively.  
+  
+E.g.,  
+```lua  
+local t = {[1] = "abc", [2] = 123, [3] = {[1] = "def", [2] = "what", bruh = {baz = "qux"}}, foo = "bar", vec = Vector.ZERO, quux = {okay = Instance.wrap(-4)}}  
+Util.table_print(t)  
+```  
+```  
+From '...<file.lua>' (line <line>)  
+1 = "abc"  
+2 = 123  
+3:  
+    1 = "def"  
+    2 = "what"  
+    bruh:  
+        baz = "qux"  
+vec = <0, 0>  
+quux:  
+    okay = Instance: 00000242806A2388  
+foo = "bar"  
+```  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`t` | table | The table to print.
 
 <br><br>
 
