@@ -5,6 +5,8 @@ as well as allowing GM function calls with the instance passed in as `self`/`oth
 
 ---
 
+* [**Constants**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#constants)  
+
 * [**Properties**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#properties)  
 
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#static-methods)  
@@ -28,6 +30,16 @@ as well as allowing GM function calls with the instance passed in as `self`/`oth
   * [`instance:get_collisions_circle`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#get_collisions_circle)  
   * [`instance:has_tag`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#has_tag)  
   * [`instance:print_variables`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#print_variables)  
+
+<br><br>
+
+---
+
+## Constants  
+
+```lua
+Instance.INVALID    = Instance  
+```
 
 <br><br>
 
