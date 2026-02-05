@@ -13,6 +13,7 @@ as well as allowing GM function calls with the instance passed in as `self`/`oth
   * [`Instance.destroy`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#destroy-static)  
   * [`Instance.find`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#find)  
   * [`Instance.find_all`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#find_all)  
+  * [`Instance.nearest`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#nearest)  
   * [`Instance.count`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#count)  
   * [`Instance.get_data`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#get_data)  
   * [`Instance.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#wrap)  
@@ -130,6 +131,23 @@ Try not to call this too much.
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
+`object` | Object | The object to check.
+
+<br><br>
+
+<a name="nearest"></a>
+```lua
+Instance.nearest(x, y, object) -> Instance  
+```
+
+Returns the instance of the given object nearest to the specified position.  
+Works with custom objects too.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`x` | number | The x position to check from.
+`y` | number | The y position to check from.
 `object` | Object | The object to check.
 
 <br><br>
