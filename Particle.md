@@ -13,7 +13,6 @@
 * [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Particle#instance-methods)  
   * [`particle:create`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Particle#create)  
   * [`particle:create_color`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Particle#create_color)  
-  * [`particle:get_identifier`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Particle#get_identifier)  
 
 * [**Particle Property Setters**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Particle#particle-property-setters)  
 
@@ -181,18 +180,6 @@ Parameter | Type | Description
 `[color]` | color | *Optional.* The color to blend. <br>`Color.WHITE` by default.
 `[count]` | number | *Optional.* The number of particles to spawn. <br>`1` by default.
 `[system]` | number | *Optional.* The [particle system](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Particle#System) to use. <br>`Particle.System.ABOVE` by default.
-
-<br><br>
-
-<a name="get_identifier"></a>
-```lua
-particle:get_identifier() -> string  
-```
-
-Returns the identifier of the particle.  
-
-**Parameters**  
-None
 
 <br><br>
 
