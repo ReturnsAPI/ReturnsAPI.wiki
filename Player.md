@@ -37,7 +37,7 @@ Player.get_local() -> Player or Instance
 ```
 
 Returns the Player instance of this game client,  
-or an invalid Instance if they do not exist.  
+or an {invalid instance | Instance#INVALID} if they do not exist.  
   
 On the character select screen in online multiplayer,  
 this will return the local `oPrePlayer`.  
