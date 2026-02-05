@@ -107,7 +107,7 @@ Instance.find(object, n) -> Instance
 ```
 
 Returns the first (or *n*-th) instance of the specified object,  
-or an invalid instance (value `nil` and id `-4`).  
+or an invalid instance (value `nil` and id `-4`) if none are found.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -140,7 +140,9 @@ Parameter | Type | Description
 Instance.nearest(x, y, object) -> Instance  
 ```
 
-Returns the instance of the given object nearest to the specified position.  
+Returns the instance of the given object nearest to the specified position,  
+or an invalid instance (value `nil` and id `-4`) if none are found.  
+  
 Works with custom objects too.  
 
 **Parameters**  
