@@ -38,7 +38,7 @@ as well as allowing GM function calls with the instance passed in as `self`/`oth
 ## Constants  
 
 ```lua
-Instance.INVALID    = Instance  
+Instance.INVALID    = Instance_with_value_`nil`_and_id_`-4`  
 ```
 
 <br><br>
