@@ -1,5 +1,5 @@
 A native implementation of RoRR's `stopwatch` system.  
-Only runs when unpaused.  
+Does not run while paused in a singleplayer run.  
 
 ```lua
 local timer  = Timer(60)    -- Default duration of 0 frames
