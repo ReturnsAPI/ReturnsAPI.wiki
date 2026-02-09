@@ -12,7 +12,7 @@ timer:stop()              -- Stop the timer
 
 timer.duration            -- Last set duration
 timer.time_left           -- (Read-only) Time left in frames; can be a negative value (which means "time elapsed since end time")
-timer.finished            -- (Read-only) `true` if timer has finished
+timer.finished            -- (Read-only) `true` if timer is finished
 ```
   
 <br><br>
