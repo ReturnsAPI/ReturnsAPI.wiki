@@ -10,8 +10,9 @@ timer2:start(60)          -- Start the timer at 60 frames; overwrites last set d
 
 timer:stop()              -- Stop the timer
 
-timer.time_left           -- Time left in frames; can be a negative value (which means "time elapsed since end time")
-timer.finished            -- `true` if timer has finished
+timer.duration            -- Last set duration
+timer.time_left           -- (Read-only) Time left in frames; can be a negative value (which means "time elapsed since end time")
+timer.finished            -- (Read-only) `true` if timer has finished
 ```
   
 <br><br>
