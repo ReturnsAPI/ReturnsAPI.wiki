@@ -35,6 +35,7 @@
     - [Math](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Math)
     - [Vector](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Vector)
     - [ReadOnly](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ReadOnly)
+    - [Timer](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Timer)
     - [TOML](https://github.com/ReturnsAPI/ReturnsAPI/wiki/TOML)
 
     </details>
