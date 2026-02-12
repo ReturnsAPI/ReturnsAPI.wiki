@@ -34,4 +34,4 @@ Prints a message to the console.
 Parameter | Type | Description
 | - | - | -
 `message` | string | The message to print to the console.
-`[col]` | color | *Optional.* The color of the message. <br>`Color.Console.BLUE` by default.
+`[col]` | color | *Optional.* The color of the message. <br>[`Color.Console.BLUE`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Color#Console) by default.
