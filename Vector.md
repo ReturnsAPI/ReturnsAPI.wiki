@@ -38,6 +38,10 @@ print(v4 / 2)               -- <0.5, 1>
 -- Negation
 print(-v4)                  -- <-1, -2>
 
+-- Methods
+local v6 = v2.normalize()   -- v6 = <0.55470019622523, 0.83205029433784>
+local v7 = v3.rotate(180)   -- v7 = <1, 0>
+
 -- Constants
 print(Vector.ZERO)          -- <0, 0>
 print(Vector.ONE)           -- <1, 1>
