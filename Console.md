@@ -10,16 +10,36 @@
 
 <a name="new"></a>
 ```lua
-Console.new(signature, [fn]) -> nil  
+Console.new(data) -> nil  
 ```
 
 Creates a new console command.  
+  
+E.g.,  
+```lua  
+Console.new{  
+    "my_command (some_parameter) [some_optional]",  
+    {  
+        "Does a thing.",  
+        {"(some_parameter)", "number", "Some numerical value."},  
+        {"[some_optional]",  "string", "Some optional string value."},  
+    }  
+    function(args)  
+        if #args < 1 then  
+            Console.print("Enter a valid number.")  
+            return  
+        end  
+  
+        -- Do something  
+        -- ...  
+    end  
+}  
+```  
 
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`signature` | string | The signature of the argument. <br>Format: `"command_name (required) [optional] ..."`
-`[fn]` | function | *Optional.* The function to register. <br>The parameters for it is `args`. <br>If there is an existing function, this will replace it.
+`data` | table | A table containing data about the command to add. <br>The signature should have the format `"command_name (required) [optional] ..."` <br>See example below.
 
 <br><br>
 
