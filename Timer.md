@@ -2,8 +2,8 @@ A native implementation of RoRR's `stopwatch` system.
 Does not run while paused in a singleplayer run.  
 
 ```lua
-local timer = Timer(60)   -- Create a new timer that autostart at 60 frames
-                          -- If no argument is passed, defaults to 0 frames
+local timer  = Timer(60)         -- Create a new timer that has a "last set duration" of 60 frames
+local timer2 = Timer(60, true)   -- If second arg is `true`, autostarts the timer on creation
 
 timer:start()             -- Start the timer at last set duration (in this case, 60 frames)
 timer:start(30)           -- Start the timer at 30 frames; overwrites last set duration
