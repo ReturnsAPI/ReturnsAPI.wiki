@@ -19,7 +19,7 @@ Creates a new console command.
 Parameter | Type | Description
 | - | - | -
 `signature` | string | The signature of the argument. <br>Format: `"command_name (required) [optional] ..."`
-`[fn]` | function | *Optional.* The function to register. <br>The parameters for it is `args`. <br>If there is an existing function, <br>this will replace it.
+`[fn]` | function | *Optional.* The function to register. <br>The parameters for it is `args`. <br>If there is an existing function, this will replace it.
 
 <br><br>
 
