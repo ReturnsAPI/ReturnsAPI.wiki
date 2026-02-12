@@ -28,7 +28,7 @@ Console.new{
         "Does a thing.",  
         {"(some_parameter)", "number", "Some numerical value."},  
         {"[some_optional]",  "string", "Some optional string value."},  
-    }  
+    },  
     function(args)  
         if #args < 1 then  
             Console.print("Enter a valid number.")  
