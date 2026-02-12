@@ -15,6 +15,11 @@ Console.new(data) -> nil
 
 Creates a new console command.  
   
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`data` | table | A table containing data about the command to add. <br>The signature should have the format `"command_name (required) [optional] ..."` <br>See example below.  
+  
 E.g.,  
 ```lua  
 Console.new{  
@@ -34,12 +39,7 @@ Console.new{
         -- ...  
     end  
 }  
-```  
-
-**Parameters**  
-Parameter | Type | Description
-| - | - | -
-`data` | table | A table containing data about the command to add. <br>The signature should have the format `"command_name (required) [optional] ..."` <br>See example below.
+``` 
 
 <br><br>
 
