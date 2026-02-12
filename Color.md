@@ -11,6 +11,7 @@ Alias: `Colour`
 * [**Enums**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Color#enums)  
   * [`Color.Item`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Color#Item)  
   * [`Color.Text`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Color#Text)  
+  * [`Color.Console`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Color#Console)  
 
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Color#static-methods)  
   * [`Color.from_hex`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Color#from_hex)  
@@ -88,6 +89,19 @@ Color.Text = {
     LTGREY    = 0xc0c0c0  
     DKGRAY    = 0x808080  
     DKGREY    = 0x808080  
+}
+```
+
+<a name="Console"></a>
+```lua
+Color.Console = {
+    WHITE     = 0x9b938c, -- Input  
+    RED       = 0x3d33cc  
+    GREEN     = 0x54ad48  
+    BLUE      = 0xcc9b5f, -- Response  
+    PINK      = 0xb563af  
+    PURPLE    = 0xb55174  
+    BLACK     = 0x564e4b  
 }
 ```
 
