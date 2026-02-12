@@ -9,6 +9,7 @@
     - [Alarm](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Alarm)
     - [Class](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Class)
     - [Color](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Color)
+    - [Console](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Console)
     - [EffectDisplay](https://github.com/ReturnsAPI/ReturnsAPI/wiki/EffectDisplay)
     - [Global](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Global)
     - [GM](https://github.com/ReturnsAPI/ReturnsAPI/wiki/GM)
