@@ -1,3 +1,5 @@
+* [**Properties**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Sprite#properties)  
+
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Sprite#static-methods)  
   * [`Sprite.new`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Sprite#new)  
   * [`Sprite.find`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Sprite#find)  
@@ -8,6 +10,23 @@
   * [`sprite:set_origin`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Sprite#set_origin)  
   * [`sprite:set_speed`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Sprite#set_speed)  
   * [`sprite:set_collision_mask`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Sprite#set_collision_mask)  
+
+<br><br>
+
+---
+
+## Properties  
+
+**Wrapper**  
+Property | Type | Description  
+| - | - | -  
+`value` | number | *Read-only.* The sprite ID being wrapped.  
+`RAPI` | string | *Read-only.* The wrapper name.  
+`namespace` | string | *Read-only.* The namespace the sprite is in.  
+`identifier` | string | *Read-only.* The identifier for the sprite within the namespace.  
+`width` | number | *Read-only.* The width of the sprite (in pixels).  
+`height` | number | *Read-only.* The height of the sprite (in pixels).  
+`subimages` | number | *Read-only.* The number of subimages of the sprite.  
 
 <br><br>
 
@@ -27,7 +46,7 @@ or returns the existing one if it does.
 Parameter | Type | Description
 | - | - | -
 `identifier` | string | The identifier for the sprite.
-`path` | string | The file path to the sprite. <br>`~` expands to your mod folder (without a trailing slash).
+`path` | string | The file path to the sprite. <br>`~` expands to your mod folder.
 `[image_number]` | number | *Optional.* The number of subimages. <br>`1` by default.
 `[x_origin]` | number | *Optional.* The x coordinate of the origin (offset). <br>`0` by default.
 `[y_origin]` | number | *Optional.* The y coordinate of the origin (offset). <br>`0` by default.
@@ -118,16 +137,14 @@ Parameter | Type | Description
 sprite:set_collision_mask(bbox_left, bbox_top, bbox_right, bbox_bottom) -> nil  
 ```
 
-Sets the collision mask of the sprite, relative to the origin.  
+Sets the collision mask of the sprite, relative to the top-left corner (0, 0).  
   
-E.g.,  
-- A negative `bbox_left` value means to the left of the origin.  
-- `bbox_left = -5` and `bbox_right = 5` would give a total width of `10` pixels, centered on the origin.  
+E.g., For a 16x16 `mySprite`, `mySprite:set_collision_mask(1, 1, 15, 15)` would reduce the hitbox by 1px on each side.  
 
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`bbox_left` | number | The left side, relative to the origin.
-`bbox_top` | number | The top side, relative to the origin.
-`bbox_right` | number | The right side, relative to the origin.
-`bbox_bottom` | number | The bottom side, relative to the origin.
+`bbox_left` | number | The left x.
+`bbox_top` | number | The top y.
+`bbox_right` | number | The right x.
+`bbox_bottom` | number | The bottom y.

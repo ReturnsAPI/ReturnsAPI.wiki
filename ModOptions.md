@@ -122,16 +122,17 @@ Parameter | Type | Description
 
 <a name="add_keybind"></a>
 ```lua
-modOptions:add_keybind(identifier, [default]) -> ModOptionsKeybind  
+modOptions:add_keybind(identifier, [default], [default_gamepad]) -> ModOptionsKeybind  
 ```
 
-Adds a [dropdown](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ModOptionsKeybind) to the ModOptions.  
+Adds a [keybind](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ModOptionsKeybind) to the ModOptions.  
 
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
 `identifier` | string | The identifier for the element.
-`[default]` | number | *Optional.* The [keycode](https://manual.gamemaker.io/lts/en/GameMaker_Language/GML_Reference/Game_Input/Keyboard_Input/Keyboard_Input.htm) of the default bind. <br>If not provided, key will be unbinded by default.
+`[default]` | number | *Optional.* The [keycode](https://manual.gamemaker.io/lts/en/GameMaker_Language/GML_Reference/Game_Input/Keyboard_Input/Keyboard_Input.htm) of the default bind. <br>If not provided, will be unbinded by default.
+`[default_gamepad]` | number | *Optional.* The [input code](https://manual.gamemaker.io/beta/en/GameMaker_Language/GML_Reference/Game_Input/GamePad_Input/Gamepad_Input.htm) of the default bind. <br>If not provided, will be unbinded by default.
 
 <br><br>
 

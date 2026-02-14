@@ -1,5 +1,7 @@
 * [**Constants**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/LootPool#constants)  
 
+* [**Properties**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/LootPool#properties)  
+
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/LootPool#static-methods)  
   * [`LootPool.new`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/LootPool#new)  
   * [`LootPool.new_from_tier`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/LootPool#new_from_tier)  
@@ -13,6 +15,7 @@
   * [`lootPool:add_equipment`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/LootPool#add_equipment)  
   * [`lootPool:remove_equipment`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/LootPool#remove_equipment)  
   * [`lootPool:roll`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/LootPool#roll)  
+  * [`lootPool:get_crate`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/LootPool#get_crate)  
 
 <br><br>
 
@@ -29,6 +32,43 @@ LootPool.BOSS              = 4
 LootPool.BOSS_EQUIPMENT    = 5  
 LootPool.FOOD              = 6  
 ```
+
+<br><br>
+
+---
+
+## Properties  
+
+**Wrapper**  
+Property | Type | Description  
+| - | - | -  
+`value` | number | *Read-only.* The ID of the loot pool.  
+`RAPI` | string | *Read-only.* The wrapper name.  
+  
+<br>  
+  
+Property | Type | Description  
+| - | - | -  
+`namespace` | string | The namespace the loot pool is in.  
+`identifier` | string | The identifier for the loot pool within the namespace.  
+`drop_pool` | number | List containing item/equipment `object_id`s that may appear as drops.  
+`available_drop_pool` | number | List containing item/equipment `object_id`s that may appear as drops. <br>Populated on run creation from `drop_pool` and is what's actually used.  
+`item_tier` | number | The associated item tier.  
+`is_equipment_pool` | bool | Whether or not this pool is marked as dropping equipment. <br>`false` by default.  
+  
+<br>  
+  
+The following modify the generated command crate.  
+(Not available for vanilla LootPools.)  
+  
+Property | Type | Description  
+| - | - | -  
+`crate_sprite` | sprite | The sprite ID of the crate.  
+`crate_sprite_death` | sprite | The sprite ID of the crate after use.  
+`crate_outline_index_inactive` | number |  
+`crate_outline_index_active` | number |  
+`crate_sprite_ping` | sprite |  
+`crate_col_index` | number |  
 
 <br><br>
 
@@ -58,7 +98,7 @@ LootPool.new_from_tier(tier) -> LootPool
 
 Creates a new loot pool using an item tier as a base,  
 automatically populating the pool's properties and  
-setting the item tier's `_pool_for_reroll` properties.  
+setting the item tier's `*_pool_for_reroll` properties.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -115,70 +155,84 @@ None
 
 <a name="add_item"></a>
 ```lua
-lootPool:add_item(item) -> nil  
+lootPool:add_item(...) -> nil  
 ```
 
-Adds an item to the loot pool.  
+Adds an item(s) to the loot pool.  
 
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`item` | Item | The item to add.
+`...` | Item(s) | A variable number of items. <br>Alternatively, a table may be provided.
 
 <br><br>
 
 <a name="remove_item"></a>
 ```lua
-lootPool:remove_item(item) -> nil  
+lootPool:remove_item(...) -> nil  
 ```
 
-Removes an item from the loot pool.  
+Removes an item(s) from the loot pool.  
 
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`item` | Item | The item to remove.
+`...` | Item(s) | A variable number of items. <br>Alternatively, a table may be provided.
 
 <br><br>
 
 <a name="add_equipment"></a>
 ```lua
-lootPool:add_equipment(equip) -> nil  
+lootPool:add_equipment(...) -> nil  
 ```
 
-Adds an equipment to the loot pool.  
+Adds (an) equipment to the loot pool.  
 
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`equip` | Equipment | The equipment to add.
+`...` | Equipment | A variable number of equipment. <br>Alternatively, a table may be provided.
 
 <br><br>
 
 <a name="remove_equipment"></a>
 ```lua
-lootPool:remove_equipment(equip) -> nil  
+lootPool:remove_equipment(...) -> nil  
 ```
 
-Removes an equipment from the loot pool.  
+Removes (an) equipment from the loot pool.  
 
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`equip` | Equipment | The equipment to remove.
+`...` | Equipment | A variable number of equipment. <br>Alternatively, a table may be provided.
 
 <br><br>
 
 <a name="roll"></a>
 ```lua
-lootPool:roll([required_loot_tags], [disallowed_loot_tags]) -> nil  
+lootPool:roll([required_loot_tags], [disallowed_loot_tags]) -> Item, Object  
 ```
 
 Rolls for a random item from the loot pool, taking  
 into account allowed and disallowed loot tags.  
+  
+Returns the chosen Item and its pickup object.  
 
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
 `[required_loot_tags]` | number or table | *Optional.* A bit sum of flags; the chosen item must have at least one. <br>Alternatively, table containing multiple flags can be provided. <br>`0` by default.
 `[disallowed_loot_tags]` | number or table | *Optional.* A bit sum of flags; the chosen item must not have any of these. <br>Alternatively, table containing multiple flags can be provided. <br>`0` by default.
+
+<br><br>
+
+<a name="get_crate"></a>
+```lua
+lootPool:get_crate() -> Object  
+```
+
+Returns the command crate that was generated alongside this loot pool.  
+
+**Parameters**  
+None

@@ -5,9 +5,13 @@
 
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Buff#static-methods)  
   * [`Buff.new`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Buff#new)  
+  * [`Buff.find`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Buff#find)  
+  * [`Buff.find_all`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Buff#find_all)  
+  * [`Buff.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Buff#wrap)  
 
 * [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Buff#instance-methods)  
   * [`buff:print_properties`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Buff#print_properties)  
+  * [`buff:get_holding_actors`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Buff#get_holding_actors)  
 
 <br><br>
 
@@ -44,6 +48,14 @@ Buff.Property = {
 
 ## Properties  
 
+**Wrapper**  
+Property | Type | Description  
+| - | - | -  
+`value` | number | *Read-only.* The buff ID being wrapped.  
+`RAPI` | string | *Read-only.* The wrapper name.  
+  
+<br>  
+  
 Property | Type | Description  
 | - | - | -  
 `namespace` | string | The namespace the buff is in.  
@@ -54,15 +66,15 @@ Property | Type | Description
 `icon_frame_speed` | number |  
 `icon_stack_subimage` | number |  
 `draw_stack_number` | bool | `true` if the buff stack count should be displayed beside the icon.  
-`stack_number_col` | Array |  
+`stack_number_col` | Array | An array of colors to use for the drawn stack count. <br>`Array.new(1, Color.WHITE)` by default.  
 `max_stack` | number | The maximum number of stacks.  
 `on_apply` | number | The ID of the callback that runs when the buff is applied.  
 `on_remove` | number | The ID of the callback that runs when the buff is removed.  
-`on_step` | number | The ID of the callback that runs every frame.  
+`on_step` | number | The ID of the callback that runs every frame while having the buff.  
 `is_timed` | bool |  
 `is_debuff` | bool | `true` if the buff is considered a debuff.  
 `client_handles_removal` | bool |  
-`effect_display` | |  
+`effect_display` | EffectDisplay |  
 
 <br><br>
 
@@ -85,6 +97,54 @@ Parameter | Type | Description
 
 <br><br>
 
+<a name="find"></a>
+```lua
+Buff.find(identifier, [namespace]) -> Buff or nil  
+```
+
+Searches for the specified buff and returns it.  
+If no namespace is provided, searches in your mod's namespace first, and "ror" second.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`identifier` | string | The identifier to search for.
+`[namespace]` | string | *Optional.* The namespace to search in.
+
+<br><br>
+
+<a name="find_all"></a>
+```lua
+Buff.find_all(filter, [property]) -> table  
+```
+
+Returns a table of buffs matching the specified filter and property.  
+  
+**NOTE:** Filtering by a non-namespace property is *very slow*!  
+Try not to do that too much.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`filter` |  | The filter to search by.
+`[property]` | number | *Optional.* The property to check. <br>[`Buff.Property.NAMESPACE`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Buff#Property) by default.
+
+<br><br>
+
+<a name="wrap"></a>
+```lua
+Buff.wrap(id) -> Buff  
+```
+
+Returns an Buff wrapper containing the provided buff ID.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`id` | number | The buff ID to wrap.
+
+<br><br>
+
 ---
 
 ## Instance Methods  
@@ -95,6 +155,18 @@ buff:print_properties() -> nil
 ```
 
 Prints the buff's properties.  
+
+**Parameters**  
+None
+
+<br><br>
+
+<a name="get_holding_actors"></a>
+```lua
+buff:get_holding_actors() -> table  
+```
+
+Returns a table of all actors that currently hold at least 1 stack of the buff.  
 
 **Parameters**  
 None

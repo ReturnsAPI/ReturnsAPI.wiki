@@ -1,10 +1,13 @@
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#static-methods)  
+  * [`Util.get_mod_info`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#get_mod_info)  
   * [`Util.print`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#print)  
   * [`Util.type`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#type)  
   * [`Util.tostring`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#tostring)  
+  * [`Util.log_hook`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#log_hook)  
   * [`Util.gm_trace`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#gm_trace)  
   * [`Util.bool`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#bool)  
   * [`Util.chance`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#chance)  
+  * [`Util.table_print`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#table_print)  
   * [`Util.table_has`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#table_has)  
   * [`Util.table_find`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#table_find)  
   * [`Util.table_remove_value`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#table_remove_value)  
@@ -12,20 +15,39 @@
   * [`Util.table_merge`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#table_merge)  
   * [`Util.table_append`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#table_append)  
   * [`Util.table_insert`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#table_insert)  
+  * [`Util.table_shallow_copy`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#table_shallow_copy)  
   * [`Util.table_to_string`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#table_to_string)  
   * [`Util.string_to_table`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#string_to_table)  
   * [`Util.setmetatable_gc`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#setmetatable_gc)  
+  * [`Util.set`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#set)  
+  * [`Util.enum`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#enum)  
   * [`Util.mixed_hyperbolic`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#mixed_hyperbolic)  
   * [`Util.benchmark`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#benchmark)  
   * [`Util.pad_string_left`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#pad_string_left)  
   * [`Util.pad_string_right`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#pad_string_right)  
-  * [`Util.jit_off`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#jit_off)  
 
 <br><br>
 
 ---
 
 ## Static Methods  
+
+<a name="get_mod_info"></a>
+```lua
+Util.get_mod_info(identifier) -> table or nil  
+```
+
+Returns a table containing the following keys:  
+- `namespace`  
+- `guid`  
+- `path`  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`identifier` | string | The guid or ReturnsAPI namespace of the mod.
+
+<br><br>
 
 <a name="print"></a>
 ```lua
@@ -83,6 +105,34 @@ Parameter | Type | Description
 
 <br><br>
 
+<a name="log_hook"></a>
+```lua
+Util.log_hook(self, other, result, args) -> nil  
+```
+
+Prints the values of a script hook to the console.  
+  
+E.g.,  
+```lua  
+gm.post_script_hook(gm.constants.damager_calculate_damage, function(self, other, result, args)  
+    Util.log_hook(self, other, result, args)  
+end)  
+  
+Hook.add_post(gm.constants.damager_calculate_damage, function(self, other, result, args)  
+    Util.log_hook(self, other, result, args)  
+end)  
+```  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`self` |  | The `self` argument of the hook.
+`other` |  | The `other` argument of the hook.
+`result` |  | The `result` argument of the hook.
+`args` |  | The `args` argument of the hook.
+
+<br><br>
+
 <a name="gm_trace"></a>
 ```lua
 Util.gm_trace() -> nil  
@@ -132,6 +182,54 @@ Parameter | Type | Description
 
 <br><br>
 
+<a name="table_print"></a>
+```lua
+Util.table_print(t) -> nil  
+```
+
+Prints a table recursively.  
+  
+E.g.,  
+```lua  
+Util.table_print{  
+    [1] = "abc",  
+    [2] = 123,  
+    [3] = {  
+        [1] = "def",  
+        [2] = "what",  
+        bruh = {  
+            baz = "qux"  
+        }  
+    },  
+    foo = "bar",  
+    vec = Vector.ZERO,  
+    quux = {  
+        okay = Instance.wrap(-4)  
+    }  
+}  
+```  
+```  
+From '...<file.lua>' (line <line>)  
+1 = "abc"  
+2 = 123  
+3:  
+    1 = "def"  
+    2 = "what"  
+    bruh:  
+        baz = "qux"  
+vec = <0, 0>  
+quux:  
+    okay = Instance: 00000242806A2388  
+foo = "bar"  
+```  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`t` | table | The table to print.
+
+<br><br>
+
 <a name="table_has"></a>
 ```lua
 Util.table_has(table, value) -> bool  
@@ -149,10 +247,14 @@ Parameter | Type | Description
 
 <a name="table_find"></a>
 ```lua
-Util.table_find(table, value) -> string  
+Util.table_find(table, value) -> string or nil  
 ```
 
-Returns the key of the value to search for.  
+Returns the key of the value to search for,  
+or `nil` if it does not exist.  
+  
+If multiple of the specified value exists,  
+the first key found will be returned.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -233,13 +335,27 @@ Util.table_insert(dest, src) -> nil
 ```
 
 Inserts a table of values (`src`) to `dest`.  
-Both should be numerically-indexed tables.  
+Both should be *numerically-indexed* tables.  
 
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
 `dest` | table | The original table to append to.
 `src` | table | The table to append.
+
+<br><br>
+
+<a name="table_shallow_copy"></a>
+```lua
+Util.table_shallow_copy(src) -> nil  
+```
+
+Returns a shallow copy of the table.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`src` | table | The table to copy.
 
 <br><br>
 
@@ -287,13 +403,44 @@ Parameter | Type | Description
 
 <br><br>
 
+<a name="set"></a>
+```lua
+Util.set(list) -> table  
+```
+
+Returns a set from a list of keys (i.e., table where `k = true` for all `k` in the list)  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`list` | table | The list of keys.
+
+<br><br>
+
+<a name="enum"></a>
+```lua
+Util.enum(list, [start], [add], [mult]) -> table  
+```
+
+Returns an enum from a list of keys (i.e., table where `k = <number>` for all `k` in the list)  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`list` | table | The list of keys.
+`[start]` | number | *Optional.* The starting value for the first element. <br>`1` by default.
+`[add]` | number | *Optional.* Increment for each key. <br>`1` by default.
+`[mult]` | number | *Optional.* Multiplier for each key (applied *after* `add`). <br>`1` by default.
+
+<br><br>
+
 <a name="mixed_hyperbolic"></a>
 ```lua
 Util.mixed_hyperbolic(stack_count, chance, [base_chance]) -> number  
 ```
 
 Returns the % chance (between `0` and `1`) of the stack count using a variant of hyperbolic scaling.  
-The first stack will always equal the stack %, and not slightly under (as is with the normal hyperbolic formula used).  
+The first stack will always equal the stack %, and not slightly under (which happens with the normal hyperbolic formula used).  
 
 **Parameters**  
 Parameter | Type | Description
@@ -314,6 +461,7 @@ The amount of milliseconds per frame is 16.66~ ms.
   
 "Leeway" here is a measure of how many times the function can be called  
 per frame *in a vacuum* before stuttering starts to occur.  
+(The actual value in practice will be much lower when accounting for the rest of the game.)  
 
 **Parameters**  
 Parameter | Type | Description
@@ -355,18 +503,3 @@ Parameter | Type | Description
 `str` | string | The string to pad.
 `length` | number | The desired string length.
 `[char]` | string | *Optional.* The character to use. <br>`" "` (space) by default.
-
-<br><br>
-
-<a name="jit_off"></a>
-```lua
-Util.jit_off(fn) -> function or table  
-```
-
-Returns back the function (or table of functions) with JIT compilation disabled.  
-Use in tandem with ImGui callbacks.  
-
-**Parameters**  
-Parameter | Type | Description
-| - | - | -
-`fn` | function or table | A function or table of functions.

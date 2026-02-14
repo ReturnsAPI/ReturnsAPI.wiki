@@ -10,7 +10,7 @@
 
 <a name="unwrap"></a>
 ```lua
-Wrap.unwrap(value, [use_CInstance]) -> any  
+Wrap.unwrap(value) -> any  
 ```
 
 Returns the unwrapped value of a RAPI wrapper,  
@@ -20,7 +20,6 @@ or `value` if it is not a wrapper.
 Parameter | Type | Description
 | - | - | -
 `value` |  | The value to unwrap (if applicable).
-`[use_CInstance]` | bool | *Optional.* If `true`, Instance wrappers will return their `sol.CInstance*`. <br>`false` by default.
 
 <br><br>
 

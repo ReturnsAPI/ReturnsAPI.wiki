@@ -2,6 +2,8 @@
   * [`Particle.System`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Particle#System)  
   * [`Particle.Shape`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Particle#Shape)  
 
+* [**Properties**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Particle#properties)  
+
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Particle#static-methods)  
   * [`Particle.new`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Particle#new)  
   * [`Particle.find`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Particle#find)  
@@ -11,7 +13,8 @@
 * [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Particle#instance-methods)  
   * [`particle:create`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Particle#create)  
   * [`particle:create_color`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Particle#create_color)  
-  * [`particle:get_identifier`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Particle#get_identifier)  
+
+* [**Particle Property Setters**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Particle#particle-property-setters)  
 
 <br><br>
 
@@ -51,6 +54,20 @@ Particle.Shape = {
     SNOW         = 13  
 }
 ```
+
+<br><br>
+
+---
+
+## Properties  
+
+**Wrapper**  
+Property | Type | Description  
+| - | - | -  
+`value` | number | *Read-only.* The particle ID being wrapped.  
+`RAPI` | string | *Read-only.* The wrapper name.  
+`namespace` | string | *Read-only.* The namespace the particle is in.  
+`identifier` | string | *Read-only.* The identifier for the particle within the namespace.  
 
 <br><br>
 
@@ -166,12 +183,39 @@ Parameter | Type | Description
 
 <br><br>
 
-<a name="get_identifier"></a>
-```lua
-particle:get_identifier() -> string  
-```
+---
 
-Returns the identifier of the particle.  
+## Particle Property Setters  
 
-**Parameters**  
-None
+See the relevant [GameMaker documentation page](https://manual.gamemaker.io/lts/en/GameMaker_Language/GML_Reference/Drawing/Particles/Particle_Types/Particle_Types.htm) for more info.  
+  
+```lua  
+particle:set_shape  
+particle:set_sprite  
+particle:set_subimage  
+  
+particle:set_size  
+particle:set_size_x  
+particle:set_size_y  
+particle:set_scale  
+  
+particle:set_speed  
+particle:set_direction  
+particle:set_gravity  
+particle:set_orientation  
+  
+particle:set_color_mix  
+particle:set_color_rgb  
+particle:set_color_hsv  
+particle:set_color1  
+particle:set_color2  
+particle:set_color3  
+particle:set_alpha1  
+particle:set_alpha2  
+particle:set_alpha3  
+particle:set_blend  
+  
+particle:set_life  
+particle:set_step  
+particle:set_death  
+```  

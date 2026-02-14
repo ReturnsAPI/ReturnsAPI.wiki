@@ -1,5 +1,5 @@
 Slightly easier syntax wrapper for `toml`.  
-Files are stored in `paths.plugins_data()`.  
+Files are stored in `paths.plugins_data()` (or `paths.config()` if `new_config()` is used).  
   
 <br><br>
 
@@ -35,7 +35,7 @@ Property | Type | Description
 
 <a name="new"></a>
 ```lua
-TOML.new([name]) -> TOML  
+TOML.new([name], [directory]) -> TOML  
 ```
 
 Creates a new TOML wrapper and returns it.  
@@ -44,6 +44,7 @@ Creates a new TOML wrapper and returns it.
 Parameter | Type | Description
 | - | - | -
 `[name]` | string | *Optional.* The filename to use. <br>Automatically prepended with your namespace. <br>Adding an extension is *not* required; `".toml"` is automatically appended.
+`[directory]` | string | *Optional.* The directory to create in. <br>`paths.plugins_data()` by default.
 
 <br><br>
 

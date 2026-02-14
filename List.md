@@ -7,6 +7,8 @@ they are no longer in use to free up memory.
 
 ---
 
+* [**Properties**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/List#properties)  
+
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/List#static-methods)  
   * [`List.new`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/List#new)  
   * [`List.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/List#wrap)  
@@ -26,6 +28,18 @@ they are no longer in use to free up memory.
   * [`list:find`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/List#find)  
   * [`list:sort`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/List#sort)  
   * [`list:print`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/List#print)  
+
+<br><br>
+
+---
+
+## Properties  
+
+**Wrapper**  
+Property | Type | Description  
+| - | - | -  
+`value` | number | *Read-only.* The ID of the List.  
+`RAPI` | string | *Read-only.* The wrapper name.  
 
 <br><br>
 
@@ -219,10 +233,10 @@ Parameter | Type | Description
 
 <a name="find"></a>
 ```lua
-list:find(value) -> number  
+list:find(value) -> number or nil  
 ```
 
-Returns the index of the first occurence of the specified value.  
+Returns the index (starting at `0`) of the first occurence of the specified value, or `nil` if not found.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -236,7 +250,7 @@ Parameter | Type | Description
 list:sort([descending]) -> nil  
 ```
 
-Returns the index of the first occurence of the specified value.  
+Sorts the list in ascending or descending order.  
 
 **Parameters**  
 Parameter | Type | Description

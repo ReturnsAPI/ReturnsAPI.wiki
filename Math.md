@@ -1,4 +1,4 @@
-Extensions of Lua `math` library.  
+Extensions of Lua [`math`](https://www.tutorialspoint.com/lua/lua_math_library.htm) library.  
 These are automatically added to `math` on `.auto()` import.  
   
 <br><br>
@@ -17,6 +17,7 @@ These are automatically added to `math` on `.auto()` import.
   * [`Math.clamp`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Math#clamp)  
   * [`Math.easein`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Math#easein)  
   * [`Math.easeout`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Math#easeout)  
+  * [`Math.lerp`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Math#lerp)  
 
 <br><br>
 
@@ -169,3 +170,19 @@ Parameter | Type | Description
 | - | - | -
 `x` | number | The value to ease, between `0` and `1`.
 `[n]` | number | *Optional.* The easing power. <br>`2` (quadratic) by default.
+
+<br><br>
+
+<a name="lerp"></a>
+```lua
+Math.lerp(a, b, n) -> number  
+```
+
+Returns the value between `a` and `b` at percentage `x`.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`a` | number | The first value.
+`b` | number | The second value.
+`n` | number | The amount to interpolate, between `0` and `1`. <br>Values outside this range will extrapolate.

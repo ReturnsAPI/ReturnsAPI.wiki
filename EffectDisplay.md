@@ -30,7 +30,7 @@ EffectDisplay.DrawPriority = {
     CAPE_ABOVE        = -20  
     ABOVE_BODY        = -100  
     ABOVE             = -200  
-    PAST              = -1000  
+    POST              = -1000  
     BARRIER_ABOVE     = -1020  
 }
 ```
@@ -51,7 +51,7 @@ Returns a EffectDisplaySprite struct.
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`sprite` | sprite | The sprite ID.
+`sprite` | sprite | The sprite.
 `[priority]` | number | *Optional.* The [draw priority](https://github.com/ReturnsAPI/ReturnsAPI/wiki/EffectDisplay#DrawPriority). <br>`EffectDisplay.DrawPriority.ABOVE` by default.
 `[anim_speed]` | number | *Optional.* The animation speed. <br>`0` by default.
 `[x_origin]` | number | *Optional.* The x coordinate of the origin (offset). <br>`0` by default.
@@ -85,7 +85,7 @@ Returns a EffectDisplayInstance struct.
 Parameter | Type | Description
 | - | - | -
 `object` | Object | The object.
-`[host_only]` | bool | *Optional.* desc. <br>`false` by default.
+`[host_only]` | bool | *Optional.* `false` by default.
 
 <br><br>
 

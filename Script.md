@@ -36,11 +36,12 @@ self_struct.skill_start_cooldown()
 
 ## Properties  
 
+**Wrapper**  
 Property | Type | Description  
 | - | - | -  
-`cscriptref` | | *Read-only.* Alias for `value`.  
-`yy_object_base` | | *Read-only.* A `struct YYObjectBase *` of type `3`.  
-`name` | string | *Read-only.* The script name.  
+`value`/`cscriptref`| CScriptRef | *Read-only.* The `sol.CScriptRef*` being wrapped  
+`RAPI` | string | *Read-only.* The wrapper name.  
+`name`/`script_name`| string | *Read-only.* The script name.  
 `self` | Struct or Instance | The struct/instance binded as `self`; used when calling.  
 `other` | Struct or Instance | The struct/instance binded as `other`; used when calling.  
 

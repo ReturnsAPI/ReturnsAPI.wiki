@@ -1,3 +1,5 @@
+* [**Properties**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Sound#properties)  
+
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Sound#static-methods)  
   * [`Sound.new`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Sound#new)  
   * [`Sound.find`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Sound#find)  
@@ -6,6 +8,21 @@
 
 * [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Sound#instance-methods)  
   * [`sound:play`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Sound#play)  
+  * [`sound:play_synced`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Sound#play_synced)  
+
+<br><br>
+
+---
+
+## Properties  
+
+**Wrapper**  
+Property | Type | Description  
+| - | - | -  
+`value` | number | *Read-only.* The sound ID being wrapped.  
+`RAPI` | string | *Read-only.* The wrapper name.  
+`namespace` | string | *Read-only.* The namespace the sound is in.  
+`identifier` | string | *Read-only.* The identifier for the sound within the namespace.  
 
 <br><br>
 
@@ -25,7 +42,7 @@ or returns the existing one if it does.
 Parameter | Type | Description
 | - | - | -
 `identifier` | string | The identifier for the sound.
-`path` | string | The file path to the sound. <br>`~` expands to your mod folder (without a trailing slash).
+`path` | string | The file path to the sound. <br>`~` expands to your mod folder.
 
 <br><br>
 
@@ -84,6 +101,29 @@ sound:play(x, y, [volume], [pitch]) -> nil
 ```
 
 Plays the sound at the specified location.  
+  
+This does not sync with other players online.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`x` | number | The x coordinate to play at.
+`y` | number | The y coordinate to play at.
+`[volume]` | number | *Optional.* The volume of the sound. <br>`1` by default.
+`[pitch]` | number | *Optional.* The pitch of the sound. <br>`1` by default.
+
+<br><br>
+
+<a name="play_synced"></a>
+```lua
+sound:play_synced(x, y, [volume], [pitch]) -> nil  
+```
+
+Plays the sound at the specified location.  
+  
+This syncs with other players online, but  
+having every client call {`sound:play` | Sound#play} themselves  
+is preferable since that has no packet latency.  
 
 **Parameters**  
 Parameter | Type | Description

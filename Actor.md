@@ -1,4 +1,4 @@
-Actor wrappers are "children" of [`Instance`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance) , and can use their properties and instance methods.  
+Actor wrappers are "children" of [`Instance`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance) , and can use its properties and instance methods.  
   
 <br><br>
 
@@ -12,19 +12,45 @@ Actor wrappers are "children" of [`Instance`](https://github.com/ReturnsAPI/Retu
 * [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#instance-methods)  
   * [`actor:is_grounded`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#is_grounded)  
   * [`actor:is_climbing`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#is_climbing)  
+  * [`actor:kill`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#kill)  
+  * [`actor:apply_knockback`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#apply_knockback)  
+  * [`actor:apply_dot`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#apply_dot)  
+  * [`actor:heal`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#heal)  
+  * [`actor:heal_barrier`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#heal_barrier)  
+  * [`actor:queue_recalculate_stats`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#queue_recalculate_stats)  
+  * [`actor:set_state`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#set_state)  
+  * [`actor:set_state_networked`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#set_state_networked)  
+  * [`actor:set_activity`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#set_activity)  
+
+* [**Instance Methods (`fire_*`)**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#instance-methods-fire_*)  
   * [`actor:fire_bullet`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#fire_bullet)  
   * [`actor:fire_explosion`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#fire_explosion)  
   * [`actor:fire_explosion_local`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#fire_explosion_local)  
   * [`actor:fire_direct`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#fire_direct)  
-  * [`actor:apply_knockback`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#apply_knockback)  
+
+* [**Instance Methods (Item and Buff)**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#instance-methods-item-and-buff)  
   * [`actor:item_give`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#item_give)  
   * [`actor:item_take`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#item_take)  
   * [`actor:item_count`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#item_count)  
   * [`actor:buff_apply`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#buff_apply)  
   * [`actor:buff_remove`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#buff_remove)  
   * [`actor:buff_count`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#buff_count)  
-  * [`actor:queue_recalculate_stats`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#queue_recalculate_stats)  
+  * [`actor:buff_time`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#buff_time)  
   * [`actor:equipment_get`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#equipment_get)  
+  * [`actor:equipment_set`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#equipment_set)  
+
+* [**Instance Methods (ActorSkill)**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#instance-methods-actorskill)  
+  * [`actor:get_active_skill`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#get_active_skill)  
+  * [`actor:get_default_skill`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#get_default_skill)  
+  * [`actor:set_default_skill`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#set_default_skill)  
+  * [`actor:add_skill_override`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#add_skill_override)  
+  * [`actor:remove_skill_override`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#remove_skill_override)  
+  * [`actor:get_all_skills`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#get_all_skills)  
+
+* [**Skill/State-related game functions for actors**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#skill/state-related-game-functions-for-actors)  
+  * [`actor:skill_util_fix_hspeed`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#skill_util_fix_hspeed)  
+  * [`actor:skill_util_apply_friction`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#skill_util_apply_friction)  
+  * [`actor:skill_util_exit_state_on_anim_end`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#skill_util_exit_state_on_anim_end)  
 
 <br><br>
 
@@ -49,6 +75,15 @@ Actor.KnockbackKind = {
 
 ## Properties  
 
+**Wrapper**  
+Property | Type | Description  
+| - | - | -  
+`value`/`cinstance` | CInstance | *Read-only.* The `sol.CInstance*` of the Actor.  
+`RAPI` | string | *Read-only.* The wrapper name.  
+`id` | number | *Read-only.* The instance ID of the Actor.  
+  
+<br>  
+  
 Notable variables belonging to actors.  
 TODO populate with more  
   
@@ -123,6 +158,160 @@ Returns `true` if the actor is climbing on a rope.
 None
 
 <br><br>
+
+<a name="kill"></a>
+```lua
+actor:kill() -> nil  
+```
+
+Kills the actor (synced).  
+  
+**Must be called offline or as host.**  
+
+**Parameters**  
+None
+
+<br><br>
+
+<a name="apply_knockback"></a>
+```lua
+actor:apply_knockback(direction, [duration], [force], [kind]) -> nil  
+```
+
+Applies knockback/stun to the actor (synced).  
+  
+**Must be called offline or as host.**  
+  
+**Additional note**  
+Seems to stack effects when called multiple times with different `kind`s.  
+(Although they must be called in numerical order? Some combinations seem to not work either.)  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`direction` | number | The direction of knockback. <br>A negative value is left, and a positive value is right <br>(actual value doesn't matter; just use `-1` and `1`).
+`[duration]` | number | *Optional.* The duration of knockback (in frames). <br>`20` by default.
+`[force]` | number | *Optional.* The force of knockback (in some unknown metric). <br>`3` by default.
+`[kind]` | number | *Optional.* The [kind](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#KnockbackKind) of knockback. <br>`Actor.KnockbackKind.STANDARD` (`1`) by default.
+
+<br><br>
+
+<a name="apply_dot"></a>
+```lua
+actor:apply_dot(damage, ticks, rate, [source], [color], [use_raw_damage]) -> Instance  
+```
+
+Applies DoT (damage over time) to the actor (synced).  
+Returns the DoT instance.  
+  
+**Must be called offline or as host.**  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`damage` | number | The damage dealt per tick. <br>This parameter will be treated as a damage coefficient if `source` is provided.
+`ticks` | number | The total number of damage ticks.
+`rate` | number | The number of frames between ticks. <br>(E.g., `6` = 10 ticks per second)
+`[source]` | Actor | *Optional.* The inflictor of the damage.
+`[color]` | color | *Optional.* The color of the damage number. <br>`Color.WHITE` by default.
+`[use_raw_damage]` | bool | *Optional.* If `true`, damage will *not* be treated as a damage coefficient if `source` is provided. <br>`false` by default.
+
+<br><br>
+
+<a name="heal"></a>
+```lua
+actor:heal(amount, [raw]) -> nil  
+```
+
+Heals the actor (synced).  
+  
+**Must be called offline or as host.**  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`amount` | number | The amount to heal.
+`[raw]` | bool | *Optional.* If `true`, no HUD health bar flash appears (if healing the local <br>player), and Aegis does not proc on overheal. <br>`false` by default.
+
+<br><br>
+
+<a name="heal_barrier"></a>
+```lua
+actor:heal_barrier(amount) -> nil  
+```
+
+Heals the actor's barrier (synced).  
+  
+**Must be called offline or as host.**  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`amount` | number | The amount to heal.
+
+<br><br>
+
+<a name="queue_recalculate_stats"></a>
+```lua
+actor:queue_recalculate_stats() -> nil  
+```
+
+Queues the actor's stats to be recalculated next frame.  
+Prevents running `recalculate_stats` more than once per frame, so it's preferable over calling `recalculate_stats` directly.  
+
+**Parameters**  
+None
+
+<br><br>
+
+<a name="set_state"></a>
+```lua
+actor:set_state(state) -> nil  
+```
+
+Sets a new state for the actor.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`state` | ActorState | The state to enter.
+
+<br><br>
+
+<a name="set_state_networked"></a>
+```lua
+actor:set_state_networked(state) -> nil  
+```
+
+Sets a new state for the actor (synced).  
+  
+**Must be called as the [local player](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Player#get_local) .**  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`state` | ActorState | The state to enter.
+
+<br><br>
+
+<a name="set_activity"></a>
+```lua
+actor:set_activity(activity, activity_type) -> nil  
+```
+
+Sets activity values for the actor.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`activity` | number | The activity to set.
+`activity_type` | number | `0` by default.
+
+<br><br>
+
+---
+
+## Instance Methods (`fire_*`)  
 
 <a name="fire_bullet"></a>
 ```lua
@@ -224,26 +413,9 @@ Parameter | Type | Description
 
 <br><br>
 
-<a name="apply_knockback"></a>
-```lua
-actor:apply_knockback(direction, [duration], [force], [kind]) -> nil  
-```
+---
 
-Applies knockback (stun) to the actor.  
-  
-This can only be called from host, but automatically syncs.  
-Can be called multiple times to stack effects from different `kind`s  
-(although it seems that they must be called in numerical order).  
-
-**Parameters**  
-Parameter | Type | Description
-| - | - | -
-`direction` | number | The direction of knockback. <br>`-1` is left, and `1` is right. <br>Other values will stretch/compress the sprite horizontally.
-`[duration]` | number | *Optional.* The duration of knockback (in frames). <br>`20` by default.
-`[force]` | number | *Optional.* The force of knockback (in some unknown metric). <br>`3` by default.
-`[kind]` | number | *Optional.* The [kind](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#KnockbackKind) of knockback. <br>`Actor.KnockbackKind.STANDARD` (`1`) by default.
-
-<br><br>
+## Instance Methods (Item and Buff)  
 
 <a name="item_give"></a>
 ```lua
@@ -337,16 +509,17 @@ Parameter | Type | Description
 
 <br><br>
 
-<a name="queue_recalculate_stats"></a>
+<a name="buff_time"></a>
 ```lua
-actor:queue_recalculate_stats() -> nil  
+actor:buff_time(buff) -> number  
 ```
 
-Queues the actor's stats to be recalculated next frame.  
-Prevents running `recalculate_stats` more than once per frame, so it's preferable over calling `recalculate_stats` directly.  
+Returns the remaining duration (in frames) of the specified buff the actor has.  
 
 **Parameters**  
-None
+Parameter | Type | Description
+| - | - | -
+`buff` | Buff | The buff to check.
 
 <br><br>
 
@@ -355,8 +528,163 @@ None
 actor:equipment_get() -> Equipment or nil  
 ```
 
-Returns the player's current equipment.  
-Always `nil` for non-player actors.  
+Returns the actor's current equipment.  
+
+**Parameters**  
+None
+
+<br><br>
+
+<a name="equipment_set"></a>
+```lua
+actor:equipment_set(equip) -> nil  
+```
+
+Sets the actor's equipment.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`equip` | Equipment | The equipment to set. <br>If `-1`, removes equipment.
+
+<br><br>
+
+---
+
+## Instance Methods (ActorSkill)  
+
+<a name="get_active_skill"></a>
+```lua
+actor:get_active_skill(slot) -> ActorSkill  
+```
+
+Returns the active [ActorSkill](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ActorSkill) in the specified slot.  
+This will be the same as `get_default_skill` if there are currently no overrides.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`slot` | number | The [slot](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Skill#slot) to get from.
+
+<br><br>
+
+<a name="get_default_skill"></a>
+```lua
+actor:get_default_skill(slot) -> ActorSkill  
+```
+
+Returns the default ActorSkill in the specified slot.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`slot` | number | The [slot](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Skill#slot) to get from.
+
+<br><br>
+
+<a name="set_default_skill"></a>
+```lua
+actor:set_default_skill(slot, skill) -> nil  
+```
+
+Sets the default skill for the specified slot.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`slot` | number | The [slot](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Skill#slot) to set to.
+`skill` | Skill | The skill to set.
+
+<br><br>
+
+<a name="add_skill_override"></a>
+```lua
+actor:add_skill_override(slot, skill, [priority]) -> nil  
+```
+
+Adds an overriding ActorSkill with the Skill `skill` to the specified slot.  
+  
+If there are multiple active overrides, the one with the highest  
+priority (and most recently added) will become the new active skill.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`slot` | number | The [slot](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Skill#slot) to add to.
+`skill` | Skill | The skill to add.
+`[priority]` | number | *Optional.* The priority value of the override. <br>`-1` by default.
+
+<br><br>
+
+<a name="remove_skill_override"></a>
+```lua
+actor:remove_skill_override(slot, skill, [priority]) -> nil  
+```
+
+Removes an overriding ActorSkill with the Skill `skill` from the specified slot.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`slot` | number | The [slot](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Skill#slot) to remove from.
+`skill` | Skill | The skill to remove.
+`[priority]` | number | *Optional.* The priority value of the override. <br>If given, the ActorSkill must have the same priority to be removed.
+
+<br><br>
+
+<a name="get_all_skills"></a>
+```lua
+actor:get_all_skills(slot) -> table  
+```
+
+Returns a table of all ActorSkills in the specified slot.  
+The first element will always be `default_skill`.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`slot` | number | The [slot](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Skill#slot) to remove from.
+
+<br><br>
+
+---
+
+## Skill/State-related game functions for actors  
+
+TODO desc.  
+
+<br><br>
+
+<a name="skill_util_fix_hspeed"></a>
+```lua
+actor:skill_util_fix_hspeed() -> nil  
+```
+
+desc.  
+
+**Parameters**  
+None
+
+<br><br>
+
+<a name="skill_util_apply_friction"></a>
+```lua
+actor:skill_util_apply_friction() -> nil  
+```
+
+desc.  
+
+**Parameters**  
+None
+
+<br><br>
+
+<a name="skill_util_exit_state_on_anim_end"></a>
+```lua
+actor:skill_util_exit_state_on_anim_end() -> nil  
+```
+
+Exits the current state once `image_index` reaches the last frame of the current animation.  
 
 **Parameters**  
 None
