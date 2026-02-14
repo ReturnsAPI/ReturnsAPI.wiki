@@ -1,5 +1,4 @@
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#static-methods)  
-  * [`Util.get_mod_info`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#get_mod_info)  
   * [`Util.print`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#print)  
   * [`Util.type`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#type)  
   * [`Util.tostring`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#tostring)  
@@ -7,7 +6,6 @@
   * [`Util.gm_trace`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#gm_trace)  
   * [`Util.bool`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#bool)  
   * [`Util.chance`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#chance)  
-  * [`Util.table_print`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#table_print)  
   * [`Util.table_has`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#table_has)  
   * [`Util.table_find`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#table_find)  
   * [`Util.table_remove_value`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#table_remove_value)  
@@ -19,8 +17,6 @@
   * [`Util.table_to_string`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#table_to_string)  
   * [`Util.string_to_table`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#string_to_table)  
   * [`Util.setmetatable_gc`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#setmetatable_gc)  
-  * [`Util.set`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#set)  
-  * [`Util.enum`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#enum)  
   * [`Util.mixed_hyperbolic`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#mixed_hyperbolic)  
   * [`Util.benchmark`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#benchmark)  
   * [`Util.pad_string_left`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#pad_string_left)  
@@ -31,23 +27,6 @@
 ---
 
 ## Static Methods  
-
-<a name="get_mod_info"></a>
-```lua
-Util.get_mod_info(identifier) -> table or nil  
-```
-
-Returns a table containing the following keys:  
-- `namespace`  
-- `guid`  
-- `path`  
-
-**Parameters**  
-Parameter | Type | Description
-| - | - | -
-`identifier` | string | The guid or ReturnsAPI namespace of the mod.
-
-<br><br>
 
 <a name="print"></a>
 ```lua
@@ -179,54 +158,6 @@ Returns `true` on success, and `false` otherwise.
 Parameter | Type | Description
 | - | - | -
 `n` | number | The chance to succeed, between `0` and `1`.
-
-<br><br>
-
-<a name="table_print"></a>
-```lua
-Util.table_print(t) -> nil  
-```
-
-Prints a table recursively.  
-  
-E.g.,  
-```lua  
-Util.table_print{  
-    [1] = "abc",  
-    [2] = 123,  
-    [3] = {  
-        [1] = "def",  
-        [2] = "what",  
-        bruh = {  
-            baz = "qux"  
-        }  
-    },  
-    foo = "bar",  
-    vec = Vector.ZERO,  
-    quux = {  
-        okay = Instance.wrap(-4)  
-    }  
-}  
-```  
-```  
-From '...<file.lua>' (line <line>)  
-1 = "abc"  
-2 = 123  
-3:  
-    1 = "def"  
-    2 = "what"  
-    bruh:  
-        baz = "qux"  
-vec = <0, 0>  
-quux:  
-    okay = Instance: 00000242806A2388  
-foo = "bar"  
-```  
-
-**Parameters**  
-Parameter | Type | Description
-| - | - | -
-`t` | table | The table to print.
 
 <br><br>
 
@@ -400,37 +331,6 @@ Parameter | Type | Description
 | - | - | -
 `table` | table | 
 `metatable` | table | The metatable to assign to the table.
-
-<br><br>
-
-<a name="set"></a>
-```lua
-Util.set(list) -> table  
-```
-
-Returns a set from a list of keys (i.e., table where `k = true` for all `k` in the list)  
-
-**Parameters**  
-Parameter | Type | Description
-| - | - | -
-`list` | table | The list of keys.
-
-<br><br>
-
-<a name="enum"></a>
-```lua
-Util.enum(list, [start], [add], [mult]) -> table  
-```
-
-Returns an enum from a list of keys (i.e., table where `k = <number>` for all `k` in the list)  
-
-**Parameters**  
-Parameter | Type | Description
-| - | - | -
-`list` | table | The list of keys.
-`[start]` | number | *Optional.* The starting value for the first element. <br>`1` by default.
-`[add]` | number | *Optional.* Increment for each key. <br>`1` by default.
-`[mult]` | number | *Optional.* Multiplier for each key (applied *after* `add`). <br>`1` by default.
 
 <br><br>
 

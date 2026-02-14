@@ -1,6 +1,5 @@
 * [**Enums**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor#enums)  
   * [`Survivor.Property`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor#Property)  
-  * [`Survivor.Class`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor#Class)  
 
 * [**Properties**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor#properties)  
 
@@ -20,7 +19,6 @@
   * [`survivor:remove_skill`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor#remove_skill)  
   * [`survivor:remove_skill_at_index`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor#remove_skill_at_index)  
   * [`survivor:get_skills`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor#get_skills)  
-  * [`survivor:add_skin`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor#add_skin)  
   * [`survivor:get_achievement`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor#get_achievement)  
 
 <br><br>
@@ -69,32 +67,6 @@ Survivor.Property = {
 }
 ```
 
-<a name="Class"></a>
-```lua
-Survivor.Class = {
-    COMMANDO     = 0  
-    HUNTRESS     = 1  
-    ENFORCER     = 2  
-    BANDIT       = 3  
-    HAND         = 4  
-    ENGINEER     = 5  
-    MINER        = 6  
-    SNIPER       = 7  
-    ACRID        = 8  
-    MERCENARY    = 9  
-    LOADER       = 10  
-    CHEF         = 11  
-    PILOT        = 12  
-    ARTIFICER    = 13  
-    DRIFTER      = 14  
-    ROBOMANDO    = 15  
-}
-```
-
-```lua
-Survivor.CUSTOM_START    = 16  
-```
-
 <br><br>
 
 ---
@@ -129,9 +101,9 @@ Property | Type | Description
 `sprite_idle` | sprite |  
 `sprite_portrait` | sprite |  
 `sprite_portrait_small` | sprite |  
-`sprite_palette` | sprite | **This should not be manually set.**  
-`sprite_portrait_palette` | sprite | Unused in vanilla, but used by ReturnsAPI. **This should not be manually set.**  
-`sprite_loadout_palette` | sprite | Unused in vanilla, but used by ReturnsAPI. **This should not be manually set.**  
+`sprite_palette` | |  
+`sprite_portrait_palette` | |  
+`sprite_loadout_palette` | |  
 `sprite_credits` | sprite |  
 `primary_color` | color |  
 `select_sound_id` | sound |  
@@ -141,8 +113,8 @@ Property | Type | Description
 `milestone_items_1` | |  
 `milestone_stages_1` | |  
 `on_init` | number | The ID of the callback that runs when an instance of the survivor is created. <br>The callback function should have the argument `actor`.  
-`on_step` | number | The ID of the callback that runs when (TODO). <br>The callback function should have the arguments `(TODO)`.  
-`on_remove` | number | The ID of the callback that runs when (TODO). <br>The callback function should have the arguments `(TODO)`.  
+`on_step` | number | The ID of the callback that runs when . <br>The callback function should have the arguments `(TODO)`.  
+`on_remove` | number | The ID of the callback that runs when . <br>The callback function should have the arguments `(TODO)`.  
 `is_secret` | bool |  
 `cape_offset` | Array | Stores the drawing offset for Prophet's Cape. <br>Array order: `x_offset, y_offset, x_offset_climbing, y_offset_climbing`  
 
@@ -367,26 +339,6 @@ Returns a table containing a list of Skills belonging to the specified slot.
 Parameter | Type | Description
 | - | - | -
 `slot` | number | The [slot](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Skill#slot) to get from.
-
-<br><br>
-
-<a name="add_skin"></a>
-```lua
-survivor:add_skin(identifiers, palette, palette_portrait, palette_loadout) -> nil  
-```
-
-Adds a skin(s).  
-Existing identifiers will be overwritten with the new palette.  
-  
-For modded survivors, the **first skin added should be the default palette**.  
-
-**Parameters**  
-Parameter | Type | Description
-| - | - | -
-`identifiers` | string or table | The identifier(s) for the skin(s); consider prefixing with your mod's namespace. <br>If multiple skins are in the given sprites, pass a table of identifiers (one for each).
-`palette` | sprite | The palette sprite used in-run.
-`palette_portrait` | sprite | The palette sprite used in the character portrait. <br>Skin count (width) should be equal to `palette`.
-`palette_loadout` | sprite | The palette sprite used in the character select animation. <br>Skin count (width) should be equal to `palette`.
 
 <br><br>
 

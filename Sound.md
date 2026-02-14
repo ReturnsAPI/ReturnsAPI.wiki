@@ -8,7 +8,6 @@
 
 * [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Sound#instance-methods)  
   * [`sound:play`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Sound#play)  
-  * [`sound:play_synced`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Sound#play_synced)  
 
 <br><br>
 
@@ -42,7 +41,7 @@ or returns the existing one if it does.
 Parameter | Type | Description
 | - | - | -
 `identifier` | string | The identifier for the sound.
-`path` | string | The file path to the sound. <br>`~` expands to your mod folder.
+`path` | string | The file path to the sound. <br>`~` expands to your mod folder (without a trailing slash).
 
 <br><br>
 
@@ -101,29 +100,6 @@ sound:play(x, y, [volume], [pitch]) -> nil
 ```
 
 Plays the sound at the specified location.  
-  
-This does not sync with other players online.  
-
-**Parameters**  
-Parameter | Type | Description
-| - | - | -
-`x` | number | The x coordinate to play at.
-`y` | number | The y coordinate to play at.
-`[volume]` | number | *Optional.* The volume of the sound. <br>`1` by default.
-`[pitch]` | number | *Optional.* The pitch of the sound. <br>`1` by default.
-
-<br><br>
-
-<a name="play_synced"></a>
-```lua
-sound:play_synced(x, y, [volume], [pitch]) -> nil  
-```
-
-Plays the sound at the specified location.  
-  
-This syncs with other players online, but  
-having every client call {`sound:play` | Sound#play} themselves  
-is preferable since that has no packet latency.  
 
 **Parameters**  
 Parameter | Type | Description

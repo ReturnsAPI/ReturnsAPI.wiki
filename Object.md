@@ -144,9 +144,6 @@ Returns a key-value pair table of all objects with the specified tag,
 and the number of objects in the table.  
   
 Each key-value pair is `object_index, Object wrapper`.  
-  
-ReturnsAPI-added tags:  
-- `"enemy_projectile"`  
 
 **Parameters**  
 Parameter | Type | Description

@@ -4,7 +4,6 @@
 * [**Properties**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Artifact#properties)  
 
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Artifact#static-methods)  
-  * [`Artifact.new`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Artifact#new)  
   * [`Artifact.find`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Artifact#find)  
   * [`Artifact.find_all`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Artifact#find_all)  
   * [`Artifact.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Artifact#wrap)  
@@ -27,8 +26,8 @@ Artifact.Property = {
     TOKEN_NAME           = 2  
     TOKEN_PICKUP_NAME    = 3  
     TOKEN_DESCRIPTION    = 4  
-    SPRITE_LOADOUT_ID    = 5  
-    SPRITE_PICKUP_ID     = 6  
+    LOADOUT_SPRITE_ID    = 5  
+    PICKUP_SPRITE_ID     = 6  
     ON_SET_ACTIVE        = 7  
     ACTIVE               = 8  
     ACHIEVEMENT_ID       = 9  
@@ -53,35 +52,20 @@ Property | Type | Description
 | - | - | -  
 `namespace` | string | The namespace the artifact is in.  
 `identifier` | string | The identifier for the artifact within the namespace.  
-`token_name` | string | The localization token for the artifact's name.  
+`token_name` | string |  
 `token_pickup_name` | string |  
 `token_description` | string |  
-`sprite_loadout_id` | sprite |  
-`sprite_pickup_id` | sprite |  
-`on_set_active` | number | The ID of the callback that runs when entering *and* exiting a run with the artifact enabled. <br>The callback function should have the argument `active` (`true` when entering and `false` when exiting).  
-`active` | bool | `true` while in a run with the artifact enabled.  
-`achievement_id` | number | The achievement ID of the artifact. <br>If *not* `-1`, the artifact will be locked until the achievement is unlocked.  
+`loadout_sprite_id` | sprite |  
+`pickup_sprite_id` | sprite |  
+`on_set_active` | number |  
+`active` | |  
+`achievement_id` | number |  
 
 <br><br>
 
 ---
 
 ## Static Methods  
-
-<a name="new"></a>
-```lua
-Artifact.new(identifier) -> Artifact  
-```
-
-Creates a new artifact with the given identifier if it does not already exist,  
-or returns the existing one if it does.  
-
-**Parameters**  
-Parameter | Type | Description
-| - | - | -
-`identifier` | string | The identifier for the artifact.
-
-<br><br>
 
 <a name="find"></a>
 ```lua

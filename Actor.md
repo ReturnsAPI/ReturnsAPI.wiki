@@ -14,9 +14,8 @@ Actor wrappers are "children" of [`Instance`](https://github.com/ReturnsAPI/Retu
   * [`actor:is_climbing`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#is_climbing)  
   * [`actor:kill`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#kill)  
   * [`actor:apply_knockback`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#apply_knockback)  
-  * [`actor:apply_dot`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#apply_dot)  
   * [`actor:heal`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#heal)  
-  * [`actor:heal_barrier`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#heal_barrier)  
+  * [`actor:heal_networked`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#heal_networked)  
   * [`actor:queue_recalculate_stats`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#queue_recalculate_stats)  
   * [`actor:set_state`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#set_state)  
   * [`actor:set_state_networked`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#set_state_networked)  
@@ -35,7 +34,6 @@ Actor wrappers are "children" of [`Instance`](https://github.com/ReturnsAPI/Retu
   * [`actor:buff_apply`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#buff_apply)  
   * [`actor:buff_remove`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#buff_remove)  
   * [`actor:buff_count`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#buff_count)  
-  * [`actor:buff_time`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#buff_time)  
   * [`actor:equipment_get`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#equipment_get)  
   * [`actor:equipment_set`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#equipment_set)  
 
@@ -189,58 +187,33 @@ Seems to stack effects when called multiple times with different `kind`s.
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`direction` | number | The direction of knockback. <br>A negative value is left, and a positive value is right <br>(actual value doesn't matter; just use `-1` and `1`).
+`direction` | number | The direction of knockback. <br>A negative value is left, and a positive value is right.
 `[duration]` | number | *Optional.* The duration of knockback (in frames). <br>`20` by default.
 `[force]` | number | *Optional.* The force of knockback (in some unknown metric). <br>`3` by default.
 `[kind]` | number | *Optional.* The [kind](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#KnockbackKind) of knockback. <br>`Actor.KnockbackKind.STANDARD` (`1`) by default.
 
 <br><br>
 
-<a name="apply_dot"></a>
-```lua
-actor:apply_dot(damage, ticks, rate, [source], [color], [use_raw_damage]) -> Instance  
-```
-
-Applies DoT (damage over time) to the actor (synced).  
-Returns the DoT instance.  
-  
-**Must be called offline or as host.**  
-
-**Parameters**  
-Parameter | Type | Description
-| - | - | -
-`damage` | number | The damage dealt per tick. <br>This parameter will be treated as a damage coefficient if `source` is provided.
-`ticks` | number | The total number of damage ticks.
-`rate` | number | The number of frames between ticks. <br>(E.g., `6` = 10 ticks per second)
-`[source]` | Actor | *Optional.* The inflictor of the damage.
-`[color]` | color | *Optional.* The color of the damage number. <br>`Color.WHITE` by default.
-`[use_raw_damage]` | bool | *Optional.* If `true`, damage will *not* be treated as a damage coefficient if `source` is provided. <br>`false` by default.
-
-<br><br>
-
 <a name="heal"></a>
 ```lua
-actor:heal(amount, [raw]) -> nil  
+actor:heal(amount) -> nil  
 ```
 
-Heals the actor (synced).  
-  
-**Must be called offline or as host.**  
+Heals the actor.  
 
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
 `amount` | number | The amount to heal.
-`[raw]` | bool | *Optional.* If `true`, no HUD health bar flash appears (if healing the local <br>player), and Aegis does not proc on overheal. <br>`false` by default.
 
 <br><br>
 
-<a name="heal_barrier"></a>
+<a name="heal_networked"></a>
 ```lua
-actor:heal_barrier(amount) -> nil  
+actor:heal_networked(amount) -> nil  
 ```
 
-Heals the actor's barrier (synced).  
+Heals the actor (synced).  
   
 **Must be called offline or as host.**  
 
@@ -509,20 +482,6 @@ Parameter | Type | Description
 
 <br><br>
 
-<a name="buff_time"></a>
-```lua
-actor:buff_time(buff) -> number  
-```
-
-Returns the remaining duration (in frames) of the specified buff the actor has.  
-
-**Parameters**  
-Parameter | Type | Description
-| - | - | -
-`buff` | Buff | The buff to check.
-
-<br><br>
-
 <a name="equipment_get"></a>
 ```lua
 actor:equipment_get() -> Equipment or nil  
@@ -558,7 +517,7 @@ Parameter | Type | Description
 actor:get_active_skill(slot) -> ActorSkill  
 ```
 
-Returns the active [ActorSkill](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ActorSkill) in the specified slot.  
+Returns the active ActorSkill in the specified slot.  
 This will be the same as `get_default_skill` if there are currently no overrides.  
 
 **Parameters**  

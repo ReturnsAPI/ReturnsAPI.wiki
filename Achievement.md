@@ -1,7 +1,5 @@
 * [**Enums**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Achievement#enums)  
   * [`Achievement.Property`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Achievement#Property)  
-  * [`Achievement.Kind`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Achievement#Kind)  
-  * [`Achievement.Group`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Achievement#Group)  
 
 * [**Properties**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Achievement#properties)  
 
@@ -17,7 +15,6 @@
   * [`achievement:set_unlock_equipment`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Achievement#set_unlock_equipment)  
   * [`achievement:set_unlock_item`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Achievement#set_unlock_item)  
   * [`achievement:set_unlock_skill`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Achievement#set_unlock_skill)  
-  * [`achievement:set_unlock_skin`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Achievement#set_unlock_skin)  
   * [`achievement:set_unlock_survivor`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Achievement#set_unlock_survivor)  
   * [`achievement:is_unlocked`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Achievement#is_unlocked)  
   * [`achievement:is_unlocked_any`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Achievement#is_unlocked_any)  
@@ -59,28 +56,6 @@ Achievement.Property = {
 }
 ```
 
-<a name="Kind"></a>
-```lua
-Achievement.Kind = {
-    NONE                           = 0  
-    MODE                           = 1  
-    SURVIVOR                       = 2  
-    ITEM                           = 3  
-    EQUIPMENT                      = 4  
-    ARTIFACT                       = 5  
-    SURVIVOR_LOADOUT_UNLOCKABLE    = 6  
-}
-```
-
-<a name="Group"></a>
-```lua
-Achievement.Group = {
-    CHALLENGE    = 0  
-    CHARACTER    = 1  
-    ARTIFACT     = 2  
-}
-```
-
 <br><br>
 
 ---
@@ -116,10 +91,10 @@ Property | Type | Description
 `milestone_survivor` | |  
 `progress` | number |  
 `unlocked` | |  
-`parent_id` | number | The ID of the parent achievement to list the achievement under in Logbook. <br>Used in vanilla for survivor skill unlocks. <br>`-1` by default.  
+`parent_id` | number |  
 `progress_needed` | number | The amount of progress required to unlock the achievement. <br>`1` by default.  
 `death_reset` | bool | If `true`, progress will be reset on death. <br>`false` by default.  
-`group` | number | The section to list under in Logbook. <br>`0` - Challenge <br>`1` - Characters <br>`2` - Artifacts <br>`0` by default.  
+`group` | number |  
 `on_completed` | number | The ID of the callback that runs when the achievement is unlocked. <br>The callback function should have no arguments.  
 
 <br><br>
@@ -260,31 +235,12 @@ achievement:set_unlock_skill(skill) -> nil
 Associates the achievement with a skill.  
   
 More specifically, it associates with all `SurvivorSkillLoadoutUnlockable`s  
-that are of the skill, so the **skill must be added to the survivor first**.  
+that are of the skill, so the skill must be added to the survivor(s) first.  
 
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
 `skill` | Skill | The skill to associate with.
-
-<br><br>
-
-<a name="set_unlock_skin"></a>
-```lua
-achievement:set_unlock_skin(skin) -> nil  
-```
-
-(TODO)  
-  
-Associates the achievement with a skin.  
-  
-More specifically, it associates with all `SurvivorSkinLoadoutUnlockable`s  
-that are of the skin, so the **skin must be added to the survivor first**.  
-
-**Parameters**  
-Parameter | Type | Description
-| - | - | -
-`skin` | ActorSkin | The skin to associate with.
 
 <br><br>
 

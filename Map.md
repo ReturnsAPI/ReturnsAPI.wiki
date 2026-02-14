@@ -18,10 +18,11 @@ they are no longer in use to free up memory.
   * [`map:destroy`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Map#destroy)  
   * [`map:get`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Map#get)  
   * [`map:set`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Map#set)  
+  * [`map:set_rvalue`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Map#set_rvalue)  
   * [`map:size`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Map#size)  
   * [`map:delete`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Map#delete)  
+  * [`map:delete_rvalue`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Map#delete_rvalue)  
   * [`map:clear`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Map#clear)  
-  * [`map:print`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Map#print)  
 
 <br><br>
 
@@ -128,6 +129,21 @@ Parameter | Type | Description
 
 <br><br>
 
+<a name="set_rvalue"></a>
+```lua
+map:set_rvalue(key, value) -> nil  
+```
+
+Variant of `set` that accepts RValues.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`key` | RValue | The key to set to.
+`value` | RValue | The value to set.
+
+<br><br>
+
 <a name="size"></a>
 ```lua
 map:size() -> number  
@@ -155,24 +171,26 @@ Parameter | Type | Description
 
 <br><br>
 
+<a name="delete_rvalue"></a>
+```lua
+map:delete_rvalue(key) -> nil  
+```
+
+Variant of `delete` that accepts an RValue.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`key` | RValue | The key to delete.
+
+<br><br>
+
 <a name="clear"></a>
 ```lua
 map:clear() -> nil  
 ```
 
 Deletes all key-value pairs in the map.  
-
-**Parameters**  
-None
-
-<br><br>
-
-<a name="print"></a>
-```lua
-map:print() -> nil  
-```
-
-Prints the map.  
 
 **Parameters**  
 None

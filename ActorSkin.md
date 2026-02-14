@@ -1,10 +1,3 @@
-This class is here for completeness.  
-Skin adding should be done through [`survivor:add_skin`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor#add_skin).  
-  
-<br><br>
-
----
-
 * [**Enums**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ActorSkin#enums)  
   * [`ActorSkin.Property`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ActorSkin#Property)  
 

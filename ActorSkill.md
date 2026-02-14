@@ -9,7 +9,7 @@ Not to be confused with [Skill](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Sk
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ActorSkill#static-methods)  
   * [`ActorSkill.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ActorSkill#wrap)  
 
-* [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ActorSkill#instance-methods)  
+* [**Struct Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ActorSkill#struct-methods)  
   * [`actorSkill:set_cooldown`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ActorSkill#set_cooldown)  
   * [`actorSkill:freeze_cooldown`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ActorSkill#freeze_cooldown)  
   * [`actorSkill:cancel_cooldown`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ActorSkill#cancel_cooldown)  
@@ -64,11 +64,16 @@ Parameter | Type | Description
 
 ---
 
-## Instance Methods  
+## Struct Methods  
+
+**These should be called using `.` instead of `:`**,  
+since they are methods belonging to the struct and not the wrapper (i.e., they are [Script](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Script) s).  
+
+<br><br>
 
 <a name="set_cooldown"></a>
 ```lua
-actorSkill:set_cooldown(value) -> nil  
+actorSkill:set_cooldown(value, slot) -> nil  
 ```
 
 Sets the base cooldown of the ActorSkill.  
@@ -77,6 +82,7 @@ Sets the base cooldown of the ActorSkill.
 Parameter | Type | Description
 | - | - | -
 `value` | number | The cooldown to set (in frames).
+`slot` | number | The [slot](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Skill#slot) to get from.
 
 <br><br>
 
@@ -155,8 +161,8 @@ Adds (a) stock to the ActorSkill.
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`value` | number | The amount of stocks to add. <br>`1` by default.
-`ignore_max` | bool | If `true`, added stocks can go past `max_stock`. <br>`false` by default.
+`value` | number | The amount of stocks to add.
+`ignore_max` | bool | If `true`, added stocks can go past `max_stock`.
 
 <br><br>
 
@@ -170,4 +176,4 @@ Removes (a) stock from the ActorSkill.
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`value` | number | The amount of stocks to remove. <br>`1` by default.
+`value` | number | The amount of stocks to remove.
