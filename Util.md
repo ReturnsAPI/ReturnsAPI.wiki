@@ -2,7 +2,6 @@
   * [`Util.print`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#print)  
   * [`Util.type`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#type)  
   * [`Util.tostring`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#tostring)  
-  * [`Util.log_hook`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#log_hook)  
   * [`Util.gm_trace`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#gm_trace)  
   * [`Util.bool`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#bool)  
   * [`Util.chance`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#chance)  
@@ -13,7 +12,6 @@
   * [`Util.table_merge`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#table_merge)  
   * [`Util.table_append`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#table_append)  
   * [`Util.table_insert`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#table_insert)  
-  * [`Util.table_shallow_copy`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#table_shallow_copy)  
   * [`Util.table_to_string`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#table_to_string)  
   * [`Util.string_to_table`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#string_to_table)  
   * [`Util.setmetatable_gc`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#setmetatable_gc)  
@@ -21,6 +19,7 @@
   * [`Util.benchmark`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#benchmark)  
   * [`Util.pad_string_left`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#pad_string_left)  
   * [`Util.pad_string_right`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#pad_string_right)  
+  * [`Util.jit_off`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#jit_off)  
 
 <br><br>
 
@@ -81,34 +80,6 @@ the original is saved as `lua_tostring()`.
 Parameter | Type | Description
 | - | - | -
 `value` |  | The value to make a string representation of.
-
-<br><br>
-
-<a name="log_hook"></a>
-```lua
-Util.log_hook(self, other, result, args) -> nil  
-```
-
-Prints the values of a script hook to the console.  
-  
-E.g.,  
-```lua  
-gm.post_script_hook(gm.constants.damager_calculate_damage, function(self, other, result, args)  
-    Util.log_hook(self, other, result, args)  
-end)  
-  
-Hook.add_post(gm.constants.damager_calculate_damage, function(self, other, result, args)  
-    Util.log_hook(self, other, result, args)  
-end)  
-```  
-
-**Parameters**  
-Parameter | Type | Description
-| - | - | -
-`self` |  | The `self` argument of the hook.
-`other` |  | The `other` argument of the hook.
-`result` |  | The `result` argument of the hook.
-`args` |  | The `args` argument of the hook.
 
 <br><br>
 
@@ -178,14 +149,10 @@ Parameter | Type | Description
 
 <a name="table_find"></a>
 ```lua
-Util.table_find(table, value) -> string or nil  
+Util.table_find(table, value) -> string  
 ```
 
-Returns the key of the value to search for,  
-or `nil` if it does not exist.  
-  
-If multiple of the specified value exists,  
-the first key found will be returned.  
+Returns the key of the value to search for.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -266,27 +233,13 @@ Util.table_insert(dest, src) -> nil
 ```
 
 Inserts a table of values (`src`) to `dest`.  
-Both should be *numerically-indexed* tables.  
+Both should be numerically-indexed tables.  
 
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
 `dest` | table | The original table to append to.
 `src` | table | The table to append.
-
-<br><br>
-
-<a name="table_shallow_copy"></a>
-```lua
-Util.table_shallow_copy(src) -> nil  
-```
-
-Returns a shallow copy of the table.  
-
-**Parameters**  
-Parameter | Type | Description
-| - | - | -
-`src` | table | The table to copy.
 
 <br><br>
 
@@ -340,7 +293,7 @@ Util.mixed_hyperbolic(stack_count, chance, [base_chance]) -> number
 ```
 
 Returns the % chance (between `0` and `1`) of the stack count using a variant of hyperbolic scaling.  
-The first stack will always equal the stack %, and not slightly under (which happens with the normal hyperbolic formula used).  
+The first stack will always equal the stack %, and not slightly under (as is with the normal hyperbolic formula used).  
 
 **Parameters**  
 Parameter | Type | Description
@@ -361,7 +314,6 @@ The amount of milliseconds per frame is 16.66~ ms.
   
 "Leeway" here is a measure of how many times the function can be called  
 per frame *in a vacuum* before stuttering starts to occur.  
-(The actual value in practice will be much lower when accounting for the rest of the game.)  
 
 **Parameters**  
 Parameter | Type | Description
@@ -403,3 +355,18 @@ Parameter | Type | Description
 `str` | string | The string to pad.
 `length` | number | The desired string length.
 `[char]` | string | *Optional.* The character to use. <br>`" "` (space) by default.
+
+<br><br>
+
+<a name="jit_off"></a>
+```lua
+Util.jit_off(fn) -> function or table  
+```
+
+Returns back the function (or table of functions) with JIT compilation disabled.  
+Use in tandem with ImGui callbacks.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`fn` | function or table | A function or table of functions.

@@ -4,8 +4,6 @@ This class allows for manipulation of GameMaker arrays.
 
 ---
 
-* [**Properties**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Array#properties)  
-
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Array#static-methods)  
   * [`Array.new`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Array#new)  
   * [`Array.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Array#wrap)  
@@ -25,18 +23,6 @@ This class allows for manipulation of GameMaker arrays.
   * [`array:find`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Array#find)  
   * [`array:sort`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Array#sort)  
   * [`array:print`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Array#print)  
-
-<br><br>
-
----
-
-## Properties  
-
-**Wrapper**  
-Property | Type | Description  
-| - | - | -  
-`value` | | *Read-only.* The `sol.RefDynamicArrayOfRValue*` being wrapped  
-`RAPI` | string | *Read-only.* The wrapper name.  
 
 <br><br>
 

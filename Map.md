@@ -7,8 +7,6 @@ they are no longer in use to free up memory.
 
 ---
 
-* [**Properties**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Map#properties)  
-
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Map#static-methods)  
   * [`Map.new`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Map#new)  
   * [`Map.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Map#wrap)  
@@ -23,18 +21,6 @@ they are no longer in use to free up memory.
   * [`map:delete`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Map#delete)  
   * [`map:delete_rvalue`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Map#delete_rvalue)  
   * [`map:clear`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Map#clear)  
-
-<br><br>
-
----
-
-## Properties  
-
-**Wrapper**  
-Property | Type | Description  
-| - | - | -  
-`value` | number | *Read-only.* The ID of the Map.  
-`RAPI` | string | *Read-only.* The wrapper name.  
 
 <br><br>
 

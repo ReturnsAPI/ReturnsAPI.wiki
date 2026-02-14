@@ -16,12 +16,7 @@
   * [`item:create`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#create)  
   * [`item:set_sprite`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#set_sprite)  
   * [`item:set_tier`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#set_tier)  
-  * [`item:get_holding_actors`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#get_holding_actors)  
-  * [`item:is_loot`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#is_loot)  
-  * [`item:toggle_loot`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#toggle_loot)  
-  * [`item:get_loot_pools`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#get_loot_pools)  
-  * [`item:get_available_loot_pools`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#get_available_loot_pools)  
-  * [`item:get_achievement`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#get_achievement)  
+  * [`item:set_loot_tags`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#set_loot_tags)  
 
 <br><br>
 
@@ -83,31 +78,23 @@ Item.StackKind = {
 
 ## Properties  
 
-**Wrapper**  
-Property | Type | Description  
-| - | - | -  
-`value` | number | *Read-only.* The item ID being wrapped.  
-`RAPI` | string | *Read-only.* The wrapper name.  
-  
-<br>  
-  
 Property | Type | Description  
 | - | - | -  
 `namespace` | string | The namespace the item is in.  
 `identifier` | string | The identifier for the item within the namespace.  
 `token_name` | string | The localization token for the item's name.  
 `token_text` | string | The localization token for the item's pickup text.  
-`on_acquired` | number | The ID of the callback that runs when the item is acquired. <br>The callback function should have the arguments `actor, stack`.  
-`on_removed` | number | The ID of the callback that runs when the item is removed. <br>The callback function should have the arguments `actor, stack`.  
+`on_acquired` | number | The ID of the callback that runs when the item is acquired.  
+`on_removed` | number | The ID of the callback that runs when the item is removed.  
 `tier` | number | The tier of the item.  
 `sprite_id` | sprite | The sprite ID of the item.  
 `object_id` | object | The object ID of the item.  
 `item_log_id` | number | The item log ID of the item.  
 `achievement_id` | number | The achievement ID of the item. <br>If *not* `-1`, the item will be locked until the achievement is unlocked.  
 `is_hidden` | bool |  
-`effect_display` | EffectDisplay |  
+`effect_display` | |  
 `actor_component` | |  
-`loot_tags` | number | The *sum* of all loot tags applied to the item. <br>(E.g., `Item.LootTag.CATEGORY_DAMAGE + Item.LootTag.CATEGORY_HEALING` will add the damage and healing tags.)  
+`loot_tags` | number | The sum of all loot tags applied to the item.  
 `is_new_item` | bool | `true` for new vanilla items added in *Returns*.  
 
 <br><br>
@@ -167,7 +154,7 @@ Parameter | Type | Description
 
 <a name="wrap"></a>
 ```lua
-Item.wrap(id) -> Item  
+Item.wrap(item_id) -> Item  
 ```
 
 Returns an Item wrapper containing the provided item ID.  
@@ -175,7 +162,7 @@ Returns an Item wrapper containing the provided item ID.
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`id` | number | The item ID to wrap.
+`item_id` | number | The item ID to wrap.
 
 <br><br>
 
@@ -240,78 +227,14 @@ Parameter | Type | Description
 
 <br><br>
 
-<a name="get_holding_actors"></a>
+<a name="set_loot_tags"></a>
 ```lua
-item:get_holding_actors() -> table  
+item:set_loot_tags(...) -> nil  
 ```
 
-Returns a table of all actors that currently hold at least 1 stack of the item.  
-
-**Parameters**  
-None
-
-<br><br>
-
-<a name="is_loot"></a>
-```lua
-item:is_loot() -> bool  
-```
-
-Returns `true` if the item is available as a drop in at least one loot pool.  
-
-**Parameters**  
-None
-
-<br><br>
-
-<a name="toggle_loot"></a>
-```lua
-item:toggle_loot(bool) -> nil  
-```
-
-Toggles whether or not the item is available to drop from the loot pools it's in.  
-  
-*Technical:* When `gm.run_update_available_loot` is called, the item is removed  
-from all `available_drop_pool`s if toggled off; `drop_pool` is *not* modified.  
+Sets the loot tags of the item.  
 
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`bool` | bool | `true` - The item can drop as loot. <br>`false` - The item cannot drop as loot.
-
-<br><br>
-
-<a name="get_loot_pools"></a>
-```lua
-item:get_loot_pools() -> table  
-```
-
-Returns a table of all [LootPools](https://github.com/ReturnsAPI/ReturnsAPI/wiki/LootPools) the item is in, ignoring [`toggle_loot`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#toggle_loot).  
-
-**Parameters**  
-None
-
-<br><br>
-
-<a name="get_available_loot_pools"></a>
-```lua
-item:get_available_loot_pools() -> table  
-```
-
-Returns a table of all [LootPools](https://github.com/ReturnsAPI/ReturnsAPI/wiki/LootPools) the item is available to drop from.  
-
-**Parameters**  
-None
-
-<br><br>
-
-<a name="get_achievement"></a>
-```lua
-item:get_achievement() -> Achievement  
-```
-
-Returns the associated [Achievement](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Achievement) if it exists,  
-or an invalid Achievement if it does not.  
-
-**Parameters**  
-None
+`...` | number(s) | A variable number of [loot tags](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#LootTag) to add.

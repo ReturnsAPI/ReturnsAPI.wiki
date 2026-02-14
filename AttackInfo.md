@@ -1,11 +1,3 @@
-AttackInfo wrappers are "children" of [`Struct`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Struct) , and can use its properties and instance methods.  
-  
-<br><br>
-
----
-
-* [**Properties**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/AttackInfo#properties)  
-
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/AttackInfo#static-methods)  
   * [`AttackInfo.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/AttackInfo#wrap)  
 
@@ -17,18 +9,6 @@ AttackInfo wrappers are "children" of [`Struct`](https://github.com/ReturnsAPI/R
   * [`attackInfo:set_knockback`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/AttackInfo#set_knockback)  
   * [`attackInfo:get_flag`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/AttackInfo#get_flag)  
   * [`attackInfo:set_flag`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/AttackInfo#set_flag)  
-
-<br><br>
-
----
-
-## Properties  
-
-**Wrapper**  
-Property | Type | Description  
-| - | - | -  
-`value` | | *Read-only.* The `sol.YYObjectBase*` being wrapped.  
-`RAPI` | string | *Read-only.* The wrapper name.  
 
 <br><br>
 
@@ -61,7 +41,6 @@ attackInfo:use_raw_damage() -> nil
 
 If called, treats the attack's damage as a raw value,  
 instead of having been multiplied as a damage coefficient.  
-  
 *Technical:* Divides `damage` by `parent.damage`.  
 
 **Parameters**  
@@ -97,17 +76,17 @@ Parameter | Type | Description
 
 <a name="set_critical"></a>
 ```lua
-attackInfo:set_critical(bool) -> nil  
+attackInfo:set_critical(bool, [ignore_spotter]) -> nil  
 ```
 
 Sets whether or not this attack is a critical hit.  
-  
 *Technical:* Multiplies/divides `damage` by 2 alongside setting `critical`.  
 
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
 `bool` | bool | `true` - Crit <br>`false` - Non-crit
+`[ignore_spotter]` | bool | *Optional.* If `true`, the attack will *not* crit on a SCANned target (Sniper). <br>`false` by default.
 
 <br><br>
 

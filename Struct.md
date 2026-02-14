@@ -5,8 +5,6 @@ Struct wrappers can be get/set to using dot syntax (e.g., `struct.my_key = 123`)
 
 ---
 
-* [**Properties**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Struct#properties)  
-
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Struct#static-methods)  
   * [`Struct.new`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Struct#new)  
   * [`Struct.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Struct#wrap)  
@@ -19,24 +17,11 @@ Struct wrappers can be get/set to using dot syntax (e.g., `struct.my_key = 123`)
 
 ---
 
-## Properties  
-
-**Wrapper**  
-Property | Type | Description  
-| - | - | -  
-`value`/`cinstance` | | *Read-only.* The `sol.YYObjectBase*` being wrapped.  
-`RAPI` | string | *Read-only.* The wrapper name.  
-
-<br><br>
-
----
-
 ## Static Methods  
 
 <a name="new"></a>
 ```lua
-Struct.new([table]) -> Struct  
-Struct.new(constructor, [...]) -> Struct  
+Struct.new([constructor], [...]) -> Struct  
 ```
 
 Returns a newly created GameMaker struct.  
@@ -45,12 +30,8 @@ Can also create one from a constructor.
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`[table]` | table | *Optional.* A Lua table to create the struct from.
-
-Parameter | Type | Description
-| - | - | -
-`constructor` | number | The constructor to use.
-`[...]` |  | *Optional.* Arguments to pass to the constructor. <br>Alternatively, a table may be provided.
+`[constructor]` | number | *Optional.* The constructor to use.
+`[...]` |  | *Optional.* Arguments to pass to the constructor.
 
 <br><br>
 

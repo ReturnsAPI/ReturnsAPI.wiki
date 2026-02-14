@@ -92,14 +92,13 @@ Returns the string name of the callback type with the given ID.
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`num_id` | number | The numerical ID of the callback type (`0` to `42`).
+`num_id` | number | The numerical ID of the callback type.
 
 <br><br>
 
 <a name="add"></a>
 ```lua
-Callback.add(callback, fn) -> number  
-Callback.add(callback, priority, fn) -> number  
+Callback.add(callback, fn, [priority]) -> number  
 ```
 
 Registers a function under a callback type.  
@@ -115,12 +114,7 @@ Parameter | Type | Description
 | - | - | -
 `callback` | number | The [callback type](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#constants) to register under.
 `fn` | function | The function to register. <br>The parameters for it depend on the callback type (see below).
-
-Parameter | Type | Description
-| - | - | -
-`callback` | number | The [callback type](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#constants) to register under.
-`priority` | number | The priority of the function. <br>Higher values run before lower ones; can be negative. <br>`Callback.Priority.NORMAL` (`0`) by default.
-`fn` | function | The function to register. <br>The parameters for it depend on the callback type (see below).  
+`[priority]` | number | *Optional.* The priority of the function. <br>Higher values run before lower ones; can be negative. <br>`Callback.Priority.NORMAL` (`0`) by default.  
   
 **Callbacks**  
 Parameters are listed in order for each callback.  
@@ -144,13 +138,13 @@ Callback | Parameters
 `ON_SECOND` | `minute` (number) - Current minute on the timer <br>`second` (number) - Current second on the timer  
 `ON_MINUTE` | `minute` (number) - Current minute on the timer <br>`second` (number) - Current second on the timer  
 `ON_ATTACK_CREATE` |  
-`ON_ATTACK_HIT` | `hit_info` (HitInfo)  
+`ON_ATTACK_HIT` |  
 `ON_ATTACK_HANDLE_START` |  
 `ON_ATTACK_HANDLE_END` |  
 `ON_DAMAGE_BLOCKED` |  
 `ON_ENEMY_INIT` |  
 `ON_ELITE_INIT` |  
-`ON_DEATH` | `actor` (Actor) - The actor that died <br>`out_of_bounds` (bool) - `true` if the actor died by falling out of bounds  
+`ON_DEATH` |  
 `ON_PLAYER_INIT` |  
 `ON_PLAYER_STEP` |  
 `PRE_PLAYER_HUD_DRAW` |  
@@ -174,10 +168,10 @@ Callback | Parameters
 
 <a name="remove"></a>
 ```lua
-Callback.remove(id) -> function  
+Callback.remove(id) -> nil  
 ```
 
-Removes and returns a registered callback function.  
+Removes a registered callback function.  
 The ID is the one from [`Callback.add`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#add).  
 
 **Parameters**  

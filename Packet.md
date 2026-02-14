@@ -1,8 +1,5 @@
-* [**Properties**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Packet#properties)  
-
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Packet#static-methods)  
   * [`Packet.new`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Packet#new)  
-  * [`Packet.find`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Packet#find)  
   * [`Packet.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Packet#wrap)  
 
 * [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Packet#instance-methods)  
@@ -16,60 +13,26 @@
 
 ---
 
-## Properties  
-
-**Wrapper**  
-Property | Type | Description  
-| - | - | -  
-`value`/`nsid` | string | *Read-only.* The namespace-identifier of the packet.  
-`RAPI` | string | *Read-only.* The wrapper name.  
-`namespace` | string | *Read-only.* The namespace the packet is in.  
-`identifier` | string | *Read-only.* The identifier for the packet within the namespace.  
-`id` | number | *Read-only.* The numerical ID of the packet.  
-
-<br><br>
-
----
-
 ## Static Methods  
 
 <a name="new"></a>
 ```lua
-Packet.new(identifier) -> Packet  
+Packet.new() -> Packet  
 ```
 
 Creates a new Packet and returns it.  
 
 **Parameters**  
-Parameter | Type | Description
-| - | - | -
-`identifier` | string | The identifier for the packet.
-
-<br><br>
-
-<a name="find"></a>
-```lua
-Packet.find(identifier, [namespace]) -> Packet or nil  
-```
-
-Searches for the specified packet and returns it.  
-If no namespace is provided, searches in your mod's namespace first, and vanilla tiers second.  
-
-**Parameters**  
-Parameter | Type | Description
-| - | - | -
-`identifier` | string | The identifier to search for.
-`[namespace]` | string | *Optional.* The namespace to search in.
+None
 
 <br><br>
 
 <a name="wrap"></a>
 ```lua
-Packet.wrap(packet_id) -> Packet or nil  
+Packet.wrap(packet_id) -> Packet  
 ```
 
-Returns a Packet wrapper containing the provided packet ID,  
-or `nil` if the packet ID is not in use.  
+Returns a Packet wrapper containing the provided packet ID.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -88,8 +51,7 @@ packet:set_serializers(serializer, deserializer) -> nil
 ```
 
 Set the serialization and deserialization functions for the packet.  
-The arguments for the serializer are `buffer, <variable number of arguments>`.  
-The arguments for the deserializer are `buffer, player` (i.e., the game client who sent the packet).  
+The arguments for each are `buffer, player`.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -105,8 +67,7 @@ packet:send_to_all([...]) -> nil
 ```
 
 Sends a packet message to all clients.  
-  
-**Can be called as host or client.**  
+Must be called as host.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -121,8 +82,7 @@ packet:send_direct(target, [...]) -> nil
 ```
 
 Sends a packet message to a specific client.  
-  
-**Must be called as host.**  
+Must be called as host.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -138,9 +98,7 @@ packet:send_exclude(target, [...]) -> nil
 ```
 
 Sends a packet message all clients *except* a specific one.  
-Usually called by the host in the deserializer by passing `player` as `target`.  
-  
-**Must be called as host.**  
+Must be called as host.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -156,8 +114,7 @@ packet:send_to_host([...]) -> nil
 ```
 
 Sends a packet message to the host.  
-  
-**Must be called as client.**  
+Must be called as client.  
 
 **Parameters**  
 Parameter | Type | Description

@@ -1,6 +1,5 @@
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/DamageCalculate#static-methods)  
   * [`DamageCalculate.add`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/DamageCalculate#add)  
-  * [`DamageCalculate.remove`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/DamageCalculate#remove)  
   * [`DamageCalculate.remove_all`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/DamageCalculate#remove_all)  
 
 * [**`api`**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/DamageCalculate#api)  
@@ -13,13 +12,11 @@
 
 <a name="add"></a>
 ```lua
-DamageCalculate.add(fn) -> number  
-DamageCalculate.add(priority, fn) -> number  
+DamageCalculate.add(fn, [priority]) -> nil  
 ```
 
 Registers a function for modifying damage calculation.  
 The function runs for both host and client.  
-Returns the unique ID of the registered function.  
   
 **Priority Convention**  
 To allow for a decent amount of space between priorities,  
@@ -29,27 +26,8 @@ If you need to be more specific than that, try to keep a distance of at least `1
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`fn` | function | The function to register. <br>The parameter for it is `api`.
-
-Parameter | Type | Description
-| - | - | -
-`priority` | number | The priority of the function. <br>Higher values run before lower ones; can be negative. <br>`Callback.Priority.NORMAL` (`0`) by default.
-`fn` | function | The function to register. <br>The parameter for it is `api`.
-
-<br><br>
-
-<a name="remove"></a>
-```lua
-DamageCalculate.remove(id) -> function  
-```
-
-Removes and returns a registered damage calculation function.  
-The ID is the one from [`DamageCalculate.add`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/DamageCalculate#add).  
-
-**Parameters**  
-Parameter | Type | Description
-| - | - | -
-`id` | number | The unique ID of the registered function to remove.
+`fn` | function | The function to register. <br>The parameters for it are `api`.
+`[priority]` | number | *Optional.* The priority of the function. <br>Higher values run before lower ones; can be negative. <br>`Callback.Priority.NORMAL` (`0`) by default.
 
 <br><br>
 
@@ -82,7 +60,7 @@ Property | Type | Description
 `critical` | bool | `true` if the attack is a critical hit.  
 `parent` | Actor | The parent actor of the attack.  
 `proc` | bool | `true` if the attack can proc.  
-`attack_flags` | number | The [attack flags](https://github.com/ReturnsAPI/ReturnsAPI/wiki/AttackFlag#constants) of the attack.  
+`attack_flags` | number | The attack flags (TODO link this) of the attack.  
 `damage_col` | number | The damage color.  
 `team` | number | The team the attack belongs to.  
 `climb` | number |  

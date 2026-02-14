@@ -8,9 +8,6 @@
   * [`ItemLog.new`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ItemLog#new)  
   * [`ItemLog.new_from_item`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ItemLog#new_from_item)  
   * [`ItemLog.new_from_equipment`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ItemLog#new_from_equipment)  
-  * [`ItemLog.find`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ItemLog#find)  
-  * [`ItemLog.find_all`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ItemLog#find_all)  
-  * [`ItemLog.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ItemLog#wrap)  
 
 * [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ItemLog#instance-methods)  
   * [`itemLog:print_properties`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ItemLog#print_properties)  
@@ -63,14 +60,6 @@ ItemLog.Group = {
 
 ## Properties  
 
-**Wrapper**  
-Property | Type | Description  
-| - | - | -  
-`value` | number | *Read-only.* The item log ID being wrapped.  
-`RAPI` | string | *Read-only.* The wrapper name.  
-  
-<br>  
-  
 Property | Type | Description  
 | - | - | -  
 `namespace` | string | The namespace the log is in.  
@@ -81,7 +70,6 @@ Property | Type | Description
 `token_date` | string | The localization token for the log's date.  
 `token_destination` | string | The localization token for the log's destination.  
 `token_priority` | string | The localization token for the log's priority.  
-`pickup_object_id` | number | The ID of the item's pickup object.  
 `sprite_id` | sprite | The sprite ID of the log.  
 `group` | number | The ordering "group" the log is placed in.  
 `achievement_id` | number | The achievement ID of the log. <br>If *not* `-1`, the log will be locked until the achievement is unlocked.  
@@ -136,54 +124,6 @@ setting the equipment's `item_log_id` property.
 Parameter | Type | Description
 | - | - | -
 `equip` | Equipment | The equipment to use as a base.
-
-<br><br>
-
-<a name="find"></a>
-```lua
-ItemLog.find(identifier, [namespace]) -> ItemLog or nil  
-```
-
-Searches for the specified item log and returns it.  
-If no namespace is provided, searches in your mod's namespace first, and "ror" second.  
-
-**Parameters**  
-Parameter | Type | Description
-| - | - | -
-`identifier` | string | The identifier to search for.
-`[namespace]` | string | *Optional.* The namespace to search in.
-
-<br><br>
-
-<a name="find_all"></a>
-```lua
-ItemLog.find_all(filter, [property]) -> table  
-```
-
-Returns a table of item logs matching the specified filter and property.  
-  
-**NOTE:** Filtering by a non-namespace property is *very slow*!  
-Try not to do that too much.  
-
-**Parameters**  
-Parameter | Type | Description
-| - | - | -
-`filter` |  | The filter to search by.
-`[property]` | number | *Optional.* The property to check. <br>[`ItemLog.Property.NAMESPACE`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ItemLog#Property) by default.
-
-<br><br>
-
-<a name="wrap"></a>
-```lua
-ItemLog.wrap(id) -> ItemLog  
-```
-
-Returns an ItemLog wrapper containing the provided item log ID.  
-
-**Parameters**  
-Parameter | Type | Description
-| - | - | -
-`id` | number | The item log ID to wrap.
 
 <br><br>
 

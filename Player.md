@@ -4,26 +4,12 @@ Player wrappers are "children" of both [`Instance`](https://github.com/ReturnsAP
 
 ---
 
-* [**Properties**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Player#properties)  
-
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Player#static-methods)  
   * [`Player.get_local`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Player#get_local)  
 
 * [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Player#instance-methods)  
-  * [`player:control`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Player#control)  
-
-<br><br>
-
----
-
-## Properties  
-
-**Wrapper**  
-Property | Type | Description  
-| - | - | -  
-`value`/`cinstance` | CInstance | *Read-only.* The `sol.CInstance*` of the Actor.  
-`RAPI` | string | *Read-only.* The wrapper name.  
-`id` | number | *Read-only.* The instance ID of the Actor.  
+  * [`player:equipment_get`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Player#equipment_get)  
+  * [`player:equipment_set`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Player#equipment_set)  
 
 <br><br>
 
@@ -38,9 +24,6 @@ Player.get_local() -> Player or Instance
 
 Returns the Player instance of this game client,  
 or an invalid Instance if they do not exist.  
-  
-On the character select screen in online multiplayer,  
-this will return the local `oPrePlayer`.  
 
 **Parameters**  
 None
@@ -51,16 +34,27 @@ None
 
 ## Instance Methods  
 
-<a name="control"></a>
+<a name="equipment_get"></a>
 ```lua
-player:control(verb, [type]) -> bool  
+player:equipment_get() -> Equipment or nil  
 ```
 
-Returns the input status for a verb.  
-Only returns `true` for the local player.  
+Returns the player's current equipment.  
+Always `nil` for non-player actors.  
+
+**Parameters**  
+None
+
+<br><br>
+
+<a name="equipment_set"></a>
+```lua
+player:equipment_set(equip) -> nil  
+```
+
+Sets the player's equipment.  
 
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`verb` | string | The verb to check.
-`[type]` | number | *Optional.* `0` - Returns `true` if input is being held. <br>`1` - Returns `true` if input was just pressed. <br>`2` - Returns `true` if input was just released. <br><br>`0` by default.
+`equip` | Equipment | The equipment to set. <br>If `-1`, removes equipment.

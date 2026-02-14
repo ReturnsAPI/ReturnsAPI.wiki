@@ -13,7 +13,7 @@ This class provides some functionality for manipulating GameMaker objects.
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Object#static-methods)  
   * [`Object.new`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Object#new)  
   * [`Object.find`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Object#find)  
-  * [`Object.find_all_by_tag`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Object#find_all_by_tag)  
+  * [`Object.find_by_tag`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Object#find_by_tag)  
   * [`Object.add_serializers`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Object#add_serializers)  
   * [`Object.remove_all_serializers`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Object#remove_all_serializers)  
   * [`Object.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Object#wrap)  
@@ -68,7 +68,7 @@ Object.Parent = {
 ```
 
 ```lua
-Object.CUSTOM_START    = 900  
+Object.CUSTOM_START    = 800  
 ```
 
 <br><br>
@@ -77,26 +77,19 @@ Object.CUSTOM_START    = 900
 
 ## Properties  
 
-**Wrapper**  
-Property | Type | Description  
-| - | - | -  
-`value` | number | *Read-only.* The `object_index` of the object.  
-`RAPI` | string | *Read-only.* The wrapper name.  
-`array` | Array | *Read-only.* The object property array.  
-  
-<br>  
+These properties only exist for custom objects.  
   
 Property | Type | Description  
 | - | - | -  
-`base` | number | The `object_index` of the "base" object used to create this one. <br>Only exists for custom objects.  
+`base` | number | The object_index of the parent object.  
 `obj_depth` | number | The object depth.  
-`obj_sprite` | sprite | The object sprite ID.  
+`obj_sprite` | sprite | The object sprite.  
 `identifier` | string | The identifier for the object within the namespace.  
 `namespace` | string | The namespace the object is in.  
-`on_create` | number | The ID of the callback that runs when an instance of the object is created. <br>The callback function should have the argument `inst`. <br>**Only exists for custom objects.**  
-`on_destroy` | number | The ID of the callback that runs when an instance of the object is destroyed. <br>The callback function should have the argument `inst`. <br>**Only exists for custom objects.**  
-`on_step` | number | The ID of the callback that runs every step for an instance of the object. <br>The callback function should have the argument `inst`. <br>**Only exists for custom objects.**  
-`on_draw` | number | The ID of the callback that runs every step for an instance of the object (for drawing). <br>The callback function should have the argument `inst`. <br>**Only exists for custom objects.**  
+`on_create` | number | The ID of the callback that runs when an instance of the object is created.  
+`on_destroy` | number | The ID of the callback that runs when an instance of the object is destroyed.  
+`on_step` | number | The ID of the callback that runs every step for an instance of the object.  
+`on_draw` | number | The ID of the callback that runs every step for an instance of the object (for drawing).  
 
 <br><br>
 
@@ -135,9 +128,9 @@ Parameter | Type | Description
 
 <br><br>
 
-<a name="find_all_by_tag"></a>
+<a name="find_by_tag"></a>
 ```lua
-Object.find_all_by_tag(tag) -> table, number  
+Object.find_by_tag(tag) -> table, number  
 ```
 
 Returns a key-value pair table of all objects with the specified tag,  
@@ -157,18 +150,16 @@ Parameter | Type | Description
 Object.add_serializers(object, serializer, deserializer) -> nil  
 ```
 
-Adds serialization and deserialization functions  
-that run for instances of the object when syncing.  
+Adds serialization and deserialization functions for the object.  
+The arguments for each are `self, buffer`.  
   
-The arguments for each function should be `inst, buffer`.  
+Relevant functions:  
+- `instance_sync()` - Initial setup (generally in `on_create`); creates new instance for clients  
+- `instance_resync()` - Resync data  
+- `projectile_sync(interval)` - Same as `instance_resync`, but with automatic periodic resync  
+- `instance_destroy_sync` - Sync destruction; place in `on_destroy` (host only)  
   
-Relevant functions (callable by host only):  
-- `inst:instance_sync()` - Initial setup (generally in `on_create`); creates new instance for clients  
-- `inst:instance_resync()` - Resync data  
-- `inst:projectile_sync(interval)` - Same as `instance_resync`, but with automatic periodic resync  
-- `inst:instance_destroy_sync()` - Sync destruction; place in `on_destroy`  
-  
-**NOTE:** You *must* read all data you send in `serializer`,  
+**NOTE:** You must read all data you send in `serializer`,  
 as all object serializations share the same packet.  
 
 **Parameters**  
@@ -214,7 +205,7 @@ Parameter | Type | Description
 
 <a name="create"></a>
 ```lua
-object:create([x], [y]) -> Instance  
+object:create(x, y) -> Instance  
 ```
 
 Creates and returns an instance of the specified object.  
@@ -224,8 +215,8 @@ Also exists as a [method of Instance](https://github.com/ReturnsAPI/ReturnsAPI/w
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`[x]` | number | *Optional.* The x spawn coordinate. <br>`0` by default.
-`[y]` | number | *Optional.* The y spawn coordinate. <br>`0` by default.
+`x` | number | The x spawn coordinate. <br>`0` by default.
+`y` | number | The y spawn coordinate. <br>`0` by default.
 
 <br><br>
 
@@ -248,8 +239,7 @@ Parameter | Type | Description
 object:set_depth(depth) -> nil  
 ```
 
-Sets the initial depth for created instances of the object.  
-Does not apply retroactively to existing instances.  
+Sets the depth of the object.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -265,7 +255,7 @@ object:add_tag(tag) -> nil
 
 Adds a tag to this object.  
 The purpose of this is to allow for easier lookup  
-for groups of objects (see [`Object.find_all_by_tag`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Object#find_all_by_tag) ).  
+for groups of objects (see [`Object.find_by_tag`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Object#find_by_tag) ).  
 
 **Parameters**  
 Parameter | Type | Description

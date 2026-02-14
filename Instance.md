@@ -1,5 +1,6 @@
 This class provides get/set functionality for GameMaker instances,  
-as well as allowing GM function calls with the instance passed in as `self`/`other` using `:` syntax.  
+as well as allowing GM function calls with the  
+instance passed in as `self`/`other` using `:` syntax.  
   
 <br><br>
 
@@ -8,8 +9,8 @@ as well as allowing GM function calls with the instance passed in as `self`/`oth
 * [**Properties**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#properties)  
 
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#static-methods)  
-  * [`Instance.exists`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#exists)  
   * [`Instance.create`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#create)  
+  * [`Instance.exists`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#exists)  
   * [`Instance.destroy`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#destroy-static)  
   * [`Instance.find`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#find)  
   * [`Instance.find_all`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Instance#find_all)  
@@ -32,23 +33,31 @@ as well as allowing GM function calls with the instance passed in as `self`/`oth
 
 ## Properties  
 
-**Wrapper**  
-Property | Type | Description  
-| - | - | -  
-`value`/`cinstance` | CInstance | *Read-only.* The `sol.CInstance*` of the Instance.  
-`RAPI` | string | *Read-only.* The wrapper name.  
-`id` | number | *Read-only.* The instance ID of the Instance.  
-`attack_info` | AttackInfo | The attack_info struct of *attack instances*. <br>Comes automatically wrapped.  
-  
-<br>  
-  
-`Instance`s possess all the builtin [GameMaker instance variables](https://manual.gamemaker.io/lts/en/GameMaker_Language/GML_Reference/Asset_Management/Instances/Instance_Variables/Instance_Variables.htm).  
+Instances possess all the builtin [GameMaker instance variables](https://manual.gamemaker.io/lts/en/GameMaker_Language/GML_Reference/Asset_Management/Instances/Instance_Variables/Instance_Variables.htm).  
 
 <br><br>
 
 ---
 
 ## Static Methods  
+
+<a name="create"></a>
+```lua
+Instance.create(object, x, y) -> Instance  
+```
+
+Creates and returns an instance of the specified object.  
+  
+Also exists as a [method of Object](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Object#create).  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`object` | Object | The object to spawn.
+`x` | number | The x spawn coordinate. <br>`0` by default.
+`y` | number | The y spawn coordinate. <br>`0` by default.
+
+<br><br>
 
 <a name="exists"></a>
 ```lua
@@ -61,24 +70,6 @@ Returns `true` if the instance exists, and `false` otherwise.
 Parameter | Type | Description
 | - | - | -
 `inst` | Instance | The instance to check.
-
-<br><br>
-
-<a name="create"></a>
-```lua
-Instance.create(x, y, object) -> Instance  
-```
-
-Creates and returns an instance of the specified object.  
-  
-Also exists as a [method of Object](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Object#create).  
-
-**Parameters**  
-Parameter | Type | Description
-| - | - | -
-`x` | number | The x spawn coordinate.
-`y` | number | The y spawn coordinate.
-`object` | Object | The object to spawn.
 
 <br><br>
 
@@ -104,7 +95,7 @@ Instance.find(object, n) -> Instance
 ```
 
 Returns the first (or *n*-th) instance of the specified object,  
-or an invalid instance (value `nil` and id `-4`).  
+or an invalid instance (value of `-4`).  
 
 **Parameters**  
 Parameter | Type | Description
@@ -168,7 +159,7 @@ Parameter | Type | Description
 
 <a name="wrap"></a>
 ```lua
-Instance.wrap(inst) -> Instance  
+Instance.wrap(id) -> Instance  
 ```
 
 Returns an Instance wrapper containing the provided instance.  
@@ -176,7 +167,7 @@ Returns an Instance wrapper containing the provided instance.
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`inst` | CInstance or number | The CInstance or instance ID to wrap.
+`id` | number | The instance ID to wrap.
 
 <br><br>
 
@@ -215,7 +206,7 @@ None
 instance:get_object_index() -> number  
 ```
 
-Returns the instance's correct object *index* (i.e., the actual number), accounting for custom objects.  
+Returns the instance's correct object index, accounting for custom objects.  
 
 **Parameters**  
 None
@@ -267,7 +258,7 @@ Parameter | Type | Description
 instance:has_tag(tag) -> bool  
 ```
 
-Returns `true` if this instance is of an object with the specified [tag](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Object#add_tag).  
+Returns `true` if this instance is of an object with the specified tag.  
 
 **Parameters**  
 Parameter | Type | Description
