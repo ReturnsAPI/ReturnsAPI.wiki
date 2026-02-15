@@ -9,6 +9,7 @@ These are automatically added to `math` on `.auto()` import.
 
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Math#static-methods)  
   * [`Math.randomf`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Math#randomf)  
+  * [`Math.round`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Math#round)  
   * [`Math.sign`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Math#sign)  
   * [`Math.dcos`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Math#dcos)  
   * [`Math.dsin`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Math#dsin)  
@@ -48,6 +49,20 @@ Parameter | Type | Description
 | - | - | -
 `a` | number | The lower bound (inclusive).
 `b` | number | The upper bound (exclusive).
+
+<br><br>
+
+<a name="round"></a>
+```lua
+Math.round(n) -> number  
+```
+
+Returns `n` rounded to the nearest whole number.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`n` | number | The value to round.
 
 <br><br>
 

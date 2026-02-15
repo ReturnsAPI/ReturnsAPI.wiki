@@ -82,8 +82,9 @@ Callback.CUSTOM_START    = 10000
 ```lua
 Callback.ON_HEAL              = 10000  
 Callback.ON_SHIELD_BREAK      = 10001  
-Callback.ON_SKILL_ACTIVATE    = 10002  
-Callback.ON_EQUIPMENT_SWAP    = 10003  
+Callback.ON_SHIELD_RESTORE    = 10002  
+Callback.ON_SKILL_ACTIVATE    = 10003  
+Callback.ON_EQUIPMENT_SWAP    = 10004  
 ```
 
 <br><br>
@@ -201,6 +202,7 @@ Callback | Parameters
 | --------------------------------- | ----------  
 `ON_HEAL` | `actor` (Actor) - The actor that is being healed. <br>`amount` (table) - The heal value; access with `.value`. <br><br>Set `amount.value` to change the heal value. <br>This is called *before* healing is applied, and does <br>*not* cover passive health regeneration or Sprouting Egg.  
 `ON_SHIELD_BREAK` | `actor` (Actor) <br>`hit_info` (HitInfo) <br><br>This only runs when the actor loses shield <br>from taking damage, not when setting `shield`.  
+`ON_SHIELD_RESTORE` | `actor` (Actor) <br><br>This runs *before* `shield = maxshield`.  
 `ON_SKILL_ACTIVATE` | `actor` (Actor) <br>`slot` (number)  
 `ON_EQUIPMENT_SWAP` | `actor` (Actor) <br>`new` (Equipment) <br>`old` (Equipment) <br><br>Runs *before* the equipment is actually set for the actor. 
 
