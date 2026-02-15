@@ -25,6 +25,8 @@
   * [`Util.benchmark`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#benchmark)  
   * [`Util.pad_string_left`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#pad_string_left)  
   * [`Util.pad_string_right`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#pad_string_right)  
+  * [`Util.pad_string_left_to_width`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#pad_string_left_to_width)  
+  * [`Util.pad_string_right_to_width`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Util#pad_string_right_to_width)  
 
 <br><br>
 
@@ -474,7 +476,7 @@ Parameter | Type | Description
 
 <a name="pad_string_left"></a>
 ```lua
-Util.pad_string_left(str, length, [char]) -> strings  
+Util.pad_string_left(str, length, [char]) -> string  
 ```
 
 Returns a string with character padding on the  
@@ -491,7 +493,7 @@ Parameter | Type | Description
 
 <a name="pad_string_right"></a>
 ```lua
-Util.pad_string_right(str, length, [char]) -> strings  
+Util.pad_string_right(str, length, [char]) -> string  
 ```
 
 Returns a string with character padding on the  
@@ -502,4 +504,40 @@ Parameter | Type | Description
 | - | - | -
 `str` | string | The string to pad.
 `length` | number | The desired string length.
+`[char]` | string | *Optional.* The character to use. <br>`" "` (space) by default.
+
+<br><br>
+
+<a name="pad_string_left_to_width"></a>
+```lua
+Util.pad_string_left_to_width(str, width, [char]) -> string  
+```
+
+Returns a string with character padding on the  
+left side to match the desired pixel width.  
+Width information is based on the current font.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`str` | string | The string to pad.
+`width` | number | The desired pixel width.
+`[char]` | string | *Optional.* The character to use. <br>`" "` (space) by default.
+
+<br><br>
+
+<a name="pad_string_right_to_width"></a>
+```lua
+Util.pad_string_right_to_width(str, width, [char]) -> string  
+```
+
+Returns a string with character padding on the  
+right side to match the desired pixel width.  
+Width information is based on the current font.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`str` | string | The string to pad.
+`width` | number | The desired pixel width.
 `[char]` | string | *Optional.* The character to use. <br>`" "` (space) by default.
