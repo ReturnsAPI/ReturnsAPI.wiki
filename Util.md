@@ -340,8 +340,8 @@ Both should be *numerically-indexed* tables.
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`dest` | table | The original table to append to.
-`src` | table | The table to append.
+`dest` | table | The original table to insert to.
+`src` | table | The table to insert.
 
 <br><br>
 
