@@ -13,7 +13,7 @@
   * [`ItemLog.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ItemLog#wrap)  
 
 * [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ItemLog#instance-methods)  
-  * [`itemLog:print_properties`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ItemLog#print_properties)  
+  * [`itemLog:print`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ItemLog#print)  
   * [`itemLog:set_group`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ItemLog#set_group)  
 
 <br><br>
@@ -191,9 +191,9 @@ Parameter | Type | Description
 
 ## Instance Methods  
 
-<a name="print_properties"></a>
+<a name="print"></a>
 ```lua
-itemLog:print_properties() -> nil  
+itemLog:print() -> nil  
 ```
 
 Prints the item log's properties.  

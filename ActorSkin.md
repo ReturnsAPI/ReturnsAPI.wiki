@@ -16,7 +16,7 @@ Skin adding should be done through [`survivor:add_skin`](https://github.com/Retu
   * [`ActorSkin.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ActorSkin#wrap)  
 
 * [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ActorSkin#instance-methods)  
-  * [`actorSkin:print_properties`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ActorSkin#print_properties)  
+  * [`actorSkin:print`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ActorSkin#print)  
 
 <br><br>
 
@@ -119,9 +119,9 @@ Parameter | Type | Description
 
 ## Instance Methods  
 
-<a name="print_properties"></a>
+<a name="print"></a>
 ```lua
-actorSkin:print_properties() -> nil  
+actorSkin:print() -> nil  
 ```
 
 Prints the skin's properties.  

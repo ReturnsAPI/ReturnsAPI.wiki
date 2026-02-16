@@ -11,7 +11,7 @@
   * [`Survivor.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor#wrap)  
 
 * [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor#instance-methods)  
-  * [`survivor:print_properties`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor#print_properties)  
+  * [`survivor:print`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor#print)  
   * [`survivor:set_stats_base`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor#set_stats_base)  
   * [`survivor:set_stats_level`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor#set_stats_level)  
   * [`survivor:get_stats_base`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Survivor#get_stats_base)  
@@ -222,9 +222,9 @@ Parameter | Type | Description
 
 ## Instance Methods  
 
-<a name="print_properties"></a>
+<a name="print"></a>
 ```lua
-survivor:print_properties() -> nil  
+survivor:print() -> nil  
 ```
 
 Prints the survivor's properties.  

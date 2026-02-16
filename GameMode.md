@@ -9,7 +9,7 @@
   * [`GameMode.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/GameMode#wrap)  
 
 * [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/GameMode#instance-methods)  
-  * [`gameMode:print_properties`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/GameMode#print_properties)  
+  * [`gameMode:print`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/GameMode#print)  
 
 <br><br>
 
@@ -106,9 +106,9 @@ Parameter | Type | Description
 
 ## Instance Methods  
 
-<a name="print_properties"></a>
+<a name="print"></a>
 ```lua
-gameMode:print_properties() -> nil  
+gameMode:print() -> nil  
 ```
 
 Prints the game mode's properties.  

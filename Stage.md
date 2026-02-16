@@ -13,7 +13,7 @@
   * [`Stage.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Stage#wrap)  
 
 * [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Stage#instance-methods)  
-  * [`stage:print_properties`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Stage#print_properties)  
+  * [`stage:print`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Stage#print)  
   * [`stage:set_tier`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Stage#set_tier)  
   * [`stage:get_tiers`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Stage#get_tiers)  
   * [`stage:get_room`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Stage#get_room)  
@@ -211,9 +211,9 @@ Parameter | Type | Description
 
 ## Instance Methods  
 
-<a name="print_properties"></a>
+<a name="print"></a>
 ```lua
-stage:print_properties() -> nil  
+stage:print() -> nil  
 ```
 
 Prints the item's properties.  

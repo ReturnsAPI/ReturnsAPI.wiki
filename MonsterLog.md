@@ -9,7 +9,7 @@
   * [`MonsterLog.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/MonsterLog#wrap)  
 
 * [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/MonsterLog#instance-methods)  
-  * [`monsterLog:print_properties`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/MonsterLog#print_properties)  
+  * [`monsterLog:print`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/MonsterLog#print)  
 
 <br><br>
 
@@ -134,9 +134,9 @@ Parameter | Type | Description
 
 ## Instance Methods  
 
-<a name="print_properties"></a>
+<a name="print"></a>
 ```lua
-monsterLog:print_properties() -> nil  
+monsterLog:print() -> nil  
 ```
 
 Prints the monster log's properties.  

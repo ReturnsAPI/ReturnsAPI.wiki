@@ -4,12 +4,14 @@
 * [**Properties**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Elite#properties)  
 
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Elite#static-methods)  
+  * [`Elite.new`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Elite#new)  
   * [`Elite.find`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Elite#find)  
   * [`Elite.find_all`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Elite#find_all)  
   * [`Elite.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Elite#wrap)  
 
 * [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Elite#instance-methods)  
-  * [`elite:print_properties`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Elite#print_properties)  
+  * [`elite:print`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Elite#print)  
+  * [`elite:set_palette`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Elite#set_palette)  
 
 <br><br>
 
@@ -50,17 +52,32 @@ Property | Type | Description
 `namespace` | string | The namespace the elite is in.  
 `identifier` | string | The identifier for the elite within the namespace.  
 `token_name` | string |  
-`palette` | |  
+`palette` | sprite |  
 `blend_col` | color |  
-`healthbar_icon` | |  
+`healthbar_icon` | sprite |  
 `effect_display` | EffectDisplay |  
-`on_apply` | number |  
+`on_apply` | number | The ID of the callback that runs when the elite type is applied to an actor. <br>The callback function should have the argument `actor`.  
 
 <br><br>
 
 ---
 
 ## Static Methods  
+
+<a name="new"></a>
+```lua
+Elite.new(identifier) -> Elite  
+```
+
+Creates a new elite type with the given identifier if it does not already exist,  
+or returns the existing one if it does.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`identifier` | string | The identifier for the elite type.
+
+<br><br>
 
 <a name="find"></a>
 ```lua
@@ -114,12 +131,28 @@ Parameter | Type | Description
 
 ## Instance Methods  
 
-<a name="print_properties"></a>
+<a name="print"></a>
 ```lua
-elite:print_properties() -> nil  
+elite:print() -> nil  
 ```
 
 Prints the elite's properties.  
 
 **Parameters**  
 None
+
+<br><br>
+
+<a name="set_palette"></a>
+```lua
+elite:set_palette(palette) -> nil  
+```
+
+Sets the palette sprite of the elite type.  
+  
+This also calls `GM.elite_generate_palettes()`.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`palette` | sprite | The palette sprite to set.

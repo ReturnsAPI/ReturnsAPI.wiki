@@ -9,7 +9,7 @@
   * [`__template.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/__template#wrap)  
 
 * [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/__template#instance-methods)  
-  * [`__template:print_properties`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/__template#print_properties)  
+  * [`__template:print`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/__template#print)  
 
 <br><br>
 
@@ -104,9 +104,9 @@ Parameter | Type | Description
 
 ## Instance Methods  
 
-<a name="print_properties"></a>
+<a name="print"></a>
 ```lua
-__template:print_properties() -> nil  
+__template:print() -> nil  
 ```
 
 Prints the CLASS_LOWER's properties.  

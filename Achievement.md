@@ -12,7 +12,7 @@
   * [`Achievement.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Achievement#wrap)  
 
 * [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Achievement#instance-methods)  
-  * [`achievement:print_properties`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Achievement#print_properties)  
+  * [`achievement:print`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Achievement#print)  
   * [`achievement:set_unlock_artifact`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Achievement#set_unlock_artifact)  
   * [`achievement:set_unlock_equipment`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Achievement#set_unlock_equipment)  
   * [`achievement:set_unlock_item`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Achievement#set_unlock_item)  
@@ -198,9 +198,9 @@ Parameter | Type | Description
 
 ## Instance Methods  
 
-<a name="print_properties"></a>
+<a name="print"></a>
 ```lua
-achievement:print_properties() -> nil  
+achievement:print() -> nil  
 ```
 
 Prints the achievement's properties.  

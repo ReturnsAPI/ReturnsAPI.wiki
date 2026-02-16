@@ -9,7 +9,7 @@
   * [`LootPool.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/LootPool#wrap)  
 
 * [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/LootPool#instance-methods)  
-  * [`lootPool:print_properties`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/LootPool#print_properties)  
+  * [`lootPool:print`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/LootPool#print)  
   * [`lootPool:add_item`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/LootPool#add_item)  
   * [`lootPool:remove_item`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/LootPool#remove_item)  
   * [`lootPool:add_equipment`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/LootPool#add_equipment)  
@@ -141,9 +141,9 @@ Parameter | Type | Description
 
 ## Instance Methods  
 
-<a name="print_properties"></a>
+<a name="print"></a>
 ```lua
-lootPool:print_properties() -> nil  
+lootPool:print() -> nil  
 ```
 
 Prints the loot pool's properties.  

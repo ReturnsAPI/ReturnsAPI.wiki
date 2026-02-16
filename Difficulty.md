@@ -10,7 +10,7 @@
   * [`Difficulty.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Difficulty#wrap)  
 
 * [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Difficulty#instance-methods)  
-  * [`difficulty:print_properties`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Difficulty#print_properties)  
+  * [`difficulty:print`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Difficulty#print)  
   * [`difficulty:is_active`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Difficulty#is_active)  
 
 <br><br>
@@ -141,9 +141,9 @@ Parameter | Type | Description
 
 ## Instance Methods  
 
-<a name="print_properties"></a>
+<a name="print"></a>
 ```lua
-difficulty:print_properties() -> nil  
+difficulty:print() -> nil  
 ```
 
 Prints the difficulty's properties.  

@@ -8,7 +8,7 @@
   * [`ItemTier.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ItemTier#wrap)  
 
 * [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ItemTier#instance-methods)  
-  * [`itemTier:print_properties`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ItemTier#print_properties)  
+  * [`itemTier:print`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ItemTier#print)  
 
 <br><br>
 
@@ -111,9 +111,9 @@ Parameter | Type | Description
 
 ## Instance Methods  
 
-<a name="print_properties"></a>
+<a name="print"></a>
 ```lua
-itemTier:print_properties() -> nil  
+itemTier:print() -> nil  
 ```
 
 Prints the item tier's properties.  

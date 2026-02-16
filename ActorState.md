@@ -12,7 +12,7 @@
   * [`ActorState.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ActorState#wrap)  
 
 * [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ActorState#instance-methods)  
-  * [`actorState:print_properties`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ActorState#print_properties)  
+  * [`actorState:print`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ActorState#print)  
 
 <br><br>
 
@@ -166,9 +166,9 @@ Parameter | Type | Description
 
 ## Instance Methods  
 
-<a name="print_properties"></a>
+<a name="print"></a>
 ```lua
-actorState:print_properties() -> nil  
+actorState:print() -> nil  
 ```
 
 Prints the state's properties.  

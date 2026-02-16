@@ -8,7 +8,7 @@
   * [`Tracer.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Tracer#wrap)  
 
 * [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Tracer#instance-methods)  
-  * [`tracer:print_properties`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Tracer#print_properties)  
+  * [`tracer:print`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Tracer#print)  
   * [`tracer:set_callback`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Tracer#set_callback)  
 
 <br><br>
@@ -129,9 +129,9 @@ Parameter | Type | Description
 
 ## Instance Methods  
 
-<a name="print_properties"></a>
+<a name="print"></a>
 ```lua
-tracer:print_properties() -> nil  
+tracer:print() -> nil  
 ```
 
 Prints the tracer's properties.  

@@ -10,7 +10,7 @@
   * [`Buff.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Buff#wrap)  
 
 * [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Buff#instance-methods)  
-  * [`buff:print_properties`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Buff#print_properties)  
+  * [`buff:print`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Buff#print)  
   * [`buff:get_holding_actors`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Buff#get_holding_actors)  
 
 <br><br>
@@ -149,9 +149,9 @@ Parameter | Type | Description
 
 ## Instance Methods  
 
-<a name="print_properties"></a>
+<a name="print"></a>
 ```lua
-buff:print_properties() -> nil  
+buff:print() -> nil  
 ```
 
 Prints the buff's properties.  

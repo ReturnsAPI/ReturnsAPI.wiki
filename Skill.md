@@ -18,7 +18,7 @@ Not to be confused with [ActorSkill](https://github.com/ReturnsAPI/ReturnsAPI/wi
   * [`Skill.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Skill#wrap)  
 
 * [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Skill#instance-methods)  
-  * [`skill:print_properties`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Skill#print_properties)  
+  * [`skill:print`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Skill#print)  
   * [`skill:get_achievement`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Skill#get_achievement)  
 
 <br><br>
@@ -203,9 +203,9 @@ Parameter | Type | Description
 
 ## Instance Methods  
 
-<a name="print_properties"></a>
+<a name="print"></a>
 ```lua
-skill:print_properties() -> nil  
+skill:print() -> nil  
 ```
 
 Prints the skill's properties.  

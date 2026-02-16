@@ -12,7 +12,7 @@
   * [`Item.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#wrap)  
 
 * [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#instance-methods)  
-  * [`item:print_properties`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#print_properties)  
+  * [`item:print`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#print)  
   * [`item:create`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#create)  
   * [`item:set_sprite`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#set_sprite)  
   * [`item:set_tier`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Item#set_tier)  
@@ -185,9 +185,9 @@ Parameter | Type | Description
 
 ## Instance Methods  
 
-<a name="print_properties"></a>
+<a name="print"></a>
 ```lua
-item:print_properties() -> nil  
+item:print() -> nil  
 ```
 
 Prints the item's properties.  
@@ -223,7 +223,7 @@ Sets the sprite of the item.
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`sprite` | Sprite | The sprite to set.
+`sprite` | sprite | The sprite to set.
 
 <br><br>
 

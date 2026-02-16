@@ -11,7 +11,7 @@
   * [`EnvironmentLog.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/EnvironmentLog#wrap)  
 
 * [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/EnvironmentLog#instance-methods)  
-  * [`environmentLog:print_properties`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/EnvironmentLog#print_properties)  
+  * [`environmentLog:print`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/EnvironmentLog#print)  
   * [`environmentLog:set_initial_camera_position`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/EnvironmentLog#set_initial_camera_position)  
   * [`environmentLog:set_hidden`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/EnvironmentLog#set_hidden)  
 
@@ -165,9 +165,9 @@ Parameter | Type | Description
 
 ## Instance Methods  
 
-<a name="print_properties"></a>
+<a name="print"></a>
 ```lua
-environmentLog:print_properties() -> nil  
+environmentLog:print() -> nil  
 ```
 
 Prints the environment log's properties.  

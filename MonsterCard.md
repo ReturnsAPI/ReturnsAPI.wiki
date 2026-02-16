@@ -10,7 +10,7 @@
   * [`MonsterCard.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/MonsterCard#wrap)  
 
 * [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/MonsterCard#instance-methods)  
-  * [`monsterCard:print_properties`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/MonsterCard#print_properties)  
+  * [`monsterCard:print`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/MonsterCard#print)  
 
 <br><br>
 
@@ -132,9 +132,9 @@ Parameter | Type | Description
 
 ## Instance Methods  
 
-<a name="print_properties"></a>
+<a name="print"></a>
 ```lua
-monsterCard:print_properties() -> nil  
+monsterCard:print() -> nil  
 ```
 
 Prints the monster card's properties.  

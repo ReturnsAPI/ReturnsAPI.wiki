@@ -10,7 +10,7 @@
   * [`Artifact.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Artifact#wrap)  
 
 * [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Artifact#instance-methods)  
-  * [`artifact:print_properties`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Artifact#print_properties)  
+  * [`artifact:print`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Artifact#print)  
   * [`artifact:get_achievement`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Artifact#get_achievement)  
 
 <br><br>
@@ -135,9 +135,9 @@ Parameter | Type | Description
 
 ## Instance Methods  
 
-<a name="print_properties"></a>
+<a name="print"></a>
 ```lua
-artifact:print_properties() -> nil  
+artifact:print() -> nil  
 ```
 
 Prints the artifact's properties.  

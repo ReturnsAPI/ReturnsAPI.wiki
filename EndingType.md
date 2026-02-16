@@ -9,7 +9,7 @@
   * [`EndingType.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/EndingType#wrap)  
 
 * [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/EndingType#instance-methods)  
-  * [`endingType:print_properties`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/EndingType#print_properties)  
+  * [`endingType:print`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/EndingType#print)  
 
 <br><br>
 
@@ -106,9 +106,9 @@ Parameter | Type | Description
 
 ## Instance Methods  
 
-<a name="print_properties"></a>
+<a name="print"></a>
 ```lua
-endingType:print_properties() -> nil  
+endingType:print() -> nil  
 ```
 
 Prints the ending type's properties.  

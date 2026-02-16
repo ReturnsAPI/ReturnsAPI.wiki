@@ -10,7 +10,7 @@
   * [`InteractableCard.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/InteractableCard#wrap)  
 
 * [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/InteractableCard#instance-methods)  
-  * [`interactableCard:print_properties`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/InteractableCard#print_properties)  
+  * [`interactableCard:print`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/InteractableCard#print)  
 
 <br><br>
 
@@ -134,9 +134,9 @@ Parameter | Type | Description
 
 ## Instance Methods  
 
-<a name="print_properties"></a>
+<a name="print"></a>
 ```lua
-interactableCard:print_properties() -> nil  
+interactableCard:print() -> nil  
 ```
 
 Prints the interactable card's properties.  

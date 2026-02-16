@@ -10,7 +10,7 @@
   * [`Equipment.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Equipment#wrap)  
 
 * [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Equipment#instance-methods)  
-  * [`equipment:print_properties`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Equipment#print_properties)  
+  * [`equipment:print`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Equipment#print)  
   * [`equipment:create`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Equipment#create)  
   * [`equipment:set_sprite`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Equipment#set_sprite)  
   * [`equipment:set_tier`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Equipment#set_tier)  
@@ -155,9 +155,9 @@ Parameter | Type | Description
 
 ## Instance Methods  
 
-<a name="print_properties"></a>
+<a name="print"></a>
 ```lua
-equipment:print_properties() -> nil  
+equipment:print() -> nil  
 ```
 
 Prints the equipment's properties.  

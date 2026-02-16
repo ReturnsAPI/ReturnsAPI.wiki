@@ -11,7 +11,7 @@
   * [`SurvivorLog.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/SurvivorLog#wrap)  
 
 * [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/SurvivorLog#instance-methods)  
-  * [`survivorLog:print_properties`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/SurvivorLog#print_properties)  
+  * [`survivorLog:print`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/SurvivorLog#print)  
 
 <br><br>
 
@@ -173,9 +173,9 @@ Parameter | Type | Description
 
 ## Instance Methods  
 
-<a name="print_properties"></a>
+<a name="print"></a>
 ```lua
-survivorLog:print_properties() -> nil  
+survivorLog:print() -> nil  
 ```
 
 Prints the survivor log's properties.  
