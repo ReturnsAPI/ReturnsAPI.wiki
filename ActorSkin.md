@@ -73,7 +73,9 @@ ActorSkin.find(identifier, [namespace]) -> ActorSkin or nil
 ```
 
 Searches for the specified skin and returns it.  
-If no namespace is provided, searches in your mod's namespace first, and "ror" second.  
+  
+If no namespace is provided, searches globally in a non-deterministic* order.  
+\* Guaranteed to check in your mod's namespace first.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -89,6 +91,10 @@ ActorSkin.find_all(filter, [property]) -> table
 ```
 
 Returns a table of skins matching the specified filter and property.  
+  
+**Note on namespace filter:**  
+If no namespace is provided, searches globally in a non-deterministic* order.  
+\* Guaranteed to check in your mod's namespace first.  
   
 **NOTE:** Filtering by a non-namespace property is *very slow*!  
 Try not to do that too much.  

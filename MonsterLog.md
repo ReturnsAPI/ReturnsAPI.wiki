@@ -88,7 +88,9 @@ MonsterLog.find(identifier, [namespace]) -> MonsterLog or nil
 ```
 
 Searches for the specified monster log and returns it.  
-If no namespace is provided, searches in your mod's namespace first, and "ror" second.  
+  
+If no namespace is provided, searches globally in a non-deterministic* order.  
+\* Guaranteed to check in your mod's namespace first.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -104,6 +106,10 @@ MonsterLog.find_all(filter, [property]) -> table
 ```
 
 Returns a table of monster logs matching the specified filter and property.  
+  
+**Note on namespace filter:**  
+If no namespace is provided, searches globally in a non-deterministic* order.  
+\* Guaranteed to check in your mod's namespace first.  
   
 **NOTE:** Filtering by a non-namespace property is *very slow*!  
 Try not to do that too much.  

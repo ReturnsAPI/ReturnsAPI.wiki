@@ -3,19 +3,23 @@
 * [**Enums**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#enums)  
   * [`Callback.Priority`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#Priority)  
 
+* [**Properties**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#properties)  
+
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#static-methods)  
   * [`Callback.add`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#add)  
   * [`Callback.add_SO`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#add_SO)  
   * [`Callback.remove_all`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#remove_all)  
   * [`Callback.find`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#find)  
   * [`Callback.find_all`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#find_all)  
-  * [`Callback.get_identifier`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#get_identifier)  
-  * [`Callback.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#wrap)  
+  * [`Callback.wrap_type`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#wrap_type)  
+  * [`Callback.wrap_function`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#wrap_function)  
   * [`Callback.new`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#new)  
-  * [`Callback.call`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#call)  
+
+* [**Instance Methods (CallbackType)**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#instance-methods-callbacktype)  
+  * [`callback:call`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#call)  
   * [`Callback.has_any`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#has_any)  
 
-* [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#instance-methods)  
+* [**Instance Methods (CallbackFunction)**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#instance-methods-callbackfunction)  
   * [`callback:remove`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#remove)  
   * [`callback:is_enabled`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#is_enabled)  
   * [`callback:toggle`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#toggle)  
@@ -107,16 +111,38 @@ Callback.Priority = {
 
 ---
 
+## Properties  
+
+**Wrapper (CallbackType)**  
+Property | Type | Description  
+| - | - | -  
+`value` | number | *Read-only.* The ID of the callback type.  
+`RAPI` | string | *Read-only.* The wrapper name.  
+`namespace` | string | *Read-only.* The namespace the callback type is in.  
+`identifier` | string | *Read-only.* The identifier for the callback type within the namespace.  
+  
+<br>  
+  
+**Wrapper (CallbackFunction)**  
+Property | Type | Description  
+| - | - | -  
+`value` | number | *Read-only.* The ID of the callback function.  
+`RAPI` | string | *Read-only.* The wrapper name.  
+
+<br><br>
+
+---
+
 ## Static Methods  
 
 <a name="add"></a>
 ```lua
-Callback.add(callback, fn) -> Callback  
-Callback.add(callback, priority, fn) -> Callback  
+Callback.add(callback, fn) -> CallbackFunction  
+Callback.add(callback, priority, fn) -> CallbackFunction  
 ```
 
 Registers a function under a callback type.  
-Returns a Callback wrapper of the unique ID of the registered function.  
+Returns a CallbackFunction wrapper containing a unique ID for the registered function.  
   
 **Priority Convention**  
 To allow for a decent amount of space between priorities,  
@@ -126,12 +152,12 @@ If you need to be more specific than that, try to keep a distance of at least `1
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`callback` | number | The [callback type](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#constants) to register under.
+`callback` | CallbackType | The [callback type](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#constants) to register under.
 `fn` | function | The function to register. <br>The parameters for it depend on the callback type (see below).
 
 Parameter | Type | Description
 | - | - | -
-`callback` | number | The [callback type](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#constants) to register under.
+`callback` | CallbackType | The [callback type](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#constants) to register under.
 `priority` | number | The priority of the function. <br>Higher values run before lower ones; can be negative. <br>`Callback.Priority.NORMAL` (`0`) by default.
 `fn` | function | The function to register. <br>The parameters for it depend on the callback type (see below).  
   
@@ -197,8 +223,8 @@ Callback | Parameters
 
 <a name="add_SO"></a>
 ```lua
-Callback.add_SO(callback, fn) -> Callback  
-Callback.add_SO(callback, priority, fn) -> Callback  
+Callback.add_SO(callback, fn) -> CallbackFunction  
+Callback.add_SO(callback, priority, fn) -> CallbackFunction  
 ```
 
 Variant of [`Callback.add`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#add) that passes `self, other`  
@@ -208,12 +234,12 @@ which may have useful context for some callback types.
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`callback` | number | The [callback type](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#constants) to register under.
+`callback` | CallbackType | The [callback type](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#constants) to register under.
 `fn` | function | The function to register. <br>The parameters for it are `self, other`, followed <br>by parameters of the callback type (see above).
 
 Parameter | Type | Description
 | - | - | -
-`callback` | number | The [callback type](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#constants) to register under.
+`callback` | CallbackType | The [callback type](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#constants) to register under.
 `priority` | number | The priority of the function. <br>Higher values run before lower ones; can be negative. <br>`Callback.Priority.NORMAL` (`0`) by default.
 `fn` | function | The function to register. <br>The parameters for it are `self, other`, followed <br>by parameters of the callback type (see above).
 
@@ -235,13 +261,13 @@ None
 
 <a name="find"></a>
 ```lua
-Callback.find(identifier, [namespace]) -> number or nil  
+Callback.find(identifier, [namespace]) -> CallbackType or nil  
 ```
 
 Searches for the specified callback type and returns it.  
   
 If no namespace is provided, searches globally in a non-deterministic* order.  
-* Guaranteed to check in your mod's namespace first.  
+\* Guaranteed to check in your mod's namespace first.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -259,7 +285,7 @@ Callback.find_all([namespace]) -> table
 Returns a table of all callback types in the specified namespace.  
   
 If no namespace is provided, searches globally in a non-deterministic* order.  
-* Guaranteed to check in your mod's namespace first.  
+\* Guaranteed to check in your mod's namespace first.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -268,27 +294,26 @@ Parameter | Type | Description
 
 <br><br>
 
-<a name="get_identifier"></a>
+<a name="wrap_type"></a>
 ```lua
-Callback.get_identifier(num_id) -> string, string (or nil, nil)  
+Callback.wrap_type(id) -> CallbackType  
 ```
 
-Returns the identifier and namespace of the callback type with the given ID.  
-(E.g., `14` -> `onStageStart`, `ror`)  
+Returns a CallbackType wrapper containing the provided callback type.  
 
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`num_id` | number | The numerical ID of the callback type.
+`id` | number | The callback type to wrap.
 
 <br><br>
 
-<a name="wrap"></a>
+<a name="wrap_function"></a>
 ```lua
-Callback.wrap(id) -> Callback  
+Callback.wrap_function(id) -> CallbackFunction  
 ```
 
-Returns a Callback wrapper containing the provided callback function ID.  
+Returns a CallbackFunction wrapper containing the provided callback function ID.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -305,7 +330,7 @@ Parameter | Type | Description
 
 <a name="new"></a>
 ```lua
-Callback.new(identifier) -> number  
+Callback.new(identifier) -> CallbackType  
 ```
 
 Creates a new custom callback with the given identifier if it does not already exist,  
@@ -318,40 +343,41 @@ Parameter | Type | Description
 
 <br><br>
 
+---
+
+## Instance Methods (CallbackType)  
+
 <a name="call"></a>
 ```lua
-Callback.call(callback, [...]) -> Any or nil  
+callback:call([...]) -> Any or nil  
 ```
 
-Call a custom callback; this should generally only be done by the custom callback creator.  
+Call this custom callback; this should generally only be done by the custom callback creator.  
 The return value is whatever the most recent return value of a callback function was.  
 
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`callback` | number | The custom callback to call.
 `[...]` |  | *Optional.* Optional values to pass to callback functions. <br>No wrapping/unwrapping is done on these <br>since this system is entirely Lua-sided.
 
 <br><br>
 
 <a name="has_any"></a>
 ```lua
-Callback.has_any(callback) -> bool  
+Callback.has_any() -> bool  
 ```
 
-Returns `true` if there are any callback functions present for the specified type.  
-You can use this as a check before running any logic for `Callback.call`.  
+Returns `true` if there are any callback functions present for this callback type.  
+You can use this as a check before running any logic for {`call` | Callback#call}.  
 
 **Parameters**  
-Parameter | Type | Description
-| - | - | -
-`callback` | number | The callback to check.
+None
 
 <br><br>
 
 ---
 
-## Instance Methods  
+## Instance Methods (CallbackFunction)  
 
 <a name="remove"></a>
 ```lua

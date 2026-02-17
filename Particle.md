@@ -98,7 +98,7 @@ Particle.find(identifier, [namespace]) -> Particle or nil
 Searches for the specified particle and returns it.  
   
 If no namespace is provided, searches globally in a non-deterministic* order.  
-* Guaranteed to check in your mod's namespace first.  
+\* Guaranteed to check in your mod's namespace first.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -116,7 +116,7 @@ Particle.find_all([namespace]) -> table
 Returns a table of all particles in the specified namespace.  
   
 If no namespace is provided, searches globally in a non-deterministic* order.  
-* Guaranteed to check in your mod's namespace first.  
+\* Guaranteed to check in your mod's namespace first.  
 
 **Parameters**  
 Parameter | Type | Description

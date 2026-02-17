@@ -1,10 +1,12 @@
 * [**Constants**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/AttackFlag#constants)  
 
+* [**Properties**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/AttackFlag#properties)  
+
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/AttackFlag#static-methods)  
   * [`AttackFlag.new`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/AttackFlag#new)  
   * [`AttackFlag.find`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/AttackFlag#find)  
   * [`AttackFlag.find_all`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/AttackFlag#find_all)  
-  * [`AttackFlag.get_identifier`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/AttackFlag#get_identifier)  
+  * [`AttackFlag.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/AttackFlag#wrap)  
 
 <br><br>
 
@@ -55,11 +57,25 @@ AttackFlag.CUSTOM_START    = 32
 
 ---
 
+## Properties  
+
+**Wrapper**  
+Property | Type | Description  
+| - | - | -  
+`value` | number | *Read-only.* The ID of the attack flag.  
+`RAPI` | string | *Read-only.* The wrapper name.  
+`namespace` | string | *Read-only.* The namespace the attack flag is in.  
+`identifier` | string | *Read-only.* The identifier for the attack flag within the namespace.  
+
+<br><br>
+
+---
+
 ## Static Methods  
 
 <a name="new"></a>
 ```lua
-AttackFlag.new(identifier) -> number  
+AttackFlag.new(identifier) -> AttackFlag  
 ```
 
 Allocates a new attack flag value for the given identifier if it does not already exist,  
@@ -74,13 +90,13 @@ Parameter | Type | Description
 
 <a name="find"></a>
 ```lua
-AttackFlag.find(identifier, [namespace]) -> number  
+AttackFlag.find(identifier, [namespace]) -> AttackFlag  
 ```
 
 Searches for the specified attack flag value and returns it.  
   
 If no namespace is provided, searches globally in a non-deterministic* order.  
-* Guaranteed to check in your mod's namespace first.  
+\* Guaranteed to check in your mod's namespace first.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -98,24 +114,23 @@ AttackFlag.find_all([namespace]) -> table
 Returns a table of all attack flags in the specified namespace.  
   
 If no namespace is provided, searches globally in a non-deterministic* order.  
-* Guaranteed to check in your mod's namespace first.  
+\* Guaranteed to check in your mod's namespace first.  
 
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`[namespace]` | string | *Optional.* The namespace to check.
+`[namespace]` | string | *Optional.* The namespace to search in.
 
 <br><br>
 
-<a name="get_identifier"></a>
+<a name="wrap"></a>
 ```lua
-AttackFlag.get_identifier(num_id) -> string, string (or nil, nil)  
+AttackFlag.wrap(id) -> AttackFlag  
 ```
 
-Returns the identifier and namespace of the attack flag with the given ID.  
-(E.g., `2` -> `chefIgnite`, `ror`)  
+Returns an AttackFlag wrapper containing the provided attack flag ID.  
 
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`num_id` | number | The numerical ID of the attack flag.
+`id` | number | The attack flag ID to wrap.

@@ -60,7 +60,9 @@ GameMode.find(identifier, [namespace]) -> GameMode or nil
 ```
 
 Searches for the specified game mode and returns it.  
-If no namespace is provided, searches in your mod's namespace first, and "ror" second.  
+  
+If no namespace is provided, searches globally in a non-deterministic* order.  
+\* Guaranteed to check in your mod's namespace first.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -76,6 +78,10 @@ GameMode.find_all(filter, [property]) -> table
 ```
 
 Returns a table of game modes matching the specified filter and property.  
+  
+**Note on namespace filter:**  
+If no namespace is provided, searches globally in a non-deterministic* order.  
+\* Guaranteed to check in your mod's namespace first.  
   
 **NOTE:** Filtering by a non-namespace property is *very slow*!  
 Try not to do that too much.  

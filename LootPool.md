@@ -116,7 +116,7 @@ LootPool.find(identifier, [namespace]) -> LootPool or nil
 Searches for the specified loot pool and returns it.  
   
 If no namespace is provided, searches globally in a non-deterministic* order.  
-* Guaranteed to check in your mod's namespace first.  
+\* Guaranteed to check in your mod's namespace first.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -134,7 +134,7 @@ LootPool.find_all([namespace]) -> table
 Returns a table of all loot pools in the specified namespace.  
   
 If no namespace is provided, searches globally in a non-deterministic* order.  
-* Guaranteed to check in your mod's namespace first.  
+\* Guaranteed to check in your mod's namespace first.  
 
 **Parameters**  
 Parameter | Type | Description

@@ -104,7 +104,7 @@ Tracer.find(identifier, [namespace]) -> Tracer or nil
 Searches for the specified tracer and returns it.  
   
 If no namespace is provided, searches globally in a non-deterministic* order.  
-* Guaranteed to check in your mod's namespace first.  
+\* Guaranteed to check in your mod's namespace first.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -122,7 +122,7 @@ Tracer.find_all([namespace]) -> table
 Returns a table of all tracers in the specified namespace.  
   
 If no namespace is provided, searches globally in a non-deterministic* order.  
-* Guaranteed to check in your mod's namespace first.  
+\* Guaranteed to check in your mod's namespace first.  
 
 **Parameters**  
 Parameter | Type | Description
