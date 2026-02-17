@@ -5,6 +5,7 @@
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Tracer#static-methods)  
   * [`Tracer.new`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Tracer#new)  
   * [`Tracer.find`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Tracer#find)  
+  * [`Tracer.find_all`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Tracer#find_all)  
   * [`Tracer.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Tracer#wrap)  
 
 * [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Tracer#instance-methods)  
@@ -101,13 +102,32 @@ Tracer.find(identifier, [namespace]) -> Tracer or nil
 ```
 
 Searches for the specified tracer and returns it.  
-If no namespace is provided, searches in your mod's namespace first, and vanilla tracers second.  
+  
+If no namespace is provided, searches globally in a non-deterministic* order.  
+* Guaranteed to check in your mod's namespace first.  
 
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
 `identifier` | string | The identifier to search for.
 `[namespace]` | string | *Optional.* The namespace to search in.
+
+<br><br>
+
+<a name="find_all"></a>
+```lua
+Tracer.find_all([namespace]) -> table  
+```
+
+Returns a table of all tracers in the specified namespace.  
+  
+If no namespace is provided, searches globally in a non-deterministic* order.  
+* Guaranteed to check in your mod's namespace first.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`[namespace]` | string | *Optional.* The namespace to check.
 
 <br><br>
 

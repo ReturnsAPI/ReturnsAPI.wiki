@@ -3,6 +3,7 @@
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Packet#static-methods)  
   * [`Packet.new`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Packet#new)  
   * [`Packet.find`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Packet#find)  
+  * [`Packet.find_all`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Packet#find_all)  
   * [`Packet.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Packet#wrap)  
 
 * [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Packet#instance-methods)  
@@ -53,13 +54,32 @@ Packet.find(identifier, [namespace]) -> Packet or nil
 ```
 
 Searches for the specified packet and returns it.  
-If no namespace is provided, searches in your mod's namespace first, and vanilla tiers second.  
+  
+If no namespace is provided, searches globally in a non-deterministic* order.  
+* Guaranteed to check in your mod's namespace first.  
 
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
 `identifier` | string | The identifier to search for.
 `[namespace]` | string | *Optional.* The namespace to search in.
+
+<br><br>
+
+<a name="find_all"></a>
+```lua
+Packet.find_all([namespace]) -> table  
+```
+
+Returns a table of all packets in the specified namespace.  
+  
+If no namespace is provided, searches globally in a non-deterministic* order.  
+* Guaranteed to check in your mod's namespace first.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`[namespace]` | string | *Optional.* The namespace to check.
 
 <br><br>
 

@@ -13,6 +13,7 @@ This class provides some functionality for manipulating GameMaker objects.
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Object#static-methods)  
   * [`Object.new`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Object#new)  
   * [`Object.find`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Object#find)  
+  * [`Object.find_all`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Object#find_all)  
   * [`Object.find_all_by_tag`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Object#find_all_by_tag)  
   * [`Object.add_serializers`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Object#add_serializers)  
   * [`Object.remove_all_serializers`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Object#remove_all_serializers)  
@@ -125,7 +126,9 @@ Object.find(identifier, [namespace]) -> Object or nil
 ```
 
 Searches for the specified object and returns it.  
-If no namespace is provided, searches in your mod's namespace first, and "ror" second.  
+  
+If no namespace is provided, searches globally in a non-deterministic* order.  
+* Guaranteed to check in your mod's namespace first.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -135,15 +138,32 @@ Parameter | Type | Description
 
 <br><br>
 
+<a name="find_all"></a>
+```lua
+Object.find_all([namespace]) -> table  
+```
+
+Returns a table of all objects in the specified namespace.  
+  
+If no namespace is provided, searches globally in a non-deterministic* order.  
+* Guaranteed to check in your mod's namespace first.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`[namespace]` | string | *Optional.* The namespace to search in.
+
+<br><br>
+
 <a name="find_all_by_tag"></a>
 ```lua
 Object.find_all_by_tag(tag) -> table, number  
 ```
 
-Returns a key-value pair table of all objects with the specified tag,  
+Returns a *key-value pair* table of all objects with the specified tag,  
 and the number of objects in the table.  
   
-Each key-value pair is `object_index, Object wrapper`.  
+Each key-value pair is `<object_index> = <Object wrapper>`.  
   
 ReturnsAPI-added tags:  
 - `"enemy_projectile"`  

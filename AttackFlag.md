@@ -3,6 +3,8 @@
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/AttackFlag#static-methods)  
   * [`AttackFlag.new`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/AttackFlag#new)  
   * [`AttackFlag.find`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/AttackFlag#find)  
+  * [`AttackFlag.find_all`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/AttackFlag#find_all)  
+  * [`AttackFlag.get_identifier`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/AttackFlag#get_identifier)  
 
 <br><br>
 
@@ -76,10 +78,44 @@ AttackFlag.find(identifier, [namespace]) -> number
 ```
 
 Searches for the specified attack flag value and returns it.  
-If no namespace is provided, searches in your mod's namespace.  
+  
+If no namespace is provided, searches globally in a non-deterministic* order.  
+* Guaranteed to check in your mod's namespace first.  
 
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
 `identifier` | string | The identifier to search for.
 `[namespace]` | string | *Optional.* The namespace to search in.
+
+<br><br>
+
+<a name="find_all"></a>
+```lua
+AttackFlag.find_all([namespace]) -> table  
+```
+
+Returns a table of all attack flags in the specified namespace.  
+  
+If no namespace is provided, searches globally in a non-deterministic* order.  
+* Guaranteed to check in your mod's namespace first.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`[namespace]` | string | *Optional.* The namespace to check.
+
+<br><br>
+
+<a name="get_identifier"></a>
+```lua
+AttackFlag.get_identifier(num_id) -> string, string (or nil, nil)  
+```
+
+Returns the identifier and namespace of the attack flag with the given ID.  
+(E.g., `2` -> `chefIgnite`, `ror`)  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`num_id` | number | The numerical ID of the attack flag.

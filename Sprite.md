@@ -59,7 +59,9 @@ Sprite.find(identifier, [namespace]) -> Sprite or nil
 ```
 
 Searches for the specified sprite and returns it.  
-If no namespace is provided, searches in your mod's namespace first, and "ror" second.  
+  
+If no namespace is provided, searches globally in a non-deterministic* order.  
+* Guaranteed to check in your mod's namespace first.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -75,12 +77,14 @@ Sprite.find_all([namespace]) -> table
 ```
 
 Returns a table of all sprites in the specified namespace.  
-If no namespace is provided, retrieves from both your mod's namespace and "ror".  
+  
+If no namespace is provided, searches globally in a non-deterministic* order.  
+* Guaranteed to check in your mod's namespace first.  
 
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`[namespace]` | string | *Optional.* The namespace to check.
+`[namespace]` | string | *Optional.* The namespace to search in.
 
 <br><br>
 

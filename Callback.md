@@ -4,13 +4,14 @@
   * [`Callback.Priority`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#Priority)  
 
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#static-methods)  
-  * [`Callback.get_type_name`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#get_type_name)  
   * [`Callback.add`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#add)  
   * [`Callback.add_SO`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#add_SO)  
   * [`Callback.remove_all`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#remove_all)  
+  * [`Callback.find`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#find)  
+  * [`Callback.find_all`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#find_all)  
+  * [`Callback.get_identifier`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#get_identifier)  
   * [`Callback.wrap`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#wrap)  
   * [`Callback.new`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#new)  
-  * [`Callback.find`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#find)  
   * [`Callback.call`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#call)  
   * [`Callback.has_any`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Callback#has_any)  
 
@@ -108,20 +109,6 @@ Callback.Priority = {
 
 ## Static Methods  
 
-<a name="get_type_name"></a>
-```lua
-Callback.get_type_name(num_id) -> string  
-```
-
-Returns the string name of the callback type with the given ID.  
-
-**Parameters**  
-Parameter | Type | Description
-| - | - | -
-`num_id` | number | The numerical ID of the callback type (`0` to `42`).
-
-<br><br>
-
 <a name="add"></a>
 ```lua
 Callback.add(callback, fn) -> Callback  
@@ -152,8 +139,8 @@ Parameter | Type | Description
 Parameters are listed in order for each callback.  
 Callback | Parameters  
 | --------------------------------- | ----------  
-`ON_LOAD` | None  
-`POST_LOAD` | None  
+`ON_LOAD` | None <br><br>This is never called.  
+`POST_LOAD` | None <br><br>This is never called.  
 `ON_STEP` | None  
 `PRE_STEP` | None  
 `POST_STEP` | None  
@@ -246,6 +233,56 @@ None
 
 <br><br>
 
+<a name="find"></a>
+```lua
+Callback.find(identifier, [namespace]) -> number or nil  
+```
+
+Searches for the specified callback type and returns it.  
+  
+If no namespace is provided, searches globally in a non-deterministic* order.  
+* Guaranteed to check in your mod's namespace first.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`identifier` | string | The identifier to search for.
+`[namespace]` | string | *Optional.* The namespace to search in.
+
+<br><br>
+
+<a name="find_all"></a>
+```lua
+Callback.find_all([namespace]) -> table  
+```
+
+Returns a table of all callback types in the specified namespace.  
+  
+If no namespace is provided, searches globally in a non-deterministic* order.  
+* Guaranteed to check in your mod's namespace first.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`[namespace]` | string | *Optional.* The namespace to search in.
+
+<br><br>
+
+<a name="get_identifier"></a>
+```lua
+Callback.get_identifier(num_id) -> string, string (or nil, nil)  
+```
+
+Returns the identifier and namespace of the callback type with the given ID.  
+(E.g., `14` -> `onStageStart`, `ror`)  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`num_id` | number | The numerical ID of the callback type.
+
+<br><br>
+
 <a name="wrap"></a>
 ```lua
 Callback.wrap(id) -> Callback  
@@ -278,22 +315,6 @@ or returns the existing one if it does.
 Parameter | Type | Description
 | - | - | -
 `identifier` | string | The identifier for the custom callback.
-
-<br><br>
-
-<a name="find"></a>
-```lua
-Callback.find(identifier, [namespace]) -> number or nil  
-```
-
-Searches for the specified custom callback and returns it.  
-If no namespace is provided, searches in your mod's namespace.  
-
-**Parameters**  
-Parameter | Type | Description
-| - | - | -
-`identifier` | string | The identifier to search for.
-`[namespace]` | string | *Optional.* The namespace to search in.
 
 <br><br>
 
