@@ -112,7 +112,7 @@ Parameter | Type | Description
 Difficulty.find_all(filter, [property]) -> table  
 ```
 
-Returns a table of difficultys matching the specified filter and property.  
+Returns a table of difficulties matching the specified filter and property.  
   
 **Note on namespace filter:**  
 If no namespace is provided, searches globally in a non-deterministic* order.  
