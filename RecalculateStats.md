@@ -20,7 +20,7 @@ RecalculateStats.add(priority, fn) -> number
 Registers a function for stat recalculation.  
 Returns the unique ID of the registered function.  
   
-*Technical:* This function will run in `recalculate_stats` post-hook.  
+*Technical:* This function will run in `recalculate_stats` pre-hook.  
   
 **Priority Convention**  
 To allow for a decent amount of space between priorities,  
