@@ -37,7 +37,9 @@ Actor wrappers are "children" of [`Instance`](https://github.com/ReturnsAPI/Retu
   * [`actor:buff_remove`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#buff_remove)  
   * [`actor:buff_remove_local`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#buff_remove_local)  
   * [`actor:buff_count`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#buff_count)  
-  * [`actor:buff_time`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#buff_time)  
+  * [`actor:buff_get_time`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#buff_get_time)  
+  * [`actor:buff_set_time`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#buff_set_time)  
+  * [`actor:buff_set_time_local`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#buff_set_time_local)  
   * [`actor:equipment_get`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#equipment_get)  
   * [`actor:equipment_set`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#equipment_set)  
 
@@ -558,9 +560,9 @@ Parameter | Type | Description
 
 <br><br>
 
-<a name="buff_time"></a>
+<a name="buff_get_time"></a>
 ```lua
-actor:buff_time(buff) -> number  
+actor:buff_get_time(buff) -> number  
 ```
 
 Returns the remaining duration (in frames) of the specified buff the actor has.  
@@ -569,6 +571,43 @@ Returns the remaining duration (in frames) of the specified buff the actor has.
 Parameter | Type | Description
 | - | - | -
 `buff` | Buff | The buff to check.
+
+<br><br>
+
+<a name="buff_set_time"></a>
+```lua
+actor:buff_set_time(buff, duration) -> number  
+```
+
+Sets the remaining duration (in frames) for a specified buff that the actor has.  
+Does nothing if the actor does not have the buff.  
+  
+**Must be called offline or as host.**  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`buff` | Buff | The buff to set.
+`duration` | number | The duration of the buff (in frames).
+
+<br><br>
+
+<a name="buff_set_time_local"></a>
+```lua
+actor:buff_set_time_local(buff, duration) -> number  
+```
+
+Sets the remaining duration (in frames) for a specified buff that the actor has.  
+Does nothing if the actor does not have the buff.  
+  
+This is not synced, and should be used for  
+buffs that have `client_handles_removal` as `true`.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`buff` | Buff | The buff to set.
+`duration` | number | The duration of the buff (in frames).
 
 <br><br>
 
