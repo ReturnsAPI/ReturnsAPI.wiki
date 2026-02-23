@@ -33,7 +33,9 @@ Actor wrappers are "children" of [`Instance`](https://github.com/ReturnsAPI/Retu
   * [`actor:item_take`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#item_take)  
   * [`actor:item_count`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#item_count)  
   * [`actor:buff_apply`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#buff_apply)  
+  * [`actor:buff_apply_local`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#buff_apply_local)  
   * [`actor:buff_remove`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#buff_remove)  
+  * [`actor:buff_remove_local`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#buff_remove_local)  
   * [`actor:buff_count`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#buff_count)  
   * [`actor:buff_time`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#buff_time)  
   * [`actor:equipment_get`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#equipment_get)  
@@ -423,6 +425,8 @@ actor:item_give(item, [count], [kind]) -> nil
 ```
 
 Gives stacks of the specified item to the actor.  
+  
+**Must be called offline or as host.**  
 
 **Parameters**  
 Parameter | Type | Description
@@ -439,6 +443,8 @@ actor:item_take(item, [count], [kind]) -> nil
 ```
 
 Takes (removes) stacks of the specified item from the actor.  
+  
+**Must be called offline or as host.**  
 
 **Parameters**  
 Parameter | Type | Description
@@ -470,6 +476,27 @@ actor:buff_apply(buff, duration, [count]) -> nil
 ```
 
 Applies stacks of the specified buff to the actor.  
+  
+**Must be called offline or as host.**  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`buff` | Buff | The buff to apply.
+`duration` | number | The duration of the buff (in frames).
+`[count]` | number | *Optional.* The amount of stacks to apply. <br>`1` by default.
+
+<br><br>
+
+<a name="buff_apply_local"></a>
+```lua
+actor:buff_apply_local(buff, duration, [count]) -> nil  
+```
+
+Applies stacks of the specified buff to the actor.  
+  
+Application is not synced, and should be used for  
+buffs that have `client_handles_removal` as `true`.  
 
 **Parameters**  
 Parameter | Type | Description
@@ -486,6 +513,28 @@ actor:buff_remove(buff, [count]) -> nil
 ```
 
 Removes stacks of the specified buff from the actor.  
+  
+Removal is *not* synced if the buff's `client_handles_removal` is `true`.  
+  
+**Must be called offline or as host.**  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`buff` | Buff | The buff to remove.
+`[count]` | number | *Optional.* The amount of stacks to remove. <br>`1` by default.
+
+<br><br>
+
+<a name="buff_remove_local"></a>
+```lua
+actor:buff_remove_local(buff, [count]) -> nil  
+```
+
+Removes stacks of the specified buff from the actor.  
+  
+Removal is not synced, and should be used for  
+buffs that have `client_handles_removal` as `true`.  
 
 **Parameters**  
 Parameter | Type | Description
