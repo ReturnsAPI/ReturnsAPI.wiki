@@ -24,6 +24,7 @@ Changelog can be found [here](https://github.com/ReturnsAPI/ReturnsAPI/blob/main
 - You can also view the source for the game itself via [UndertaleModTool](https://github.com/UnderminersTeam/UndertaleModTool)
   - The VM build needed for this can be accessed on its branch on Steam with the code `wvc3298vnv23871`
     - Note that the modloader itself will not work with this build; you should copy the `data.win` from the branch and then switch back
+- Feel free to inspect the source for existing mods to see how they do things
 
 ---
 
