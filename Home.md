@@ -20,7 +20,10 @@ Changelog can be found [here](https://github.com/ReturnsAPI/ReturnsAPI/blob/main
 <br>
 
 **For new modders:**  
-Download and import both [GlobalExtensions and ObjectBrowser](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/tree/main/_ObjectBrowser) (by [AndreLouisIssa](https://github.com/AndreLouisIssa)) if you want to see variables, vanilla functions, etc.  
+- Download and import both [GlobalExtensions and ObjectBrowser](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/tree/main/_ObjectBrowser) (by [AndreLouisIssa](https://github.com/AndreLouisIssa)) if you want to see variables, vanilla functions, etc.  
+- You can also view the source for the game itself via [UndertaleModTool](https://github.com/UnderminersTeam/UndertaleModTool)
+  - The VM build needed for this can be accessed on its branch on Steam with the code `wvc3298vnv23871`
+    - Note that the mod loader itself will not work with this build; you should copy the `data.win` from the branch and then switch back
 
 ---
 
