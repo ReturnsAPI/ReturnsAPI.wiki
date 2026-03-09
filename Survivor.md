@@ -378,7 +378,7 @@ Parameter | Type | Description
 
 <a name="add_skin"></a>
 ```lua
-survivor:add_skin(identifiers, palette, palette_portrait, palette_loadout) -> nil  
+survivor:add_skin(identifiers, palette, palette_portrait, palette_loadout, [paint_color]) -> nil  
 ```
 
 Adds a skin(s).  
@@ -393,6 +393,7 @@ Parameter | Type | Description
 `palette` | sprite | The palette sprite used in-run.
 `palette_portrait` | sprite | The palette sprite used in the character portrait. <br>Skin count (width) should be equal to `palette`.
 `palette_loadout` | sprite | The palette sprite used in the character select animation. <br>Skin count (width) should be equal to `palette`.
+`[paint_color]` | color or table | *Optional.* The color of the paint in the achievement popup's paint bucket. <br>If multiple skins are in the given sprites, pass a table of colors (one for each). <br>If not provided, the paint bucket icon will not appear.
 
 <br><br>
 

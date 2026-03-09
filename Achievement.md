@@ -277,20 +277,18 @@ Parameter | Type | Description
 
 <a name="set_unlock_skin"></a>
 ```lua
-achievement:set_unlock_skin(skin) -> nil  
+achievement:set_unlock_skin(survivor, identifier) -> nil  
 ```
 
-(TODO)  
-  
 Associates the achievement with a skin.  
   
-More specifically, it associates with all `SurvivorSkinLoadoutUnlockable`s  
-that are of the skin, so the **skin must be added to the survivor first**.  
+**The skin must be added to the survivor first.**  
 
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`skin` | ActorSkin | The skin to associate with.
+`survivor` | Survivor | The survivor the skin belongs to.
+`identifier` | string | The identifier of the skin.
 
 <br><br>
 
