@@ -385,6 +385,9 @@ Adds a skin(s).
 Existing identifiers will be overwritten with the new palette.  
   
 For modded survivors, the **first skin added should be the default palette**.  
+  
+**Vanilla skins**  
+The modified vanilla palettes that ReturnsAPI uses can be found in `ReturnsAPI-ReturnsAPI/core/sprites`.  
 
 **Parameters**  
 Parameter | Type | Description
