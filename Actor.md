@@ -32,6 +32,8 @@ Actor wrappers are "children" of [`Instance`](https://github.com/ReturnsAPI/Retu
   * [`actor:item_give`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#item_give)  
   * [`actor:item_take`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#item_take)  
   * [`actor:item_count`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#item_count)  
+  * [`actor:equipment_get`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#equipment_get)  
+  * [`actor:equipment_set`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#equipment_set)  
   * [`actor:buff_apply`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#buff_apply)  
   * [`actor:buff_apply_local`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#buff_apply_local)  
   * [`actor:buff_remove`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#buff_remove)  
@@ -40,8 +42,6 @@ Actor wrappers are "children" of [`Instance`](https://github.com/ReturnsAPI/Retu
   * [`actor:buff_get_time`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#buff_get_time)  
   * [`actor:buff_set_time`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#buff_set_time)  
   * [`actor:buff_set_time_local`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#buff_set_time_local)  
-  * [`actor:equipment_get`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#equipment_get)  
-  * [`actor:equipment_set`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#equipment_set)  
 
 * [**Instance Methods (ActorSkill)**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#instance-methods-actorskill)  
   * [`actor:get_active_skill`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Actor#get_active_skill)  
@@ -472,6 +472,32 @@ Parameter | Type | Description
 
 <br><br>
 
+<a name="equipment_get"></a>
+```lua
+actor:equipment_get() -> Equipment or nil  
+```
+
+Returns the actor's current equipment.  
+
+**Parameters**  
+None
+
+<br><br>
+
+<a name="equipment_set"></a>
+```lua
+actor:equipment_set(equip) -> nil  
+```
+
+Sets the actor's equipment.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`equip` | Equipment | The equipment to set. <br>If `-1`, removes equipment.
+
+<br><br>
+
 <a name="buff_apply"></a>
 ```lua
 actor:buff_apply(buff, duration, [count]) -> nil  
@@ -576,7 +602,7 @@ Parameter | Type | Description
 
 <a name="buff_set_time"></a>
 ```lua
-actor:buff_set_time(buff, duration) -> number  
+actor:buff_set_time(buff, duration) -> nil  
 ```
 
 Sets the remaining duration (in frames) for a specified buff that the actor has.  
@@ -594,7 +620,7 @@ Parameter | Type | Description
 
 <a name="buff_set_time_local"></a>
 ```lua
-actor:buff_set_time_local(buff, duration) -> number  
+actor:buff_set_time_local(buff, duration) -> nil  
 ```
 
 Sets the remaining duration (in frames) for a specified buff that the actor has.  
@@ -608,32 +634,6 @@ Parameter | Type | Description
 | - | - | -
 `buff` | Buff | The buff to set.
 `duration` | number | The duration of the buff (in frames).
-
-<br><br>
-
-<a name="equipment_get"></a>
-```lua
-actor:equipment_get() -> Equipment or nil  
-```
-
-Returns the actor's current equipment.  
-
-**Parameters**  
-None
-
-<br><br>
-
-<a name="equipment_set"></a>
-```lua
-actor:equipment_set(equip) -> nil  
-```
-
-Sets the actor's equipment.  
-
-**Parameters**  
-Parameter | Type | Description
-| - | - | -
-`equip` | Equipment | The equipment to set. <br>If `-1`, removes equipment.
 
 <br><br>
 
