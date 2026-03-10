@@ -332,7 +332,7 @@ None
 
 <a name="add_progress"></a>
 ```lua
-achievement:add_progress(amount) -> nil  
+achievement:add_progress([amount]) -> nil  
 ```
 
 Adds progress towards unlocking the achievement.  
@@ -341,4 +341,4 @@ The achievement will be unlocked once progress reaches `progress_needed`.
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`amount` | number | The amount of progress to add. <br>`1` by default.
+`[amount]` | number | *Optional.* The amount of progress to add. <br>`1` by default.
