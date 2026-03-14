@@ -25,7 +25,10 @@ The SampleMod shows basic usage of some key functionality, and can be found [her
 In [r2modman](https://thunderstore.io/package/ebkr/r2modman/), the import button can be found in Settings, under Profile.  
 (If you are using a different mod manager, you will have to look for the import button yourself.)  
 
-<img width="512" height="514" alt="image" src="https://github.com/user-attachments/assets/e813a290-d1bc-4c11-9bf3-07e4698b4d8f" />
+<img width="512" height="512" src="https://github.com/user-attachments/assets/e813a290-d1bc-4c11-9bf3-07e4698b4d8f">
+
+<br>
+<br>
 
 Select the `SampleMod.zip` file, fill in the list of information (namely `Mod name` and `Author`), and hit "Import local mod".  
 
