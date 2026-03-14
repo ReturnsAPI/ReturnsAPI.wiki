@@ -18,19 +18,33 @@ If you don't already have some kind of code editor installed, you should do so.
 
 <br>
 
+### Mod folder location
+
+In [r2modman](https://thunderstore.io/package/ebkr/r2modman/), the "Browse profile folder" button can be found in Settings.  
+(If you are using a different mod manager, you will have to look for the button yourself.)  
+
+<img width="512" height="280" alt="image" src="https://github.com/user-attachments/assets/4f04ea89-e0ba-4f55-820b-cf4b1b0f7825" />
+
+<br>
+<br>
+
+You should open this folder in your code editor.  
+
+<br>
+
 ### Importing the SampleMod
 
 The SampleMod shows basic usage of some key functionality, and can be found [here (TODO)]().  
 
-In [r2modman](https://thunderstore.io/package/ebkr/r2modman/), the import button can be found in Settings, under Profile.  
-(If you are using a different mod manager, you will have to look for the import button yourself.)  
+In [r2modman](https://thunderstore.io/package/ebkr/r2modman/), the "Import local mod" button can be found in Settings, under Profile.  
+(Again, if you are using a different mod manager, you will have to look for the button yourself.)  
 
 <img width="512" height="512" src="https://github.com/user-attachments/assets/e813a290-d1bc-4c11-9bf3-07e4698b4d8f">
 
 <br>
 <br>
 
-Select the `SampleMod.zip` file, fill in the list of information (namely `Mod name` and `Author`), and hit "Import local mod".  
+Select the `SampleMod.zip` file and fill in the list of information (namely `Mod name` and `Author`).  
 
 <br>
 
