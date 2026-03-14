@@ -1,7 +1,7 @@
 This guide assumes that you already have a Thunderstore-based mod manager for *Risk of Rain Returns* installed and working.  
 If not, follow [this guide](https://return-of-modding.github.io/ModdingWiki/Playing/Getting-Started/).  
 
-#### Disclaimer  
+**Notes**
 - This is *not* a full tutorial for how to add a certain piece of content; you will have to figure out some things on your own.  
   - It is heavily recommended that you also have at the very least some basic programming experience from elsewhere, and are capable of searching for solutions to problems you come across.  
 - Feel free to reference existing mods; they are a good resource!  
