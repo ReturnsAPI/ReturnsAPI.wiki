@@ -5,7 +5,7 @@ If not, follow [this guide](https://return-of-modding.github.io/ModdingWiki/Play
 This is not a full tutorial for how to add a certain piece of content; you will have to figure out some things on your own.  
 Feel free to reference existing mods; they are a good resource!  
 Additionally, you should download and import the tools [listed here](https://github.com/ReturnsAPI/ReturnsAPI/wiki#for-new-modders).  
-- If you are unsure how to import mods, see the [**Importing the SampleMod**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Creating-a-mod#importing-the-sample-mod) section below.  
+- If you are unsure how to import mods, see the [**Importing the SampleMod**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Creating-a-mod#importing-the-samplemod) section below.  
 
 <br>
 
