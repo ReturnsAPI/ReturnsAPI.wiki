@@ -51,4 +51,5 @@ The mod should now be enabled and will run when you hit "Start modded".
 
 At this point you should start looking through the SampleMod code, and perhaps playing around with it.  
 - `manifest-v2.json` can be safely deleted (if it exists).
-- The mod loader supports hot reloading, allowing your changes to take effect in-game immediately when you save the file, without having to relaunch.  
+- The mod loader supports hot reloading, allowing your changes to take effect in-game immediately when you save the file, without having to relaunch.
+- If you're stuck, try dropping by the `#development` channel on the Discord server.  
