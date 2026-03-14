@@ -133,6 +133,5 @@
     - [ModOptionsButton](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ModOptionsButton)
     - [ModOptionsCheckbox](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ModOptionsCheckbox)
     - [ModOptionsDropdown](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ModOptionsDropdown)
-    - [ModOptionsKeybind](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ModOptionsKeybind)
 
     </details>
