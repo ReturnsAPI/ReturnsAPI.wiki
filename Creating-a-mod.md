@@ -49,6 +49,6 @@ Select the `SampleMod.zip` file and fill in the list of information (namely `Mod
 
 The mod should now be enabled and will run when you hit "Start modded".  
 
-At this point you should start looking through the SampleMod code, and perhaps poke around with it.  
+At this point you should start looking through the SampleMod code, and perhaps playing around with it.  
 - `manifest-v2.json` can be safely deleted (if it exists).
 - The mod loader supports hot reloading, allowing your changes to take effect in-game immediately when you save the file, without having to relaunch.  
