@@ -1,6 +1,7 @@
 - ### [Home](https://github.com/ReturnsAPI/ReturnsAPI/wiki)
 
     [Importing](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Importing)
+    [Creating a mod](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Creating-a-mod)
 
     <details open>
     <summary>General (need to sort)</summary>
