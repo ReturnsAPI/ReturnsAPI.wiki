@@ -125,6 +125,8 @@ Parameter | Type | Description
 modOptions:add_keybind(identifier, [default], [default_gamepad]) -> ModOptionsKeybind  
 ```
 
+**This has been removed for now.**  
+  
 Adds a [keybind](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ModOptionsKeybind) to the ModOptions.  
 
 **Parameters**  
