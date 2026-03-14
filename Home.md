@@ -17,9 +17,7 @@ local RAPI = mods["ReturnsAPI-ReturnsAPI"].setup()
 
 Changelog can be found [here](https://github.com/ReturnsAPI/ReturnsAPI/blob/main/CHANGELOG.md).
 
-<br>
-
-**For new modders:**  
+### For new modders  
 - Download and import both [GlobalExtensions and ObjectBrowser](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/tree/main/_ObjectBrowser) (by [AndreLouisIssa](https://github.com/AndreLouisIssa)) if you want to see variables, vanilla functions, etc.  
 - You can also view the source for the game itself via [UndertaleModTool](https://github.com/UnderminersTeam/UndertaleModTool)
   - The VM build needed for this can be accessed on its branch on Steam with the code `wvc3298vnv23871`
