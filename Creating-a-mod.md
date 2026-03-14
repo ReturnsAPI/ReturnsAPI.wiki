@@ -36,7 +36,7 @@ You should open this folder in your code editor.
 
 ### Importing the SampleMod
 
-The SampleMod shows basic usage of some key functionality, and can be found [here](https://github.com/ReturnsAPI/ReturnsAPI/blob/main/SampleMod.zip).  
+The SampleMod shows basic usage of some key functionality, and can be downloaded from [here](https://github.com/ReturnsAPI/ReturnsAPI/blob/main/SampleMod.zip).  
 
 In r2modman, the "Import local mod" button can be found in Settings, under Profile.  
 (Again, if you are using a different mod manager, you will have to look for the button yourself.)  
