@@ -39,7 +39,7 @@ The SampleMod shows basic usage of some key functionality, and can be found [her
 In [r2modman](https://thunderstore.io/package/ebkr/r2modman/), the "Import local mod" button can be found in Settings, under Profile.  
 (Again, if you are using a different mod manager, you will have to look for the button yourself.)  
 
-<img width="512" height="512" src="https://github.com/user-attachments/assets/e813a290-d1bc-4c11-9bf3-07e4698b4d8f">
+<img width="512" height="514" src="https://github.com/user-attachments/assets/e813a290-d1bc-4c11-9bf3-07e4698b4d8f">
 
 <br>
 <br>
