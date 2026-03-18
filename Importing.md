@@ -5,7 +5,7 @@
 ### `.auto()`  
 ```lua
 mods["ReturnsAPI-ReturnsAPI"].auto{
-    namespace   = "myNamespace",  -- Required. The namespace to be used by your mod
+    namespace   = "myNamespace",  -- Required. The namespace by which your mod is identified for custom content, etc.
     mp          = true            -- Optional. Mark your mod as safe to use online
 }
 ```
