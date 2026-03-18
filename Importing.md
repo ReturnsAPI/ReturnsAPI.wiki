@@ -16,4 +16,4 @@ mods["ReturnsAPI-ReturnsAPI"].auto{
 Property | Type | Description
 | - | - | -
 `env` | table | The ENV table of your mod. <br>Used to get and store `"!guid"` and `"!plugins_mod_folder_path"` values. <br>Pass `nil` to autoget your ENV.  
-`namespace` | string | The namespace to use instead of `"<modAuthor>-<modName>"`.
+`namespace` | string | The namespace by which your mod is identified for custom content, etc.
