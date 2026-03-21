@@ -30,7 +30,7 @@ The alarms will automatically pause if the game is paused while in a run.
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`time` | number | The number of frames before the function is called.
+`time` | number | The number of frames before the function is called. <br>Fractional values are rounded to the nearest integer. <br>Minimum `1`.
 `fn` | function | The function to call.
 `[...]` |  | *Optional.* A variable number of arguments to pass to the function.
 
@@ -50,7 +50,7 @@ The alarms will *not* pause at any point.
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`time` | number | The number of frames before the function is called.
+`time` | number | The number of frames before the function is called. <br>Fractional values are rounded to the nearest integer. <br>Minimum `1`.
 `fn` | function | The function to call.
 `[...]` |  | *Optional.* A variable number of arguments to pass to the function.
 
