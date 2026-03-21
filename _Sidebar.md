@@ -18,7 +18,6 @@
     - [Language](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Language)
     - [RecalculateStats](https://github.com/ReturnsAPI/ReturnsAPI/wiki/RecalculateStats)
     - [Script](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Script)
-    - [Timer](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Timer)
     - [Wrap](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Wrap)
 
     </details>
