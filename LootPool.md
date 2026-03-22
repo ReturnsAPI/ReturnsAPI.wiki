@@ -100,6 +100,9 @@ LootPool.new_from_tier(tier) -> LootPool
 Creates a new loot pool using an item tier as a base,  
 automatically populating the pool's properties and  
 setting the item tier's `*_pool_for_reroll` properties.  
+  
+This also populates the pool's `drop_pool` with all items *currently* in the tier;  
+if you are relying on this, this must be called *after* setting all desired items to the tier.  
 
 **Parameters**  
 Parameter | Type | Description
