@@ -205,7 +205,7 @@ None
 
 <a name="create"></a>
 ```lua
-item:create(x, y, [target]) -> Instance  
+item:create(x, y, [target], [hack_double]) -> Instance  
 ```
 
 Spawns and returns an item drop.  
@@ -215,7 +215,8 @@ Parameter | Type | Description
 | - | - | -
 `x` | number | The x spawn coordinate.
 `y` | number | The y spawn coordinate.
-`[target]` | Instance | *Optional.* If provided, the drop will move towards the target instance's position. <br>The position is determined on spawn, and does not follow the instance if they move. <br>If `nil`, will drop in a random direction around the spawn location.
+`[target]` | Instance | *Optional.* If provided, the drop will move towards the target instance's position. <br>The position is determined on spawn, and does not follow the instance if they move. <br>If `nil`, will drop in a random direction around the spawn location. <br>`nil` by default.
+`[hack_double]` | bool | *Optional.* If `true`, spawns 2 drops. <br>`false` by default.
 
 <br><br>
 
