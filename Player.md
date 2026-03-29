@@ -56,7 +56,7 @@ None
 player:control(verb, [type]) -> bool  
 ```
 
-Returns the input status for a verb.  
+Returns the input status for a {verb | ModOptionsKeybind}.  
 Only returns `true` for the local player, and if the game is not paused.  
   
 For more general uses, use [`gm.input_check_*`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ModOptionsKeybind) functions instead.  
