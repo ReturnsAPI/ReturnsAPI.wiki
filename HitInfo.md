@@ -1,4 +1,5 @@
-HitInfo wrappers are "children" of [`Struct`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Struct) and [`AttackInfo`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/AttackInfo) , and can use their properties and instance methods.  
+HitInfo wrappers are "children" of [`Struct`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Struct) , and can use its properties and instance methods.  
+They also contain an [`AttackInfo`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/AttackInfo).  
   
 <br><br>
 

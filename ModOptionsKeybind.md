@@ -6,7 +6,7 @@ Function | Description
 `gm.input_check_released( verb )` | Returns `true` if the verb input was just released.  
   
 Player also has a [`control`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Player#control) instance method, which is more restrictive.  
-
+  
 **Vanilla Verbs**  
 `"left"`  
 `"right"`  
