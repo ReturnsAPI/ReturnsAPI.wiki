@@ -134,5 +134,7 @@
     - [ModOptionsCheckbox](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ModOptionsCheckbox)
     - [ModOptionsDropdown](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ModOptionsDropdown)
     - [ModOptionsKeybind](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ModOptionsKeybind)
+    - [ModOptionsTextField](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ModOptionsTextField)
+    - [ModOptionsSlider](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ModOptionsSlider)
 
     </details>
