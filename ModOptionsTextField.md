@@ -3,7 +3,6 @@
 * [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ModOptionsTextField#instance-methods)  
   * [`modOptionsTextField:add_getter`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ModOptionsTextField#add_getter)  
   * [`modOptionsTextField:add_setter`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ModOptionsTextField#add_setter)  
-  * [`modOptionsTextField:add_choice`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ModOptionsTextField#add_choice)  
 
 <br><br>
 
@@ -54,17 +53,3 @@ The parameters for it are `value` (bool).
 Parameter | Type | Description
 | - | - | -
 `...` | function(s) | A variable amount of functions to call. <br>Alternatively, a table may be provided.
-
-<br><br>
-
-<a name="add_choice"></a>
-```lua
-modOptionsTextField:add_choice(...) -> nil  
-```
-
-Add a choice(s) to the Field.  
-
-**Parameters**  
-Parameter | Type | Description
-| - | - | -
-`...` | string | A variable amount of localization tokens for each choice. <br>Alternatively, a table may be provided.
