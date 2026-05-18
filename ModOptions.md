@@ -17,30 +17,12 @@ mysubheader = {
 }  
 ```  
   
---]]  
-  
-ModOptions = new_class()  
-  
-run_once(function()  
-__mod_options_headers = {}  
-end)  
-  
-  
-  
--- ========== Properties ==========  
-  
---@section Properties  
-  
-@mlstart  
-**Wrapper**  
-Property | Type | Description  
-| - | - | -  
-`RAPI` | string | *Read-only.* The wrapper name.  
-`namespace` | string | *Read-only.* The namespace of the ModOptions.  
   
 <br><br>
 
 ---
+
+* [**Properties**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ModOptions#properties)  
 
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ModOptions#static-methods)  
   * [`ModOptions.new`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ModOptions#new)  
@@ -58,6 +40,18 @@ Property | Type | Description
   * [`modOptions:find_all`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ModOptions#find_all)  
   * [`modOptions:remove`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ModOptions#remove)  
   * [`modOptions:remove_all`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/ModOptions#remove_all)  
+
+<br><br>
+
+---
+
+## Properties  
+
+**Wrapper**  
+Property | Type | Description  
+| - | - | -  
+`RAPI` | string | *Read-only.* The wrapper name.  
+`namespace` | string | *Read-only.* The namespace of the ModOptions.  
 
 <br><br>
 
