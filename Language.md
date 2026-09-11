@@ -52,6 +52,7 @@ gm.translate("foo.bar.baz", "world")    --> "Hello world!"
 
 * [**Static Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Language#static-methods)  
   * [`Language.register_autoload`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Language#register_autoload)  
+  * [`Language.load_from_folder`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Language#load_from_folder)  
 
 <br><br>
 
@@ -72,3 +73,19 @@ Automatically called on `.auto()` import.
 Parameter | Type | Description
 | - | - | -
 `env` | table | The environment table of the mod to register.
+
+<br><br>
+
+<a name="load_from_folder"></a>
+```lua
+Language.load_from_folder(folder_path) -> nil  
+```
+
+Loads language files from the specified folder  
+  
+Use this when language needs to be applied to content which is generated post initilization.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`folder_path` | string | The language folder to load.
