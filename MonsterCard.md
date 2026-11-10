@@ -1,5 +1,7 @@
 * [**Enums**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/MonsterCard#enums)  
   * [`MonsterCard.Property`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/MonsterCard#Property)  
+  * [`MonsterCard.SpawnType`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/MonsterCard#SpawnType)  
+  * [`MonsterCard.DissonanceType`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/MonsterCard#DissonanceType)  
 
 * [**Properties**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/MonsterCard#properties)  
 
@@ -11,6 +13,8 @@
 
 * [**Instance Methods**](https://github.com/ReturnsAPI/ReturnsAPI/wiki/MonsterCard#instance-methods)  
   * [`monsterCard:print`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/MonsterCard#print)  
+  * [`monsterCard:set_object`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/MonsterCard#set_object)  
+  * [`monsterCard:set_dissonance_type`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/MonsterCard#set_dissonance_type)  
 
 <br><br>
 
@@ -30,6 +34,26 @@ MonsterCard.Property = {
     IS_NEW_ENEMY       = 6  
     ELITE_LIST         = 7  
     CAN_BE_BLIGHTED    = 8  
+}
+```
+
+<a name="SpawnType"></a>
+```lua
+MonsterCard.SpawnType = {
+    CLASSIC      = 0  
+    NEARBY       = 1  
+    OFFSCREEN    = 2  
+    ORIGIN       = 3  
+}
+```
+
+<a name="DissonanceType"></a>
+```lua
+MonsterCard.DissonanceType = {
+    BASIC     = 1  
+    STRONG    = 2  
+    BOSS      = 3  
+    NONE      = 4  
 }
 ```
 
@@ -147,3 +171,31 @@ Prints the monster card's properties.
 
 **Parameters**  
 None
+
+<br><br>
+
+<a name="set_object"></a>
+```lua
+monsterCard:set_object(object) -> Instance  
+```
+
+Assigns a monster to the card, accounting for boss monsters.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`object` | Object | The object to set.
+
+<br><br>
+
+<a name="set_dissonance_type"></a>
+```lua
+monsterCard:set_dissonance_type(dissonance_type) -> nil  
+```
+
+Adds the monster card to the corresponding dissonance list.  
+
+**Parameters**  
+Parameter | Type | Description
+| - | - | -
+`dissonance_type` | number | The `MonsterCard.DissonanceType` to set the card to.
