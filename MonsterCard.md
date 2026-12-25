@@ -198,4 +198,4 @@ Adds the monster card to the corresponding dissonance list.
 **Parameters**  
 Parameter | Type | Description
 | - | - | -
-`dissonance_type` | number | The `MonsterCard.DissonanceType` to set the card to.
+`dissonance_type` | number | The [`MonsterCard.DissonanceType`](https://github.com/ReturnsAPI/ReturnsAPI/wiki/MonsterCard#DissonanceType) to set the card to.
